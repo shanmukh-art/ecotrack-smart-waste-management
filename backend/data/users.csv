@@ -1,0 +1,151 @@
+user_id,full_name,email,phone,password_hash,role,address,area,account_status,created_at
+USR0001,EcoTrack Administrator,admin@ecotrack.example.com,+91-XXXXXXXX01,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,admin,"190, Labbipet, Vijayawada",Labbipet,active,2026-07-26T00:00:00Z
+USR0002,Priya Kumar,usr0002@example.com,+91-XXXXXXXX02,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"174, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-02-11T00:00:00Z
+USR0003,Sai Patel,usr0003@example.com,+91-XXXXXXXX03,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"9, Governorpet, Vijayawada",Governorpet,inactive,2026-07-29T00:00:00Z
+USR0004,Rahul Prasad,usr0004@example.com,+91-XXXXXXXX04,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"7, Patamata, Vijayawada",Patamata,active,2025-11-16T00:00:00Z
+USR0005,Vijay Chowdary,usr0005@example.com,+91-XXXXXXXX05,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"108, Labbipet, Vijayawada",Labbipet,active,2026-01-20T00:00:00Z
+USR0006,Kavya Singh,usr0006@example.com,+91-XXXXXXXX06,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"2, Bhavanipuram, Vijayawada",Bhavanipuram,active,2026-08-28T00:00:00Z
+USR0007,Meera Varma,usr0007@example.com,+91-XXXXXXXX07,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"72, Gunadala, Vijayawada",Gunadala,active,2025-10-23T00:00:00Z
+USR0008,Ananya Kumar,usr0008@example.com,+91-XXXXXXXX08,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"98, Suryaraopet, Vijayawada",Suryaraopet,active,2025-09-10T00:00:00Z
+USR0009,Sneha Naidu,usr0009@example.com,+91-XXXXXXXX09,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"207, Suryaraopet, Vijayawada",Suryaraopet,active,2026-03-27T00:00:00Z
+USR0010,Ananya Raju,usr0010@example.com,+91-XXXXXXXX10,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"97, Kanuru, Vijayawada",Kanuru,active,2026-06-20T00:00:00Z
+USR0011,Sneha Raju,usr0011@example.com,+91-XXXXXXXX11,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"221, Labbipet, Vijayawada",Labbipet,active,2026-08-11T00:00:00Z
+USR0012,Aditya Reddy,usr0012@example.com,+91-XXXXXXXX12,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"170, Gunadala, Vijayawada",Gunadala,active,2026-06-22T00:00:00Z
+USR0013,Deepika Rao,usr0013@example.com,+91-XXXXXXXX13,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"222, Governorpet, Vijayawada",Governorpet,active,2026-06-28T00:00:00Z
+USR0014,Teja Singh,usr0014@example.com,+91-XXXXXXXX14,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"94, Poranki, Vijayawada",Poranki,active,2026-05-20T00:00:00Z
+USR0015,Varun Naidu,usr0015@example.com,+91-XXXXXXXX15,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"180, Patamata, Vijayawada",Patamata,active,2025-12-21T00:00:00Z
+USR0016,Sneha Murthy,usr0016@example.com,+91-XXXXXXXX16,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"44, Governorpet, Vijayawada",Governorpet,active,2026-07-15T00:00:00Z
+USR0017,Nikhil Patel,usr0017@example.com,+91-XXXXXXXX17,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"70, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2025-12-25T00:00:00Z
+USR0018,Sahithi Rao,usr0018@example.com,+91-XXXXXXXX18,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"176, Gunadala, Vijayawada",Gunadala,active,2025-10-20T00:00:00Z
+USR0019,Divya Singh,usr0019@example.com,+91-XXXXXXXX19,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"9, Benz Circle, Vijayawada",Benz Circle,active,2026-04-26T00:00:00Z
+USR0020,Aditya Rao,usr0020@example.com,+91-XXXXXXXX20,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"234, Bhavanipuram, Vijayawada",Bhavanipuram,active,2025-08-26T00:00:00Z
+USR0021,Karthik Rao,usr0021@example.com,+91-XXXXXXXX21,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"168, Gunadala, Vijayawada",Gunadala,active,2025-08-22T00:00:00Z
+USR0022,Nikhil Sharma,usr0022@example.com,+91-XXXXXXXX22,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"68, Labbipet, Vijayawada",Labbipet,active,2025-11-01T00:00:00Z
+USR0023,Sahithi Naidu,usr0023@example.com,+91-XXXXXXXX23,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"192, Kanuru, Vijayawada",Kanuru,active,2025-08-15T00:00:00Z
+USR0024,Manoj Varma,usr0024@example.com,+91-XXXXXXXX24,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"57, Penamaluru, Vijayawada",Penamaluru,active,2026-09-08T00:00:00Z
+USR0025,Pooja Kumar,usr0025@example.com,+91-XXXXXXXX25,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"194, Kanuru, Vijayawada",Kanuru,active,2026-09-22T00:00:00Z
+USR0026,Teja Sharma,usr0026@example.com,+91-XXXXXXXX26,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"203, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-01-16T00:00:00Z
+USR0027,Manoj Patel,usr0027@example.com,+91-XXXXXXXX27,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"153, Governorpet, Vijayawada",Governorpet,active,2026-02-20T00:00:00Z
+USR0028,Sahithi Singh,usr0028@example.com,+91-XXXXXXXX28,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"242, Bhavanipuram, Vijayawada",Bhavanipuram,inactive,2025-11-13T00:00:00Z
+USR0029,Varun Raju,usr0029@example.com,+91-XXXXXXXX29,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"138, Governorpet, Vijayawada",Governorpet,active,2025-10-20T00:00:00Z
+USR0030,Karthik Kumar,usr0030@example.com,+91-XXXXXXXX30,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"76, Labbipet, Vijayawada",Labbipet,active,2026-03-30T00:00:00Z
+USR0031,Priya Raju,usr0031@example.com,+91-XXXXXXXX31,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"185, Benz Circle, Vijayawada",Benz Circle,active,2026-03-06T00:00:00Z
+USR0032,Rahul Raju,usr0032@example.com,+91-XXXXXXXX32,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"28, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-06-18T00:00:00Z
+USR0033,Rahul Prasad,usr0033@example.com,+91-XXXXXXXX33,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"51, Labbipet, Vijayawada",Labbipet,active,2025-10-23T00:00:00Z
+USR0034,Sahithi Shah,usr0034@example.com,+91-XXXXXXXX34,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"237, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-11-17T00:00:00Z
+USR0035,Karthik Gupta,usr0035@example.com,+91-XXXXXXXX35,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"5, Penamaluru, Vijayawada",Penamaluru,active,2026-05-16T00:00:00Z
+USR0036,Divya Reddy,usr0036@example.com,+91-XXXXXXXX36,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"62, Bhavanipuram, Vijayawada",Bhavanipuram,active,2026-10-08T00:00:00Z
+USR0037,Priya Gupta,usr0037@example.com,+91-XXXXXXXX37,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"209, Governorpet, Vijayawada",Governorpet,active,2025-10-24T00:00:00Z
+USR0038,Rohan Sharma,usr0038@example.com,+91-XXXXXXXX38,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"33, Kanuru, Vijayawada",Kanuru,active,2026-02-09T00:00:00Z
+USR0039,Harsha Chowdary,usr0039@example.com,+91-XXXXXXXX39,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"224, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-08-01T00:00:00Z
+USR0040,Rohan Devi,usr0040@example.com,+91-XXXXXXXX40,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"177, Kanuru, Vijayawada",Kanuru,active,2026-06-11T00:00:00Z
+USR0041,Varun Murthy,usr0041@example.com,+91-XXXXXXXX41,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,worker,"96, Auto Nagar, Vijayawada",Auto Nagar,active,2026-02-26T00:00:00Z
+USR0042,Ananya Rao,usr0042@example.com,+91-XXXXXXXX42,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"58, Poranki, Vijayawada",Poranki,active,2026-11-07T00:00:00Z
+USR0043,Sahithi Rao,usr0043@example.com,+91-XXXXXXXX43,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"151, Penamaluru, Vijayawada",Penamaluru,active,2026-10-12T00:00:00Z
+USR0044,Teja Reddy,usr0044@example.com,+91-XXXXXXXX44,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"59, Gunadala, Vijayawada",Gunadala,active,2026-11-01T00:00:00Z
+USR0045,Aditya Chowdary,usr0045@example.com,+91-XXXXXXXX45,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"61, Suryaraopet, Vijayawada",Suryaraopet,active,2026-03-14T00:00:00Z
+USR0046,Sahithi Sharma,usr0046@example.com,+91-XXXXXXXX46,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"186, Patamata, Vijayawada",Patamata,active,2026-01-29T00:00:00Z
+USR0047,Pooja Rao,usr0047@example.com,+91-XXXXXXXX47,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"201, Penamaluru, Vijayawada",Penamaluru,active,2026-04-23T00:00:00Z
+USR0048,Ananya Kumar,usr0048@example.com,+91-XXXXXXXX48,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"169, Patamata, Vijayawada",Patamata,active,2026-04-15T00:00:00Z
+USR0049,Nikhil Singh,usr0049@example.com,+91-XXXXXXXX49,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"187, Auto Nagar, Vijayawada",Auto Nagar,active,2025-12-18T00:00:00Z
+USR0050,Ananya Reddy,usr0050@example.com,+91-XXXXXXXX50,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"104, Labbipet, Vijayawada",Labbipet,active,2025-10-04T00:00:00Z
+USR0051,Divya Rao,usr0051@example.com,+91-XXXXXXXX51,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"49, Governorpet, Vijayawada",Governorpet,active,2026-09-07T00:00:00Z
+USR0052,Bhavya Naidu,usr0052@example.com,+91-XXXXXXXX52,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"119, Auto Nagar, Vijayawada",Auto Nagar,active,2026-10-10T00:00:00Z
+USR0053,Kavya Singh,usr0053@example.com,+91-XXXXXXXX53,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"220, Poranki, Vijayawada",Poranki,active,2026-10-23T00:00:00Z
+USR0054,Sahithi Singh,usr0054@example.com,+91-XXXXXXXX54,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"4, Labbipet, Vijayawada",Labbipet,active,2025-10-28T00:00:00Z
+USR0055,Bhavya Patel,usr0055@example.com,+91-XXXXXXXX55,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"125, Patamata, Vijayawada",Patamata,active,2025-09-01T00:00:00Z
+USR0056,Srinivas Reddy,usr0056@example.com,+91-XXXXXXXX56,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"43, Auto Nagar, Vijayawada",Auto Nagar,active,2026-05-02T00:00:00Z
+USR0057,Lakshmi Shah,usr0057@example.com,+91-XXXXXXXX57,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"201, Bhavanipuram, Vijayawada",Bhavanipuram,active,2026-04-15T00:00:00Z
+USR0058,Priya Shah,usr0058@example.com,+91-XXXXXXXX58,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"143, Gunadala, Vijayawada",Gunadala,active,2026-03-13T00:00:00Z
+USR0059,Charan Naidu,usr0059@example.com,+91-XXXXXXXX59,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"56, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-01-25T00:00:00Z
+USR0060,Sahithi Reddy,usr0060@example.com,+91-XXXXXXXX60,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"192, Gunadala, Vijayawada",Gunadala,active,2026-10-23T00:00:00Z
+USR0061,Pooja Chowdary,usr0061@example.com,+91-XXXXXXXX61,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"236, Penamaluru, Vijayawada",Penamaluru,active,2026-08-29T00:00:00Z
+USR0062,Rahul Kumar,usr0062@example.com,+91-XXXXXXXX62,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"218, Benz Circle, Vijayawada",Benz Circle,active,2026-01-17T00:00:00Z
+USR0063,Varun Singh,usr0063@example.com,+91-XXXXXXXX63,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"61, Governorpet, Vijayawada",Governorpet,active,2025-08-19T00:00:00Z
+USR0064,Divya Prasad,usr0064@example.com,+91-XXXXXXXX64,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"153, Penamaluru, Vijayawada",Penamaluru,inactive,2026-10-07T00:00:00Z
+USR0065,Varun Prasad,usr0065@example.com,+91-XXXXXXXX65,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"145, Auto Nagar, Vijayawada",Auto Nagar,active,2026-07-07T00:00:00Z
+USR0066,Varun Devi,usr0066@example.com,+91-XXXXXXXX66,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"81, Patamata, Vijayawada",Patamata,active,2026-04-29T00:00:00Z
+USR0067,Varun Murthy,usr0067@example.com,+91-XXXXXXXX67,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"77, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2025-10-29T00:00:00Z
+USR0068,Aarav Gupta,usr0068@example.com,+91-XXXXXXXX68,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"160, Governorpet, Vijayawada",Governorpet,active,2026-09-27T00:00:00Z
+USR0069,Sahithi Rao,usr0069@example.com,+91-XXXXXXXX69,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"130, Governorpet, Vijayawada",Governorpet,active,2026-05-23T00:00:00Z
+USR0070,Srinivas Rao,usr0070@example.com,+91-XXXXXXXX70,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"95, Governorpet, Vijayawada",Governorpet,active,2026-04-07T00:00:00Z
+USR0071,Vijay Naidu,usr0071@example.com,+91-XXXXXXXX71,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"157, Kanuru, Vijayawada",Kanuru,active,2025-09-30T00:00:00Z
+USR0072,Rahul Reddy,usr0072@example.com,+91-XXXXXXXX72,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"171, Labbipet, Vijayawada",Labbipet,active,2026-06-17T00:00:00Z
+USR0073,Ananya Raju,usr0073@example.com,+91-XXXXXXXX73,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"35, Labbipet, Vijayawada",Labbipet,active,2025-08-19T00:00:00Z
+USR0074,Priya Chowdary,usr0074@example.com,+91-XXXXXXXX74,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"40, Governorpet, Vijayawada",Governorpet,active,2026-01-12T00:00:00Z
+USR0075,Vijay Varma,usr0075@example.com,+91-XXXXXXXX75,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"53, Patamata, Vijayawada",Patamata,active,2025-09-07T00:00:00Z
+USR0076,Rahul Gupta,usr0076@example.com,+91-XXXXXXXX76,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"65, Bhavanipuram, Vijayawada",Bhavanipuram,active,2025-09-10T00:00:00Z
+USR0077,Aditya Murthy,usr0077@example.com,+91-XXXXXXXX77,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"109, Benz Circle, Vijayawada",Benz Circle,active,2026-10-26T00:00:00Z
+USR0078,Karthik Shah,usr0078@example.com,+91-XXXXXXXX78,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"34, Benz Circle, Vijayawada",Benz Circle,active,2026-07-06T00:00:00Z
+USR0079,Priya Gupta,usr0079@example.com,+91-XXXXXXXX79,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"142, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-02-03T00:00:00Z
+USR0080,Ananya Kumar,usr0080@example.com,+91-XXXXXXXX80,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"242, Benz Circle, Vijayawada",Benz Circle,active,2025-08-12T00:00:00Z
+USR0081,Sahithi Reddy,usr0081@example.com,+91-XXXXXXXX81,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"214, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-02-08T00:00:00Z
+USR0082,Meera Sharma,usr0082@example.com,+91-XXXXXXXX82,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"11, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2025-08-14T00:00:00Z
+USR0083,Srinivas Varma,usr0083@example.com,+91-XXXXXXXX83,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"54, Benz Circle, Vijayawada",Benz Circle,active,2025-12-11T00:00:00Z
+USR0084,Keerthi Shah,usr0084@example.com,+91-XXXXXXXX84,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"144, Governorpet, Vijayawada",Governorpet,active,2026-04-23T00:00:00Z
+USR0085,Priya Sharma,usr0085@example.com,+91-XXXXXXXX85,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"237, Penamaluru, Vijayawada",Penamaluru,active,2025-09-01T00:00:00Z
+USR0086,Kavya Shah,usr0086@example.com,+91-XXXXXXXX86,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"46, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-11-05T00:00:00Z
+USR0087,Priya Raju,usr0087@example.com,+91-XXXXXXXX87,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"86, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-04-21T00:00:00Z
+USR0088,Deepika Devi,usr0088@example.com,+91-XXXXXXXX88,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"208, Labbipet, Vijayawada",Labbipet,active,2026-08-28T00:00:00Z
+USR0089,Ananya Patel,usr0089@example.com,+91-XXXXXXXX89,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"224, Gunadala, Vijayawada",Gunadala,inactive,2026-03-22T00:00:00Z
+USR0090,Charan Singh,usr0090@example.com,+91-XXXXXXXX90,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"236, Patamata, Vijayawada",Patamata,active,2026-06-14T00:00:00Z
+USR0091,Divya Reddy,usr0091@example.com,+91-XXXXXXXX91,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"169, Patamata, Vijayawada",Patamata,active,2026-06-02T00:00:00Z
+USR0092,Deepika Kumar,usr0092@example.com,+91-XXXXXXXX92,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"248, Bhavanipuram, Vijayawada",Bhavanipuram,active,2026-05-22T00:00:00Z
+USR0093,Rahul Patel,usr0093@example.com,+91-XXXXXXXX93,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"174, Labbipet, Vijayawada",Labbipet,active,2026-02-16T00:00:00Z
+USR0094,Aarav Kumar,usr0094@example.com,+91-XXXXXXXX94,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"225, Suryaraopet, Vijayawada",Suryaraopet,active,2026-08-18T00:00:00Z
+USR0095,Harsha Reddy,usr0095@example.com,+91-XXXXXXXX95,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"28, Penamaluru, Vijayawada",Penamaluru,active,2026-05-25T00:00:00Z
+USR0096,Kavya Varma,usr0096@example.com,+91-XXXXXXXX96,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"112, Gunadala, Vijayawada",Gunadala,active,2026-03-01T00:00:00Z
+USR0097,Manoj Raju,usr0097@example.com,+91-XXXXXXXX97,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"148, Governorpet, Vijayawada",Governorpet,active,2026-10-26T00:00:00Z
+USR0098,Meera Reddy,usr0098@example.com,+91-XXXXXXXX98,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"134, Gunadala, Vijayawada",Gunadala,active,2026-02-15T00:00:00Z
+USR0099,Priya Devi,usr0099@example.com,+91-XXXXXXXX99,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"189, Labbipet, Vijayawada",Labbipet,active,2026-05-15T00:00:00Z
+USR0100,Aditya Murthy,usr0100@example.com,+91-XXXXXXXX100,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"236, Auto Nagar, Vijayawada",Auto Nagar,active,2026-06-10T00:00:00Z
+USR0101,Deepika Kumar,usr0101@example.com,+91-XXXXXXXX101,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"185, Labbipet, Vijayawada",Labbipet,active,2026-03-03T00:00:00Z
+USR0102,Varun Patel,usr0102@example.com,+91-XXXXXXXX102,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"84, Bhavanipuram, Vijayawada",Bhavanipuram,active,2026-06-19T00:00:00Z
+USR0103,Arjun Rao,usr0103@example.com,+91-XXXXXXXX103,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"108, Kanuru, Vijayawada",Kanuru,active,2026-05-07T00:00:00Z
+USR0104,Priya Raju,usr0104@example.com,+91-XXXXXXXX104,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"45, Labbipet, Vijayawada",Labbipet,active,2026-06-16T00:00:00Z
+USR0105,Sahithi Singh,usr0105@example.com,+91-XXXXXXXX105,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"1, Auto Nagar, Vijayawada",Auto Nagar,active,2026-08-02T00:00:00Z
+USR0106,Kavya Prasad,usr0106@example.com,+91-XXXXXXXX106,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"156, Auto Nagar, Vijayawada",Auto Nagar,active,2026-03-24T00:00:00Z
+USR0107,Nikhil Murthy,usr0107@example.com,+91-XXXXXXXX107,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"55, Poranki, Vijayawada",Poranki,active,2025-10-07T00:00:00Z
+USR0108,Bhavya Murthy,usr0108@example.com,+91-XXXXXXXX108,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"22, Gunadala, Vijayawada",Gunadala,active,2025-12-13T00:00:00Z
+USR0109,Sneha Varma,usr0109@example.com,+91-XXXXXXXX109,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"24, Labbipet, Vijayawada",Labbipet,active,2025-10-29T00:00:00Z
+USR0110,Varun Naidu,usr0110@example.com,+91-XXXXXXXX110,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"58, Patamata, Vijayawada",Patamata,active,2026-09-03T00:00:00Z
+USR0111,Aadhya Rao,usr0111@example.com,+91-XXXXXXXX111,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"122, Benz Circle, Vijayawada",Benz Circle,active,2025-10-20T00:00:00Z
+USR0112,Nikhil Patel,usr0112@example.com,+91-XXXXXXXX112,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"227, Governorpet, Vijayawada",Governorpet,active,2026-08-10T00:00:00Z
+USR0113,Vijay Patel,usr0113@example.com,+91-XXXXXXXX113,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"127, Gunadala, Vijayawada",Gunadala,active,2026-09-03T00:00:00Z
+USR0114,Vijay Reddy,usr0114@example.com,+91-XXXXXXXX114,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"229, Labbipet, Vijayawada",Labbipet,active,2025-10-19T00:00:00Z
+USR0115,Rohan Patel,usr0115@example.com,+91-XXXXXXXX115,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"57, Governorpet, Vijayawada",Governorpet,active,2025-11-26T00:00:00Z
+USR0116,Nikhil Reddy,usr0116@example.com,+91-XXXXXXXX116,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"143, Kanuru, Vijayawada",Kanuru,active,2025-09-09T00:00:00Z
+USR0117,Nikhil Sharma,usr0117@example.com,+91-XXXXXXXX117,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"206, Governorpet, Vijayawada",Governorpet,active,2026-02-19T00:00:00Z
+USR0118,Sneha Varma,usr0118@example.com,+91-XXXXXXXX118,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"244, Kanuru, Vijayawada",Kanuru,active,2026-04-05T00:00:00Z
+USR0119,Abhinav Devi,usr0119@example.com,+91-XXXXXXXX119,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"229, Penamaluru, Vijayawada",Penamaluru,active,2025-09-18T00:00:00Z
+USR0120,Nikhil Raju,usr0120@example.com,+91-XXXXXXXX120,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"41, Kanuru, Vijayawada",Kanuru,active,2026-03-19T00:00:00Z
+USR0121,Harsha Shah,usr0121@example.com,+91-XXXXXXXX121,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"64, Poranki, Vijayawada",Poranki,active,2026-06-29T00:00:00Z
+USR0122,Pooja Murthy,usr0122@example.com,+91-XXXXXXXX122,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"62, Kanuru, Vijayawada",Kanuru,active,2026-10-09T00:00:00Z
+USR0123,Ishita Rao,usr0123@example.com,+91-XXXXXXXX123,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"70, Gunadala, Vijayawada",Gunadala,active,2025-08-17T00:00:00Z
+USR0124,Aditya Sharma,usr0124@example.com,+91-XXXXXXXX124,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"39, Kanuru, Vijayawada",Kanuru,active,2025-11-27T00:00:00Z
+USR0125,Vijay Rao,usr0125@example.com,+91-XXXXXXXX125,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"17, Moghalrajpuram, Vijayawada",Moghalrajpuram,active,2026-06-01T00:00:00Z
+USR0126,Nikhil Patel,usr0126@example.com,+91-XXXXXXXX126,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"16, Kanuru, Vijayawada",Kanuru,active,2026-04-16T00:00:00Z
+USR0127,Srinivas Shah,usr0127@example.com,+91-XXXXXXXX127,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"150, Auto Nagar, Vijayawada",Auto Nagar,active,2026-11-07T00:00:00Z
+USR0128,Manoj Gupta,usr0128@example.com,+91-XXXXXXXX128,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"2, Penamaluru, Vijayawada",Penamaluru,active,2026-06-18T00:00:00Z
+USR0129,Deepika Raju,usr0129@example.com,+91-XXXXXXXX129,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"245, Auto Nagar, Vijayawada",Auto Nagar,active,2026-02-15T00:00:00Z
+USR0130,Priya Chowdary,usr0130@example.com,+91-XXXXXXXX130,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"205, Gunadala, Vijayawada",Gunadala,active,2026-07-28T00:00:00Z
+USR0131,Divya Naidu,usr0131@example.com,+91-XXXXXXXX131,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"112, Poranki, Vijayawada",Poranki,active,2026-05-02T00:00:00Z
+USR0132,Varun Murthy,usr0132@example.com,+91-XXXXXXXX132,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"205, Suryaraopet, Vijayawada",Suryaraopet,active,2026-08-25T00:00:00Z
+USR0133,Lakshmi Sharma,usr0133@example.com,+91-XXXXXXXX133,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"160, Poranki, Vijayawada",Poranki,active,2025-08-10T00:00:00Z
+USR0134,Sai Prasad,usr0134@example.com,+91-XXXXXXXX134,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"170, Auto Nagar, Vijayawada",Auto Nagar,inactive,2025-12-23T00:00:00Z
+USR0135,Arjun Singh,usr0135@example.com,+91-XXXXXXXX135,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"119, Auto Nagar, Vijayawada",Auto Nagar,active,2026-07-07T00:00:00Z
+USR0136,Karthik Rao,usr0136@example.com,+91-XXXXXXXX136,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"117, Auto Nagar, Vijayawada",Auto Nagar,active,2025-10-24T00:00:00Z
+USR0137,Harsha Shah,usr0137@example.com,+91-XXXXXXXX137,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"244, Auto Nagar, Vijayawada",Auto Nagar,active,2026-07-11T00:00:00Z
+USR0138,Pooja Reddy,usr0138@example.com,+91-XXXXXXXX138,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"192, Governorpet, Vijayawada",Governorpet,active,2026-05-22T00:00:00Z
+USR0139,Teja Kumar,usr0139@example.com,+91-XXXXXXXX139,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"200, Patamata, Vijayawada",Patamata,active,2026-10-28T00:00:00Z
+USR0140,Divya Rao,usr0140@example.com,+91-XXXXXXXX140,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"215, Benz Circle, Vijayawada",Benz Circle,inactive,2026-08-31T00:00:00Z
+USR0141,Arjun Gupta,usr0141@example.com,+91-XXXXXXXX141,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"172, Patamata, Vijayawada",Patamata,active,2026-07-29T00:00:00Z
+USR0142,Vijay Naidu,usr0142@example.com,+91-XXXXXXXX142,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"197, Poranki, Vijayawada",Poranki,active,2026-01-11T00:00:00Z
+USR0143,Priya Devi,usr0143@example.com,+91-XXXXXXXX143,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"30, Penamaluru, Vijayawada",Penamaluru,active,2026-08-26T00:00:00Z
+USR0144,Ananya Prasad,usr0144@example.com,+91-XXXXXXXX144,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"7, Bhavanipuram, Vijayawada",Bhavanipuram,active,2026-01-27T00:00:00Z
+USR0145,Lakshmi Patel,usr0145@example.com,+91-XXXXXXXX145,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"102, Labbipet, Vijayawada",Labbipet,active,2026-08-08T00:00:00Z
+USR0146,Sai Devi,usr0146@example.com,+91-XXXXXXXX146,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"213, Governorpet, Vijayawada",Governorpet,active,2026-09-26T00:00:00Z
+USR0147,Rohan Naidu,usr0147@example.com,+91-XXXXXXXX147,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"218, Gunadala, Vijayawada",Gunadala,active,2025-10-01T00:00:00Z
+USR0148,Kavya Prasad,usr0148@example.com,+91-XXXXXXXX148,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"201, Governorpet, Vijayawada",Governorpet,active,2026-02-18T00:00:00Z
+USR0149,Varun Varma,usr0149@example.com,+91-XXXXXXXX149,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"18, Auto Nagar, Vijayawada",Auto Nagar,active,2026-05-27T00:00:00Z
+USR0150,Deepika Patel,usr0150@example.com,+91-XXXXXXXX150,$2b$12$SYNTHETIC_DEMO_HASH_NOT_VALID_FOR_LOGIN,citizen,"211, Benz Circle, Vijayawada",Benz Circle,active,2026-04-10T00:00:00Z

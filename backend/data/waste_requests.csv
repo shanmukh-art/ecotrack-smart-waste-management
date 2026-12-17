@@ -1,0 +1,501 @@
+request_id,user_id,waste_type,description,address,area,latitude,longitude,priority,status,image_url,created_at
+REQ00001,USR0081,Paper,Paper waste reported near Poranki,"67, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453158,80.712297,Medium,Completed,,2026-08-02T04:00:00Z
+REQ00002,USR0089,Plastic,Plastic waste reported near Gunadala,"81, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.529484,80.650375,Medium,Accepted,,2026-08-18T14:00:00Z
+REQ00003,USR0116,Hazardous,Hazardous waste reported near Moghalrajpuram,"149, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.51012,80.638771,Low,Completed,,2026-12-12T16:00:00Z
+REQ00004,USR0105,Plastic,Plastic waste reported near Patamata,"141, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.500928,80.668109,Medium,Assigned,,2026-09-10T06:00:00Z
+REQ00005,USR0100,E-waste,E-waste waste reported near Poranki,"44, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.455397,80.709113,Low,Accepted,,2026-07-05T01:00:00Z
+REQ00006,USR0124,Hazardous,Hazardous waste reported near Kanuru,"246, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.471352,80.687203,High,Accepted,,2026-08-13T19:00:00Z
+REQ00007,USR0059,E-waste,E-waste waste reported near Labbipet,"216, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505784,80.639408,Low,Assigned,,2026-12-05T00:00:00Z
+REQ00008,USR0049,Paper,Paper waste reported near Patamata,"159, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.500826,80.669603,High,Pending,,2026-08-09T10:00:00Z
+REQ00009,USR0110,Organic,Organic waste reported near Labbipet,"142, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.504468,80.6391,High,Completed,,2026-08-15T00:00:00Z
+REQ00010,USR0146,Hazardous,Hazardous waste reported near Kanuru,"179, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.475044,80.691837,High,Accepted,,2026-10-05T00:00:00Z
+REQ00011,USR0072,Plastic,Plastic waste reported near Governorpet,"50, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520019,80.629015,Medium,Assigned,,2026-11-22T08:00:00Z
+REQ00012,USR0100,E-waste,E-waste waste reported near Auto Nagar,"145, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.476459,80.691183,Medium,Completed,,2026-11-26T13:00:00Z
+REQ00013,USR0053,Organic,Organic waste reported near Governorpet,"104, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518576,80.630816,Low,Completed,,2026-07-02T04:00:00Z
+REQ00014,USR0105,Organic,Organic waste reported near Benz Circle,"217, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505803,80.649706,Medium,Pending,,2026-06-20T19:00:00Z
+REQ00015,USR0069,Plastic,Plastic waste reported near Governorpet,"231, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.521509,80.632825,Medium,In Progress,,2026-08-03T23:00:00Z
+REQ00016,USR0111,Paper,Paper waste reported near Benz Circle,"145, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.507149,80.646076,High,Completed,,2026-11-27T03:00:00Z
+REQ00017,USR0138,Plastic,Plastic waste reported near Benz Circle,"211, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.507476,80.64739,Low,Completed,,2026-10-24T06:00:00Z
+REQ00018,USR0148,Hazardous,Hazardous waste reported near Moghalrajpuram,"218, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.508135,80.642379,Medium,Accepted,,2026-07-25T17:00:00Z
+REQ00019,USR0052,General,General waste reported near Gunadala,"129, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.531473,80.649075,Low,Pending,,2026-11-11T02:00:00Z
+REQ00020,USR0140,Hazardous,Hazardous waste reported near Patamata,"158, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.502729,80.66638,High,Completed,,2026-11-27T14:00:00Z
+REQ00021,USR0104,E-waste,E-waste waste reported near Benz Circle,"59, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505335,80.650647,Medium,Completed,,2026-07-07T16:00:00Z
+REQ00022,USR0052,E-waste,E-waste waste reported near Labbipet,"198, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505712,80.643788,High,Completed,,2026-07-20T03:00:00Z
+REQ00023,USR0133,E-waste,E-waste waste reported near Governorpet,"201, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520103,80.631938,Medium,Pending,,2026-10-09T20:00:00Z
+REQ00024,USR0098,Paper,Paper waste reported near Governorpet,"93, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520868,80.628113,Low,Completed,,2026-11-24T00:00:00Z
+REQ00025,USR0107,Hazardous,Hazardous waste reported near Auto Nagar,"105, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.47562,80.687538,Medium,Pending,,2026-08-24T07:00:00Z
+REQ00026,USR0043,E-waste,E-waste waste reported near Penamaluru,"75, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.484483,80.716675,High,Completed,,2026-07-16T14:00:00Z
+REQ00027,USR0063,Hazardous,Hazardous waste reported near Kanuru,"176, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.473284,80.687833,Medium,Completed,,2026-10-15T06:00:00Z
+REQ00028,USR0097,Plastic,Plastic waste reported near Poranki,"71, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453527,80.709905,Low,Pending,,2026-11-09T22:00:00Z
+REQ00029,USR0105,General,General waste reported near Bhavanipuram,"153, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.5357,80.611747,Low,Completed,,2026-10-14T01:00:00Z
+REQ00030,USR0090,Hazardous,Hazardous waste reported near Benz Circle,"206, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.508373,80.647641,Medium,In Progress,,2026-09-06T14:00:00Z
+REQ00031,USR0083,Paper,Paper waste reported near Labbipet,"155, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.507684,80.640205,Medium,Completed,,2026-07-17T20:00:00Z
+REQ00032,USR0130,General,General waste reported near Auto Nagar,"163, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.477946,80.690455,Medium,Assigned,,2026-09-26T15:00:00Z
+REQ00033,USR0056,Paper,Paper waste reported near Auto Nagar,"239, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.478383,80.690553,Medium,Completed,,2026-10-06T12:00:00Z
+REQ00034,USR0101,General,General waste reported near Labbipet,"242, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.50625,80.641631,Medium,Completed,,2026-07-30T00:00:00Z
+REQ00035,USR0105,General,General waste reported near Gunadala,"36, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.5308,80.648452,High,Completed,,2026-11-29T11:00:00Z
+REQ00036,USR0099,Organic,Organic waste reported near Gunadala,"154, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.529875,80.649405,Medium,Pending,,2026-08-30T12:00:00Z
+REQ00037,USR0143,Organic,Organic waste reported near Gunadala,"248, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.529157,80.652373,Medium,Completed,,2026-08-31T07:00:00Z
+REQ00038,USR0126,Plastic,Plastic waste reported near Labbipet,"171, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.50413,80.642882,Low,Pending,,2026-11-25T21:00:00Z
+REQ00039,USR0138,E-waste,E-waste waste reported near Labbipet,"85, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.507794,80.641583,Low,Pending,,2026-06-26T04:00:00Z
+REQ00040,USR0108,General,General waste reported near Bhavanipuram,"143, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.535483,80.612451,Medium,Pending,,2026-10-21T08:00:00Z
+REQ00041,USR0130,Hazardous,Hazardous waste reported near Auto Nagar,"129, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.475904,80.692986,Medium,Completed,,2026-08-20T03:00:00Z
+REQ00042,USR0148,Organic,Organic waste reported near Bhavanipuram,"241, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536381,80.61109,Medium,Completed,,2026-09-01T22:00:00Z
+REQ00043,USR0102,Paper,Paper waste reported near Patamata,"25, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.499629,80.668181,Medium,Pending,,2026-08-05T09:00:00Z
+REQ00044,USR0044,Organic,Organic waste reported near Bhavanipuram,"218, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534058,80.609656,High,Assigned,,2026-12-05T02:00:00Z
+REQ00045,USR0112,Plastic,Plastic waste reported near Gunadala,"41, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.528986,80.649558,Medium,Completed,,2026-10-15T08:00:00Z
+REQ00046,USR0123,Plastic,Plastic waste reported near Auto Nagar,"169, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.477593,80.687175,Medium,Assigned,,2026-07-08T19:00:00Z
+REQ00047,USR0091,E-waste,E-waste waste reported near Patamata,"2, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501228,80.665235,High,Pending,,2026-08-23T06:00:00Z
+REQ00048,USR0065,Hazardous,Hazardous waste reported near Governorpet,"94, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518256,80.630245,Medium,Completed,,2026-07-22T21:00:00Z
+REQ00049,USR0118,Paper,Paper waste reported near Poranki,"100, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.454668,80.710522,Medium,Pending,,2026-08-03T04:00:00Z
+REQ00050,USR0132,General,General waste reported near Poranki,"205, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.452785,80.710687,Low,Completed,,2026-07-11T19:00:00Z
+REQ00051,USR0081,Plastic,Plastic waste reported near Moghalrajpuram,"30, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.506898,80.641161,Medium,Completed,,2026-09-27T21:00:00Z
+REQ00052,USR0091,Hazardous,Hazardous waste reported near Auto Nagar,"109, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.476115,80.690813,High,In Progress,,2026-07-17T20:00:00Z
+REQ00053,USR0104,Plastic,Plastic waste reported near Labbipet,"74, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.502842,80.640887,Medium,Pending,,2026-11-02T07:00:00Z
+REQ00054,USR0059,E-waste,E-waste waste reported near Benz Circle,"50, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.508091,80.650783,Medium,Cancelled,,2026-09-17T00:00:00Z
+REQ00055,USR0095,E-waste,E-waste waste reported near Poranki,"182, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.456039,80.709932,Low,Completed,,2026-09-03T03:00:00Z
+REQ00056,USR0077,Organic,Organic waste reported near Benz Circle,"58, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.506426,80.646009,Medium,Pending,,2026-10-21T15:00:00Z
+REQ00057,USR0056,Hazardous,Hazardous waste reported near Gunadala,"147, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.527685,80.651651,High,Pending,,2026-08-12T07:00:00Z
+REQ00058,USR0098,General,General waste reported near Suryaraopet,"140, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.511311,80.634551,High,Pending,,2026-07-31T23:00:00Z
+REQ00059,USR0099,Organic,Organic waste reported near Labbipet,"68, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.504091,80.6439,Medium,Pending,,2026-10-14T15:00:00Z
+REQ00060,USR0117,General,General waste reported near Governorpet,"177, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518404,80.631765,Medium,Completed,,2026-10-17T18:00:00Z
+REQ00061,USR0146,Plastic,Plastic waste reported near Moghalrajpuram,"53, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.510633,80.64042,Medium,Completed,,2026-07-12T20:00:00Z
+REQ00062,USR0132,Paper,Paper waste reported near Penamaluru,"75, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.483736,80.713604,High,Pending,,2026-08-01T19:00:00Z
+REQ00063,USR0049,E-waste,E-waste waste reported near Labbipet,"71, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.507202,80.639761,High,Completed,,2026-11-22T20:00:00Z
+REQ00064,USR0148,Paper,Paper waste reported near Patamata,"64, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501569,80.668057,Medium,Completed,,2026-11-09T02:00:00Z
+REQ00065,USR0095,General,General waste reported near Penamaluru,"97, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.484712,80.715802,High,Pending,,2026-07-08T16:00:00Z
+REQ00066,USR0077,General,General waste reported near Governorpet,"178, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.521918,80.629714,Urgent,Pending,,2026-09-04T08:00:00Z
+REQ00067,USR0053,General,General waste reported near Suryaraopet,"188, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.515833,80.635809,High,Pending,,2026-07-22T00:00:00Z
+REQ00068,USR0096,Plastic,Plastic waste reported near Governorpet,"212, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.517571,80.629111,High,Completed,,2026-08-02T12:00:00Z
+REQ00069,USR0114,Plastic,Plastic waste reported near Suryaraopet,"219, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.512912,80.634062,High,Completed,,2026-07-29T06:00:00Z
+REQ00070,USR0142,General,General waste reported near Benz Circle,"215, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505957,80.645745,High,Accepted,,2026-12-05T21:00:00Z
+REQ00071,USR0067,E-waste,E-waste waste reported near Poranki,"177, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.456456,80.712293,Medium,Completed,,2026-08-23T00:00:00Z
+REQ00072,USR0074,Paper,Paper waste reported near Bhavanipuram,"22, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534231,80.614423,Low,Completed,,2026-11-23T04:00:00Z
+REQ00073,USR0131,General,General waste reported near Auto Nagar,"194, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.476405,80.690933,High,Completed,,2026-07-09T15:00:00Z
+REQ00074,USR0058,Organic,Organic waste reported near Benz Circle,"152, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.504557,80.64908,Low,Completed,,2026-10-23T09:00:00Z
+REQ00075,USR0130,E-waste,E-waste waste reported near Gunadala,"34, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.529866,80.648374,Low,Completed,,2026-09-20T21:00:00Z
+REQ00076,USR0080,Paper,Paper waste reported near Governorpet,"36, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518596,80.63238,High,Pending,,2026-11-20T14:00:00Z
+REQ00077,USR0109,Organic,Organic waste reported near Labbipet,"145, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.502051,80.6429,Medium,Completed,,2026-06-26T20:00:00Z
+REQ00078,USR0061,General,General waste reported near Gunadala,"236, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.52947,80.651119,High,Accepted,,2026-10-23T04:00:00Z
+REQ00079,USR0117,Organic,Organic waste reported near Governorpet,"187, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518604,80.633279,Medium,In Progress,,2026-11-21T20:00:00Z
+REQ00080,USR0052,General,General waste reported near Moghalrajpuram,"64, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.50912,80.6406,Medium,Completed,,2026-10-14T16:00:00Z
+REQ00081,USR0068,Paper,Paper waste reported near Gunadala,"133, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.530642,80.648132,Medium,Completed,,2026-12-10T03:00:00Z
+REQ00082,USR0091,E-waste,E-waste waste reported near Labbipet,"29, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.503446,80.642828,Low,In Progress,,2026-12-03T17:00:00Z
+REQ00083,USR0091,Plastic,Plastic waste reported near Benz Circle,"221, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.508234,80.647525,Medium,Pending,,2026-09-15T14:00:00Z
+REQ00084,USR0117,Organic,Organic waste reported near Moghalrajpuram,"18, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.505883,80.638294,High,Accepted,,2026-08-18T22:00:00Z
+REQ00085,USR0133,General,General waste reported near Auto Nagar,"129, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.479603,80.689541,Medium,In Progress,,2026-08-09T15:00:00Z
+REQ00086,USR0061,Hazardous,Hazardous waste reported near Labbipet,"72, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.502502,80.639474,High,Cancelled,,2026-08-01T07:00:00Z
+REQ00087,USR0117,E-waste,E-waste waste reported near Moghalrajpuram,"163, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.510379,80.640899,Medium,Completed,,2026-08-01T14:00:00Z
+REQ00088,USR0150,General,General waste reported near Bhavanipuram,"62, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.532347,80.609517,Medium,Completed,,2026-06-21T11:00:00Z
+REQ00089,USR0081,Organic,Organic waste reported near Poranki,"171, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.45545,80.711444,Low,Completed,,2026-07-13T05:00:00Z
+REQ00090,USR0062,Organic,Organic waste reported near Gunadala,"128, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.532718,80.650138,High,Cancelled,,2026-11-11T02:00:00Z
+REQ00091,USR0058,Paper,Paper waste reported near Gunadala,"192, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.531687,80.648613,High,Completed,,2026-10-11T19:00:00Z
+REQ00092,USR0109,Paper,Paper waste reported near Benz Circle,"17, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.504778,80.65085,Medium,Completed,,2026-09-22T11:00:00Z
+REQ00093,USR0049,Paper,Paper waste reported near Poranki,"128, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.456156,80.708001,Low,Completed,,2026-08-22T08:00:00Z
+REQ00094,USR0056,General,General waste reported near Governorpet,"59, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520745,80.627515,High,Pending,,2026-07-23T03:00:00Z
+REQ00095,USR0088,E-waste,E-waste waste reported near Benz Circle,"99, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.508721,80.646074,Urgent,Completed,,2026-10-15T23:00:00Z
+REQ00096,USR0125,General,General waste reported near Benz Circle,"108, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.504547,80.64649,High,Completed,,2026-07-28T02:00:00Z
+REQ00097,USR0089,Hazardous,Hazardous waste reported near Suryaraopet,"31, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.513012,80.637412,Low,In Progress,,2026-10-08T22:00:00Z
+REQ00098,USR0101,Organic,Organic waste reported near Kanuru,"222, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.472694,80.692069,Medium,Pending,,2026-12-05T12:00:00Z
+REQ00099,USR0067,Paper,Paper waste reported near Kanuru,"75, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.474383,80.688823,Medium,Completed,,2026-08-23T00:00:00Z
+REQ00100,USR0140,E-waste,E-waste waste reported near Poranki,"199, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.452173,80.712403,High,Accepted,,2026-09-13T06:00:00Z
+REQ00101,USR0045,E-waste,E-waste waste reported near Patamata,"60, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.500249,80.667816,High,Completed,,2026-11-09T00:00:00Z
+REQ00102,USR0090,General,General waste reported near Benz Circle,"218, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.507628,80.646845,Medium,Cancelled,,2026-09-23T00:00:00Z
+REQ00103,USR0060,Organic,Organic waste reported near Patamata,"183, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.498679,80.664263,Medium,Pending,,2026-08-31T09:00:00Z
+REQ00104,USR0100,Paper,Paper waste reported near Kanuru,"250, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.475487,80.690485,Medium,Pending,,2026-09-02T02:00:00Z
+REQ00105,USR0114,Hazardous,Hazardous waste reported near Labbipet,"16, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.50461,80.644785,Medium,Pending,,2026-09-07T22:00:00Z
+REQ00106,USR0148,General,General waste reported near Bhavanipuram,"189, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.533958,80.611717,Medium,Completed,,2026-09-27T12:00:00Z
+REQ00107,USR0061,Organic,Organic waste reported near Patamata,"28, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.497986,80.666796,Medium,Completed,,2026-11-12T06:00:00Z
+REQ00108,USR0081,E-waste,E-waste waste reported near Kanuru,"119, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.47259,80.687719,Low,Pending,,2026-09-16T18:00:00Z
+REQ00109,USR0119,General,General waste reported near Labbipet,"11, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.50329,80.644139,Low,Completed,,2026-09-30T02:00:00Z
+REQ00110,USR0107,E-waste,E-waste waste reported near Gunadala,"13, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.531063,80.648561,Urgent,Assigned,,2026-10-14T13:00:00Z
+REQ00111,USR0137,Hazardous,Hazardous waste reported near Benz Circle,"141, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.504699,80.647772,High,In Progress,,2026-09-04T10:00:00Z
+REQ00112,USR0148,Organic,Organic waste reported near Moghalrajpuram,"200, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.511695,80.637784,High,Cancelled,,2026-11-16T00:00:00Z
+REQ00113,USR0052,General,General waste reported near Suryaraopet,"150, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.513517,80.637505,Low,Completed,,2026-06-24T04:00:00Z
+REQ00114,USR0145,E-waste,E-waste waste reported near Governorpet,"33, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.516852,80.632584,High,Completed,,2026-10-27T04:00:00Z
+REQ00115,USR0063,Organic,Organic waste reported near Governorpet,"237, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.519743,80.63243,Medium,Pending,,2026-12-06T10:00:00Z
+REQ00116,USR0064,E-waste,E-waste waste reported near Benz Circle,"91, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.504488,80.646123,Medium,Accepted,,2026-09-10T03:00:00Z
+REQ00117,USR0120,Hazardous,Hazardous waste reported near Moghalrajpuram,"63, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.509684,80.639993,High,In Progress,,2026-12-08T05:00:00Z
+REQ00118,USR0091,Paper,Paper waste reported near Poranki,"36, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453515,80.710856,High,Pending,,2026-12-01T22:00:00Z
+REQ00119,USR0090,Organic,Organic waste reported near Patamata,"201, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.50128,80.666878,High,Completed,,2026-07-08T07:00:00Z
+REQ00120,USR0091,Paper,Paper waste reported near Suryaraopet,"70, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.511079,80.633913,Medium,Completed,,2026-07-25T08:00:00Z
+REQ00121,USR0087,Hazardous,Hazardous waste reported near Bhavanipuram,"197, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.535504,80.610397,Low,Assigned,,2026-12-02T09:00:00Z
+REQ00122,USR0110,Paper,Paper waste reported near Patamata,"209, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501747,80.668422,High,Completed,,2026-07-01T17:00:00Z
+REQ00123,USR0149,Paper,Paper waste reported near Patamata,"217, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.498042,80.665419,Medium,Completed,,2026-07-22T12:00:00Z
+REQ00124,USR0045,Hazardous,Hazardous waste reported near Gunadala,"181, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.531203,80.652685,Medium,Completed,,2026-06-21T13:00:00Z
+REQ00125,USR0081,Hazardous,Hazardous waste reported near Penamaluru,"45, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.484943,80.712542,Medium,In Progress,,2026-10-29T09:00:00Z
+REQ00126,USR0042,E-waste,E-waste waste reported near Patamata,"85, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.502507,80.665209,Low,In Progress,,2026-12-11T08:00:00Z
+REQ00127,USR0044,Organic,Organic waste reported near Gunadala,"38, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.53052,80.652503,High,In Progress,,2026-11-01T14:00:00Z
+REQ00128,USR0132,Paper,Paper waste reported near Kanuru,"242, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.474973,80.690516,Medium,Completed,,2026-09-14T22:00:00Z
+REQ00129,USR0097,General,General waste reported near Suryaraopet,"203, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.513836,80.634923,Medium,Assigned,,2026-11-12T19:00:00Z
+REQ00130,USR0142,Hazardous,Hazardous waste reported near Gunadala,"92, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.528339,80.650534,Low,Pending,,2026-07-26T02:00:00Z
+REQ00131,USR0064,Plastic,Plastic waste reported near Bhavanipuram,"187, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.532011,80.613212,Medium,Completed,,2026-06-23T15:00:00Z
+REQ00132,USR0082,Hazardous,Hazardous waste reported near Penamaluru,"236, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.486853,80.715668,Medium,Completed,,2026-12-08T19:00:00Z
+REQ00133,USR0137,Paper,Paper waste reported near Governorpet,"20, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.517728,80.633394,Low,Completed,,2026-08-11T20:00:00Z
+REQ00134,USR0084,General,General waste reported near Governorpet,"115, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.516368,80.628758,High,Pending,,2026-06-28T04:00:00Z
+REQ00135,USR0042,General,General waste reported near Suryaraopet,"13, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.512316,80.636396,Urgent,In Progress,,2026-10-12T21:00:00Z
+REQ00136,USR0111,Paper,Paper waste reported near Auto Nagar,"97, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.475609,80.689877,High,Completed,,2026-08-12T12:00:00Z
+REQ00137,USR0099,Plastic,Plastic waste reported near Labbipet,"19, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.506795,80.6392,Low,Pending,,2026-06-24T17:00:00Z
+REQ00138,USR0063,Paper,Paper waste reported near Bhavanipuram,"228, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534253,80.613392,Medium,Completed,,2026-11-20T22:00:00Z
+REQ00139,USR0103,Hazardous,Hazardous waste reported near Governorpet,"181, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.516486,80.633155,Low,Pending,,2026-09-21T05:00:00Z
+REQ00140,USR0084,Organic,Organic waste reported near Auto Nagar,"53, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.480846,80.689456,Medium,Accepted,,2026-11-06T23:00:00Z
+REQ00141,USR0078,General,General waste reported near Gunadala,"77, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.528425,80.647298,Medium,Pending,,2026-07-31T16:00:00Z
+REQ00142,USR0042,Paper,Paper waste reported near Poranki,"110, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451526,80.711943,Medium,In Progress,,2026-11-07T23:00:00Z
+REQ00143,USR0068,Organic,Organic waste reported near Poranki,"44, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.454829,80.712862,Medium,In Progress,,2026-10-26T21:00:00Z
+REQ00144,USR0104,E-waste,E-waste waste reported near Governorpet,"230, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520266,80.628047,Medium,Completed,,2026-09-29T12:00:00Z
+REQ00145,USR0065,Paper,Paper waste reported near Moghalrajpuram,"115, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.506068,80.639638,Medium,Completed,,2026-09-13T12:00:00Z
+REQ00146,USR0138,Plastic,Plastic waste reported near Bhavanipuram,"179, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536005,80.609514,Medium,Completed,,2026-07-25T23:00:00Z
+REQ00147,USR0112,Plastic,Plastic waste reported near Kanuru,"16, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.476045,80.69191,Medium,Completed,,2026-09-02T06:00:00Z
+REQ00148,USR0072,Hazardous,Hazardous waste reported near Kanuru,"122, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.472793,80.689369,High,Cancelled,,2026-06-24T09:00:00Z
+REQ00149,USR0144,Hazardous,Hazardous waste reported near Benz Circle,"147, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.507265,80.648722,Low,Pending,,2026-08-10T06:00:00Z
+REQ00150,USR0145,Plastic,Plastic waste reported near Poranki,"50, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451757,80.70954,Urgent,Pending,,2026-11-02T19:00:00Z
+REQ00151,USR0148,Plastic,Plastic waste reported near Auto Nagar,"153, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.476547,80.692465,High,Completed,,2026-10-26T04:00:00Z
+REQ00152,USR0092,Hazardous,Hazardous waste reported near Governorpet,"142, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518257,80.629157,Medium,Completed,,2026-11-24T12:00:00Z
+REQ00153,USR0108,Hazardous,Hazardous waste reported near Benz Circle,"201, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505718,80.647487,Low,Completed,,2026-06-20T05:00:00Z
+REQ00154,USR0114,Organic,Organic waste reported near Penamaluru,"200, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.482606,80.713717,Medium,Pending,,2026-07-20T21:00:00Z
+REQ00155,USR0125,E-waste,E-waste waste reported near Suryaraopet,"125, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.513432,80.634838,Low,Completed,,2026-09-02T16:00:00Z
+REQ00156,USR0129,Hazardous,Hazardous waste reported near Auto Nagar,"178, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.47741,80.689375,High,Cancelled,,2026-11-10T05:00:00Z
+REQ00157,USR0102,General,General waste reported near Gunadala,"236, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.528612,80.649235,Medium,Completed,,2026-10-17T23:00:00Z
+REQ00158,USR0131,E-waste,E-waste waste reported near Bhavanipuram,"176, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.532589,80.614213,Low,Completed,,2026-09-28T16:00:00Z
+REQ00159,USR0135,Paper,Paper waste reported near Gunadala,"107, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.53063,80.647536,Medium,Pending,,2026-08-25T14:00:00Z
+REQ00160,USR0147,Paper,Paper waste reported near Auto Nagar,"15, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.478092,80.687954,Medium,Pending,,2026-08-14T08:00:00Z
+REQ00161,USR0114,Hazardous,Hazardous waste reported near Kanuru,"8, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.472042,80.692251,Medium,Pending,,2026-09-04T20:00:00Z
+REQ00162,USR0048,E-waste,E-waste waste reported near Benz Circle,"236, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505362,80.646195,Medium,Pending,,2026-10-14T23:00:00Z
+REQ00163,USR0057,General,General waste reported near Poranki,"175, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451183,80.709235,Medium,Completed,,2026-08-09T12:00:00Z
+REQ00164,USR0086,Hazardous,Hazardous waste reported near Moghalrajpuram,"89, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.506781,80.642367,High,Completed,,2026-08-17T06:00:00Z
+REQ00165,USR0091,Organic,Organic waste reported near Gunadala,"13, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.527977,80.650434,Urgent,Pending,,2026-11-23T15:00:00Z
+REQ00166,USR0068,General,General waste reported near Patamata,"69, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.50091,80.66708,High,Accepted,,2026-07-04T17:00:00Z
+REQ00167,USR0124,Plastic,Plastic waste reported near Labbipet,"45, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505607,80.639051,Medium,In Progress,,2026-12-14T09:00:00Z
+REQ00168,USR0090,E-waste,E-waste waste reported near Bhavanipuram,"219, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534092,80.610512,Medium,Completed,,2026-07-05T16:00:00Z
+REQ00169,USR0116,E-waste,E-waste waste reported near Labbipet,"27, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.502044,80.644997,Urgent,Completed,,2026-08-05T05:00:00Z
+REQ00170,USR0119,Hazardous,Hazardous waste reported near Suryaraopet,"73, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.511791,80.632649,Low,Completed,,2026-07-26T04:00:00Z
+REQ00171,USR0075,Paper,Paper waste reported near Bhavanipuram,"168, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536267,80.614354,Medium,In Progress,,2026-07-06T14:00:00Z
+REQ00172,USR0145,Organic,Organic waste reported near Moghalrajpuram,"220, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.510614,80.6406,High,In Progress,,2026-08-06T17:00:00Z
+REQ00173,USR0125,Organic,Organic waste reported near Labbipet,"128, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.507985,80.640557,Medium,Pending,,2026-11-11T01:00:00Z
+REQ00174,USR0115,General,General waste reported near Auto Nagar,"209, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.476139,80.691359,Medium,Accepted,,2026-12-07T06:00:00Z
+REQ00175,USR0087,General,General waste reported near Kanuru,"130, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.472801,80.68802,High,Completed,,2026-07-06T09:00:00Z
+REQ00176,USR0102,Organic,Organic waste reported near Kanuru,"33, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.475446,80.691351,Medium,Completed,,2026-10-31T15:00:00Z
+REQ00177,USR0053,General,General waste reported near Moghalrajpuram,"57, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.507932,80.641465,Medium,Completed,,2026-06-25T14:00:00Z
+REQ00178,USR0079,Hazardous,Hazardous waste reported near Suryaraopet,"119, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.515107,80.634823,High,Pending,,2026-09-12T16:00:00Z
+REQ00179,USR0102,Organic,Organic waste reported near Penamaluru,"228, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.483167,80.712719,High,Pending,,2026-07-21T05:00:00Z
+REQ00180,USR0061,Organic,Organic waste reported near Kanuru,"36, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.476954,80.689056,Urgent,Cancelled,,2026-10-01T11:00:00Z
+REQ00181,USR0065,General,General waste reported near Poranki,"200, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451485,80.708996,Urgent,Completed,,2026-11-10T14:00:00Z
+REQ00182,USR0099,Organic,Organic waste reported near Suryaraopet,"71, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.511256,80.636641,Medium,Completed,,2026-07-07T23:00:00Z
+REQ00183,USR0120,Plastic,Plastic waste reported near Moghalrajpuram,"112, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.509601,80.63942,Urgent,Completed,,2026-08-13T22:00:00Z
+REQ00184,USR0067,Hazardous,Hazardous waste reported near Auto Nagar,"188, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.477239,80.687084,Medium,Completed,,2026-12-15T23:00:00Z
+REQ00185,USR0042,General,General waste reported near Kanuru,"161, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.475402,80.688358,High,Completed,,2026-10-30T00:00:00Z
+REQ00186,USR0106,E-waste,E-waste waste reported near Bhavanipuram,"151, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.533837,80.609392,Low,Completed,,2026-11-13T21:00:00Z
+REQ00187,USR0118,Hazardous,Hazardous waste reported near Bhavanipuram,"135, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534027,80.614328,Urgent,Completed,,2026-08-22T01:00:00Z
+REQ00188,USR0063,Plastic,Plastic waste reported near Suryaraopet,"243, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.515441,80.636872,Low,Completed,,2026-08-13T13:00:00Z
+REQ00189,USR0044,General,General waste reported near Patamata,"151, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.500028,80.664739,High,Completed,,2026-11-13T18:00:00Z
+REQ00190,USR0140,Paper,Paper waste reported near Benz Circle,"137, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.506939,80.648564,Low,Completed,,2026-09-11T04:00:00Z
+REQ00191,USR0130,Organic,Organic waste reported near Governorpet,"30, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518801,80.629782,Medium,Completed,,2026-07-03T00:00:00Z
+REQ00192,USR0130,Plastic,Plastic waste reported near Poranki,"176, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.454782,80.708807,High,Completed,,2026-06-20T20:00:00Z
+REQ00193,USR0119,Hazardous,Hazardous waste reported near Labbipet,"180, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.502823,80.643984,Low,Completed,,2026-08-05T16:00:00Z
+REQ00194,USR0056,Paper,Paper waste reported near Gunadala,"201, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.527638,80.648192,Low,Cancelled,,2026-07-11T21:00:00Z
+REQ00195,USR0132,Paper,Paper waste reported near Bhavanipuram,"105, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.533772,80.609236,Medium,Pending,,2026-08-05T18:00:00Z
+REQ00196,USR0072,Paper,Paper waste reported near Patamata,"1, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.497076,80.664534,Low,Completed,,2026-06-23T09:00:00Z
+REQ00197,USR0053,Plastic,Plastic waste reported near Penamaluru,"200, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.48507,80.716341,Low,Completed,,2026-06-28T09:00:00Z
+REQ00198,USR0079,E-waste,E-waste waste reported near Bhavanipuram,"68, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534786,80.609599,Low,Completed,,2026-07-05T17:00:00Z
+REQ00199,USR0082,General,General waste reported near Benz Circle,"110, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.507631,80.64557,High,Accepted,,2026-10-03T13:00:00Z
+REQ00200,USR0124,General,General waste reported near Benz Circle,"44, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505172,80.650367,Urgent,Assigned,,2026-12-14T20:00:00Z
+REQ00201,USR0065,Paper,Paper waste reported near Bhavanipuram,"30, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534405,80.614774,Medium,Completed,,2026-11-23T13:00:00Z
+REQ00202,USR0125,E-waste,E-waste waste reported near Auto Nagar,"227, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.479781,80.687678,High,Pending,,2026-06-23T09:00:00Z
+REQ00203,USR0117,E-waste,E-waste waste reported near Benz Circle,"124, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.508014,80.64907,Low,Completed,,2026-11-06T21:00:00Z
+REQ00204,USR0129,Organic,Organic waste reported near Auto Nagar,"226, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.480031,80.692841,Low,Completed,,2026-09-16T05:00:00Z
+REQ00205,USR0047,E-waste,E-waste waste reported near Poranki,"17, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.45257,80.708885,High,Completed,,2026-11-18T11:00:00Z
+REQ00206,USR0134,Hazardous,Hazardous waste reported near Labbipet,"145, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.503344,80.644735,High,Accepted,,2026-08-04T01:00:00Z
+REQ00207,USR0121,General,General waste reported near Kanuru,"25, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.473597,80.69136,Medium,Completed,,2026-08-05T02:00:00Z
+REQ00208,USR0061,E-waste,E-waste waste reported near Labbipet,"215, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.506959,80.644352,Medium,Completed,,2026-06-26T04:00:00Z
+REQ00209,USR0150,Hazardous,Hazardous waste reported near Benz Circle,"121, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.508311,80.650216,Low,Pending,,2026-07-05T19:00:00Z
+REQ00210,USR0077,Paper,Paper waste reported near Poranki,"13, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.454042,80.710303,Medium,Completed,,2026-09-25T17:00:00Z
+REQ00211,USR0144,E-waste,E-waste waste reported near Patamata,"147, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.499689,80.66914,Medium,Completed,,2026-11-26T10:00:00Z
+REQ00212,USR0044,General,General waste reported near Governorpet,"27, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518721,80.627715,Medium,Completed,,2026-08-11T01:00:00Z
+REQ00213,USR0080,General,General waste reported near Governorpet,"228, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.51935,80.628741,High,Cancelled,,2026-07-15T05:00:00Z
+REQ00214,USR0150,Plastic,Plastic waste reported near Suryaraopet,"117, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.511992,80.636604,Medium,Accepted,,2026-09-14T23:00:00Z
+REQ00215,USR0099,General,General waste reported near Gunadala,"30, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.527585,80.650953,Low,Completed,,2026-07-01T13:00:00Z
+REQ00216,USR0108,Hazardous,Hazardous waste reported near Suryaraopet,"96, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.514213,80.632275,Low,Completed,,2026-07-07T15:00:00Z
+REQ00217,USR0120,Paper,Paper waste reported near Moghalrajpuram,"51, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.506925,80.642581,Medium,Completed,,2026-09-03T21:00:00Z
+REQ00218,USR0055,Paper,Paper waste reported near Poranki,"194, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453487,80.71256,High,Completed,,2026-10-29T02:00:00Z
+REQ00219,USR0126,E-waste,E-waste waste reported near Penamaluru,"151, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.487737,80.712808,Medium,Pending,,2026-11-15T10:00:00Z
+REQ00220,USR0149,E-waste,E-waste waste reported near Kanuru,"150, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.473898,80.69005,High,Assigned,,2026-12-04T07:00:00Z
+REQ00221,USR0135,Plastic,Plastic waste reported near Moghalrajpuram,"209, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.50657,80.639324,Medium,Completed,,2026-06-22T06:00:00Z
+REQ00222,USR0119,E-waste,E-waste waste reported near Suryaraopet,"235, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.514155,80.633489,Medium,In Progress,,2026-08-09T12:00:00Z
+REQ00223,USR0059,Plastic,Plastic waste reported near Suryaraopet,"106, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.513615,80.637319,Medium,Completed,,2026-10-02T10:00:00Z
+REQ00224,USR0136,General,General waste reported near Gunadala,"240, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.530321,80.648304,Medium,Completed,,2026-07-29T14:00:00Z
+REQ00225,USR0128,Paper,Paper waste reported near Gunadala,"34, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.532888,80.650901,Urgent,Pending,,2026-10-03T03:00:00Z
+REQ00226,USR0083,General,General waste reported near Kanuru,"182, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.471692,80.689113,Medium,Pending,,2026-07-31T02:00:00Z
+REQ00227,USR0128,E-waste,E-waste waste reported near Penamaluru,"192, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.487363,80.715203,High,Completed,,2026-06-29T02:00:00Z
+REQ00228,USR0045,Organic,Organic waste reported near Auto Nagar,"98, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.475872,80.691022,Low,Pending,,2026-12-13T08:00:00Z
+REQ00229,USR0060,Paper,Paper waste reported near Moghalrajpuram,"215, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.506172,80.641706,Medium,Pending,,2026-10-04T03:00:00Z
+REQ00230,USR0055,E-waste,E-waste waste reported near Kanuru,"158, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.476208,80.691437,High,Completed,,2026-12-08T13:00:00Z
+REQ00231,USR0072,E-waste,E-waste waste reported near Gunadala,"131, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.531706,80.651793,Medium,Completed,,2026-07-04T07:00:00Z
+REQ00232,USR0095,E-waste,E-waste waste reported near Labbipet,"245, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.506729,80.643111,Urgent,Pending,,2026-12-04T12:00:00Z
+REQ00233,USR0067,Paper,Paper waste reported near Benz Circle,"159, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.508413,80.650163,Medium,Completed,,2026-12-13T01:00:00Z
+REQ00234,USR0124,General,General waste reported near Patamata,"95, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501531,80.66728,Medium,Assigned,,2026-07-07T02:00:00Z
+REQ00235,USR0064,E-waste,E-waste waste reported near Gunadala,"175, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.527447,80.652775,High,Completed,,2026-10-28T15:00:00Z
+REQ00236,USR0077,E-waste,E-waste waste reported near Governorpet,"143, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.517885,80.628466,High,Completed,,2026-09-11T23:00:00Z
+REQ00237,USR0061,General,General waste reported near Benz Circle,"11, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.504122,80.646936,Low,Pending,,2026-09-23T10:00:00Z
+REQ00238,USR0104,Paper,Paper waste reported near Labbipet,"203, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505436,80.641149,High,Pending,,2026-07-12T03:00:00Z
+REQ00239,USR0108,Plastic,Plastic waste reported near Suryaraopet,"18, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.514718,80.632956,Medium,In Progress,,2026-08-04T17:00:00Z
+REQ00240,USR0069,Plastic,Plastic waste reported near Auto Nagar,"170, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.476991,80.689165,Medium,Pending,,2026-11-23T13:00:00Z
+REQ00241,USR0147,Hazardous,Hazardous waste reported near Penamaluru,"193, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.487887,80.712053,High,In Progress,,2026-08-03T09:00:00Z
+REQ00242,USR0121,Hazardous,Hazardous waste reported near Poranki,"63, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.456753,80.711095,Medium,Completed,,2026-10-16T04:00:00Z
+REQ00243,USR0134,Hazardous,Hazardous waste reported near Governorpet,"73, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.516448,80.630601,High,Pending,,2026-09-09T16:00:00Z
+REQ00244,USR0047,E-waste,E-waste waste reported near Kanuru,"76, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.47639,80.688155,Medium,Pending,,2026-08-08T10:00:00Z
+REQ00245,USR0042,Hazardous,Hazardous waste reported near Governorpet,"161, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.516693,80.631522,High,Completed,,2026-11-04T07:00:00Z
+REQ00246,USR0110,Plastic,Plastic waste reported near Labbipet,"213, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.506216,80.644857,High,Completed,,2026-08-30T21:00:00Z
+REQ00247,USR0061,General,General waste reported near Labbipet,"7, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.504755,80.64099,Low,Completed,,2026-11-28T01:00:00Z
+REQ00248,USR0051,Hazardous,Hazardous waste reported near Benz Circle,"148, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.50813,80.650466,Medium,Completed,,2026-11-01T16:00:00Z
+REQ00249,USR0082,E-waste,E-waste waste reported near Poranki,"5, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453337,80.70771,Low,Completed,,2026-07-08T12:00:00Z
+REQ00250,USR0116,General,General waste reported near Gunadala,"12, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.531205,80.647436,High,Completed,,2026-07-11T22:00:00Z
+REQ00251,USR0119,Paper,Paper waste reported near Governorpet,"23, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.517989,80.63306,Medium,Completed,,2026-10-03T03:00:00Z
+REQ00252,USR0110,Plastic,Plastic waste reported near Labbipet,"57, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.502818,80.641346,High,Pending,,2026-12-09T09:00:00Z
+REQ00253,USR0080,Plastic,Plastic waste reported near Kanuru,"174, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.476322,80.692792,High,Pending,,2026-10-02T04:00:00Z
+REQ00254,USR0113,Hazardous,Hazardous waste reported near Labbipet,"37, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.502739,80.63903,Medium,Pending,,2026-09-13T00:00:00Z
+REQ00255,USR0068,Paper,Paper waste reported near Kanuru,"192, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.475449,80.691356,Medium,Completed,,2026-07-29T22:00:00Z
+REQ00256,USR0065,Plastic,Plastic waste reported near Labbipet,"57, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505701,80.640516,Low,Completed,,2026-08-07T20:00:00Z
+REQ00257,USR0101,Hazardous,Hazardous waste reported near Labbipet,"166, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505298,80.640744,Low,Completed,,2026-07-24T23:00:00Z
+REQ00258,USR0104,Hazardous,Hazardous waste reported near Governorpet,"244, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518285,80.628269,High,Pending,,2026-10-27T01:00:00Z
+REQ00259,USR0066,Organic,Organic waste reported near Governorpet,"82, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.519215,80.62947,High,In Progress,,2026-10-05T05:00:00Z
+REQ00260,USR0114,Hazardous,Hazardous waste reported near Gunadala,"94, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.531846,80.652752,Low,Completed,,2026-07-20T20:00:00Z
+REQ00261,USR0136,General,General waste reported near Suryaraopet,"165, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.512617,80.637041,Low,In Progress,,2026-10-14T17:00:00Z
+REQ00262,USR0099,E-waste,E-waste waste reported near Gunadala,"92, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.531649,80.649922,Low,Completed,,2026-09-23T09:00:00Z
+REQ00263,USR0147,Paper,Paper waste reported near Labbipet,"36, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.507348,80.640179,High,Completed,,2026-07-14T22:00:00Z
+REQ00264,USR0044,Organic,Organic waste reported near Labbipet,"218, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505043,80.639187,Medium,Completed,,2026-11-27T01:00:00Z
+REQ00265,USR0112,Organic,Organic waste reported near Auto Nagar,"67, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.478261,80.692992,Medium,Completed,,2026-07-18T18:00:00Z
+REQ00266,USR0140,Plastic,Plastic waste reported near Moghalrajpuram,"151, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.510199,80.638746,Medium,Completed,,2026-09-14T12:00:00Z
+REQ00267,USR0106,Paper,Paper waste reported near Kanuru,"3, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.474976,80.692088,High,Completed,,2026-11-23T12:00:00Z
+REQ00268,USR0059,Hazardous,Hazardous waste reported near Penamaluru,"115, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.482955,80.715398,Medium,Completed,,2026-06-24T19:00:00Z
+REQ00269,USR0070,Organic,Organic waste reported near Moghalrajpuram,"195, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.508726,80.637377,Medium,Completed,,2026-08-15T13:00:00Z
+REQ00270,USR0143,Hazardous,Hazardous waste reported near Benz Circle,"93, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505529,80.650507,High,Completed,,2026-06-28T18:00:00Z
+REQ00271,USR0132,Organic,Organic waste reported near Benz Circle,"248, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.506328,80.649978,High,Completed,,2026-07-03T14:00:00Z
+REQ00272,USR0064,Hazardous,Hazardous waste reported near Bhavanipuram,"97, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.535922,80.611192,High,Completed,,2026-07-21T07:00:00Z
+REQ00273,USR0070,E-waste,E-waste waste reported near Governorpet,"133, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518735,80.632403,Medium,Accepted,,2026-08-06T16:00:00Z
+REQ00274,USR0059,Hazardous,Hazardous waste reported near Poranki,"113, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451994,80.707463,Medium,Completed,,2026-07-16T00:00:00Z
+REQ00275,USR0088,Plastic,Plastic waste reported near Patamata,"155, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501304,80.66471,Medium,Completed,,2026-11-08T19:00:00Z
+REQ00276,USR0103,General,General waste reported near Suryaraopet,"123, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.511264,80.632967,High,Completed,,2026-11-17T09:00:00Z
+REQ00277,USR0115,Plastic,Plastic waste reported near Benz Circle,"152, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.504167,80.648777,Low,Completed,,2026-10-15T23:00:00Z
+REQ00278,USR0075,Plastic,Plastic waste reported near Penamaluru,"237, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.48308,80.717749,Medium,Completed,,2026-11-09T23:00:00Z
+REQ00279,USR0135,General,General waste reported near Penamaluru,"170, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.486928,80.717684,Medium,Completed,,2026-07-07T00:00:00Z
+REQ00280,USR0070,Plastic,Plastic waste reported near Penamaluru,"213, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.484465,80.712856,Medium,In Progress,,2026-08-18T09:00:00Z
+REQ00281,USR0075,Hazardous,Hazardous waste reported near Moghalrajpuram,"43, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.510145,80.639056,Medium,Completed,,2026-07-10T03:00:00Z
+REQ00282,USR0091,E-waste,E-waste waste reported near Penamaluru,"34, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.482651,80.713214,High,Completed,,2026-11-29T17:00:00Z
+REQ00283,USR0119,Plastic,Plastic waste reported near Kanuru,"25, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.472065,80.69241,Medium,Accepted,,2026-06-24T11:00:00Z
+REQ00284,USR0103,Organic,Organic waste reported near Kanuru,"169, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.471782,80.690621,High,Accepted,,2026-08-10T21:00:00Z
+REQ00285,USR0095,Hazardous,Hazardous waste reported near Labbipet,"95, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.507249,80.643186,Medium,Completed,,2026-07-03T11:00:00Z
+REQ00286,USR0144,Hazardous,Hazardous waste reported near Poranki,"190, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.456447,80.712023,Medium,Cancelled,,2026-09-10T13:00:00Z
+REQ00287,USR0140,E-waste,E-waste waste reported near Auto Nagar,"60, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.480461,80.687503,Medium,Completed,,2026-11-12T16:00:00Z
+REQ00288,USR0042,Plastic,Plastic waste reported near Kanuru,"182, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.475462,80.687043,Medium,Accepted,,2026-09-03T16:00:00Z
+REQ00289,USR0068,General,General waste reported near Kanuru,"177, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.475826,80.689453,Low,Pending,,2026-12-15T12:00:00Z
+REQ00290,USR0075,Paper,Paper waste reported near Auto Nagar,"219, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.478217,80.690388,Medium,Completed,,2026-07-03T06:00:00Z
+REQ00291,USR0112,E-waste,E-waste waste reported near Labbipet,"201, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505345,80.640072,Medium,Cancelled,,2026-09-06T18:00:00Z
+REQ00292,USR0086,Hazardous,Hazardous waste reported near Poranki,"199, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.455233,80.711415,High,Assigned,,2026-10-13T15:00:00Z
+REQ00293,USR0099,Plastic,Plastic waste reported near Labbipet,"201, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.506196,80.639971,Medium,Completed,,2026-11-16T01:00:00Z
+REQ00294,USR0131,Hazardous,Hazardous waste reported near Auto Nagar,"176, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.479241,80.687964,Urgent,Pending,,2026-09-21T07:00:00Z
+REQ00295,USR0118,E-waste,E-waste waste reported near Benz Circle,"112, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.503729,80.646579,Medium,Pending,,2026-11-23T20:00:00Z
+REQ00296,USR0093,E-waste,E-waste waste reported near Penamaluru,"158, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.485937,80.713719,Urgent,Completed,,2026-12-07T01:00:00Z
+REQ00297,USR0098,E-waste,E-waste waste reported near Benz Circle,"3, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.50441,80.648941,High,In Progress,,2026-11-02T04:00:00Z
+REQ00298,USR0107,Hazardous,Hazardous waste reported near Bhavanipuram,"133, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536191,80.612691,High,Completed,,2026-10-28T23:00:00Z
+REQ00299,USR0062,Organic,Organic waste reported near Suryaraopet,"23, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.515981,80.636678,Medium,In Progress,,2026-10-16T04:00:00Z
+REQ00300,USR0108,Plastic,Plastic waste reported near Auto Nagar,"4, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.479422,80.687412,Low,Pending,,2026-09-04T06:00:00Z
+REQ00301,USR0086,Paper,Paper waste reported near Bhavanipuram,"247, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536893,80.610358,Urgent,Pending,,2026-07-26T06:00:00Z
+REQ00302,USR0075,Organic,Organic waste reported near Poranki,"45, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453443,80.707639,Low,Completed,,2026-09-04T06:00:00Z
+REQ00303,USR0074,Hazardous,Hazardous waste reported near Bhavanipuram,"225, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.535227,80.61376,Medium,Completed,,2026-09-20T21:00:00Z
+REQ00304,USR0140,E-waste,E-waste waste reported near Poranki,"63, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.455545,80.712767,Medium,Completed,,2026-09-11T06:00:00Z
+REQ00305,USR0056,E-waste,E-waste waste reported near Poranki,"67, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451405,80.710802,Urgent,Completed,,2026-07-20T00:00:00Z
+REQ00306,USR0094,Paper,Paper waste reported near Labbipet,"245, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.504119,80.642214,High,In Progress,,2026-06-20T17:00:00Z
+REQ00307,USR0093,Organic,Organic waste reported near Bhavanipuram,"173, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536493,80.611052,Medium,Pending,,2026-10-14T15:00:00Z
+REQ00308,USR0069,Paper,Paper waste reported near Moghalrajpuram,"229, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.509242,80.638097,High,Completed,,2026-08-17T14:00:00Z
+REQ00309,USR0072,Plastic,Plastic waste reported near Patamata,"189, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.498452,80.665592,Medium,Pending,,2026-08-11T01:00:00Z
+REQ00310,USR0141,Plastic,Plastic waste reported near Patamata,"28, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.497719,80.664471,Urgent,Pending,,2026-07-11T13:00:00Z
+REQ00311,USR0047,Hazardous,Hazardous waste reported near Poranki,"218, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453894,80.710724,Medium,Completed,,2026-07-13T00:00:00Z
+REQ00312,USR0139,Plastic,Plastic waste reported near Penamaluru,"235, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.485067,80.714387,High,In Progress,,2026-10-07T09:00:00Z
+REQ00313,USR0103,E-waste,E-waste waste reported near Moghalrajpuram,"241, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.509045,80.640015,Medium,Completed,,2026-12-03T08:00:00Z
+REQ00314,USR0131,Organic,Organic waste reported near Labbipet,"133, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.50476,80.643135,Low,Completed,,2026-11-02T10:00:00Z
+REQ00315,USR0083,Organic,Organic waste reported near Patamata,"93, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.500677,80.665558,Medium,Completed,,2026-09-10T06:00:00Z
+REQ00316,USR0085,Hazardous,Hazardous waste reported near Patamata,"94, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.498103,80.666544,Medium,Pending,,2026-10-09T09:00:00Z
+REQ00317,USR0099,Paper,Paper waste reported near Suryaraopet,"47, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.513428,80.637876,High,Completed,,2026-09-14T12:00:00Z
+REQ00318,USR0097,Hazardous,Hazardous waste reported near Governorpet,"220, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518585,80.628375,Urgent,Completed,,2026-10-08T17:00:00Z
+REQ00319,USR0095,Plastic,Plastic waste reported near Moghalrajpuram,"128, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.506607,80.64236,Medium,In Progress,,2026-08-18T00:00:00Z
+REQ00320,USR0074,Paper,Paper waste reported near Kanuru,"144, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.476151,80.687286,Low,Completed,,2026-09-27T09:00:00Z
+REQ00321,USR0102,Paper,Paper waste reported near Moghalrajpuram,"215, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.509579,80.639699,Medium,Pending,,2026-12-01T18:00:00Z
+REQ00322,USR0145,Hazardous,Hazardous waste reported near Suryaraopet,"66, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.512065,80.634471,Medium,Completed,,2026-09-15T07:00:00Z
+REQ00323,USR0115,Hazardous,Hazardous waste reported near Labbipet,"167, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505895,80.640047,High,Completed,,2026-07-14T18:00:00Z
+REQ00324,USR0104,Hazardous,Hazardous waste reported near Suryaraopet,"199, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.514419,80.637338,Medium,Completed,,2026-09-24T03:00:00Z
+REQ00325,USR0063,Plastic,Plastic waste reported near Bhavanipuram,"164, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536846,80.611024,Medium,Completed,,2026-08-20T04:00:00Z
+REQ00326,USR0062,Organic,Organic waste reported near Penamaluru,"88, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.483369,80.713901,Medium,Pending,,2026-09-04T22:00:00Z
+REQ00327,USR0076,E-waste,E-waste waste reported near Bhavanipuram,"228, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534669,80.614177,Medium,Completed,,2026-07-15T04:00:00Z
+REQ00328,USR0063,E-waste,E-waste waste reported near Penamaluru,"48, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.487125,80.71275,Medium,Pending,,2026-08-05T10:00:00Z
+REQ00329,USR0068,Organic,Organic waste reported near Bhavanipuram,"43, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534382,80.609573,Urgent,Cancelled,,2026-06-20T01:00:00Z
+REQ00330,USR0140,Organic,Organic waste reported near Poranki,"102, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.454144,80.712976,Low,Completed,,2026-07-29T23:00:00Z
+REQ00331,USR0091,General,General waste reported near Penamaluru,"80, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.483376,80.716426,Medium,Completed,,2026-11-07T22:00:00Z
+REQ00332,USR0045,Plastic,Plastic waste reported near Moghalrajpuram,"9, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.509781,80.642162,Medium,In Progress,,2026-11-13T08:00:00Z
+REQ00333,USR0112,Paper,Paper waste reported near Poranki,"114, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451811,80.712691,Medium,Completed,,2026-08-19T07:00:00Z
+REQ00334,USR0137,General,General waste reported near Penamaluru,"163, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.487264,80.71461,Medium,Pending,,2026-07-17T10:00:00Z
+REQ00335,USR0111,E-waste,E-waste waste reported near Kanuru,"59, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.475828,80.689651,Medium,Assigned,,2026-09-28T13:00:00Z
+REQ00336,USR0042,Organic,Organic waste reported near Bhavanipuram,"134, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536892,80.614088,Medium,Cancelled,,2026-11-07T15:00:00Z
+REQ00337,USR0104,General,General waste reported near Poranki,"243, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.455533,80.708798,High,Pending,,2026-08-03T00:00:00Z
+REQ00338,USR0112,Organic,Organic waste reported near Bhavanipuram,"96, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.533131,80.614293,Medium,Cancelled,,2026-07-17T17:00:00Z
+REQ00339,USR0124,General,General waste reported near Patamata,"100, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501971,80.665324,Low,Completed,,2026-11-05T02:00:00Z
+REQ00340,USR0145,Hazardous,Hazardous waste reported near Labbipet,"178, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.506108,80.640708,High,Pending,,2026-10-16T08:00:00Z
+REQ00341,USR0065,Organic,Organic waste reported near Bhavanipuram,"35, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.533738,80.612821,Medium,Completed,,2026-09-02T18:00:00Z
+REQ00342,USR0066,E-waste,E-waste waste reported near Bhavanipuram,"83, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.532116,80.609298,Medium,Accepted,,2026-06-20T05:00:00Z
+REQ00343,USR0058,Paper,Paper waste reported near Moghalrajpuram,"184, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.50843,80.637049,Low,Pending,,2026-11-20T15:00:00Z
+REQ00344,USR0095,Paper,Paper waste reported near Benz Circle,"80, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.507914,80.64799,Medium,In Progress,,2026-08-12T18:00:00Z
+REQ00345,USR0149,Organic,Organic waste reported near Gunadala,"193, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.53271,80.647336,High,Assigned,,2026-12-08T14:00:00Z
+REQ00346,USR0066,Plastic,Plastic waste reported near Governorpet,"230, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.521349,80.632404,High,Completed,,2026-07-30T09:00:00Z
+REQ00347,USR0073,E-waste,E-waste waste reported near Governorpet,"189, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.522267,80.628695,High,Pending,,2026-10-14T12:00:00Z
+REQ00348,USR0102,Plastic,Plastic waste reported near Governorpet,"100, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520389,80.629373,Medium,Completed,,2026-08-05T03:00:00Z
+REQ00349,USR0108,Hazardous,Hazardous waste reported near Labbipet,"32, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.50352,80.642831,Low,Accepted,,2026-12-06T01:00:00Z
+REQ00350,USR0072,Organic,Organic waste reported near Benz Circle,"163, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505805,80.64509,High,Cancelled,,2026-06-29T18:00:00Z
+REQ00351,USR0043,Plastic,Plastic waste reported near Penamaluru,"249, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.482252,80.716701,Medium,Completed,,2026-11-16T12:00:00Z
+REQ00352,USR0073,Organic,Organic waste reported near Penamaluru,"41, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.485,80.716116,Medium,Pending,,2026-11-07T13:00:00Z
+REQ00353,USR0124,Paper,Paper waste reported near Labbipet,"40, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.506208,80.643749,Low,Completed,,2026-12-01T23:00:00Z
+REQ00354,USR0138,General,General waste reported near Patamata,"89, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501833,80.666632,Low,Pending,,2026-09-26T07:00:00Z
+REQ00355,USR0059,General,General waste reported near Gunadala,"65, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.532392,80.649912,Medium,Completed,,2026-09-11T13:00:00Z
+REQ00356,USR0066,E-waste,E-waste waste reported near Bhavanipuram,"146, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.53312,80.611086,High,In Progress,,2026-07-31T02:00:00Z
+REQ00357,USR0050,Plastic,Plastic waste reported near Bhavanipuram,"136, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.53293,80.610774,Medium,Completed,,2026-07-16T07:00:00Z
+REQ00358,USR0106,General,General waste reported near Suryaraopet,"98, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.514402,80.637298,Medium,Completed,,2026-08-23T00:00:00Z
+REQ00359,USR0134,Paper,Paper waste reported near Suryaraopet,"17, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.51395,80.635234,Medium,Pending,,2026-07-11T17:00:00Z
+REQ00360,USR0061,Hazardous,Hazardous waste reported near Kanuru,"157, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.472699,80.689459,Medium,Completed,,2026-06-25T09:00:00Z
+REQ00361,USR0047,Organic,Organic waste reported near Governorpet,"214, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.521927,80.628572,Low,Pending,,2026-08-05T03:00:00Z
+REQ00362,USR0046,Organic,Organic waste reported near Governorpet,"147, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520151,80.629832,Medium,Completed,,2026-08-14T18:00:00Z
+REQ00363,USR0048,Paper,Paper waste reported near Penamaluru,"94, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.483324,80.716307,Low,Completed,,2026-06-20T06:00:00Z
+REQ00364,USR0101,Organic,Organic waste reported near Patamata,"206, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.500834,80.666166,High,Completed,,2026-07-02T09:00:00Z
+REQ00365,USR0147,Organic,Organic waste reported near Auto Nagar,"158, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.476595,80.687244,Low,Pending,,2026-09-13T02:00:00Z
+REQ00366,USR0054,Hazardous,Hazardous waste reported near Bhavanipuram,"26, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536351,80.61219,Low,Completed,,2026-11-27T18:00:00Z
+REQ00367,USR0122,Hazardous,Hazardous waste reported near Kanuru,"243, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.472073,80.691495,Medium,Completed,,2026-07-01T17:00:00Z
+REQ00368,USR0128,Paper,Paper waste reported near Governorpet,"118, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520515,80.630062,Low,Completed,,2026-07-06T06:00:00Z
+REQ00369,USR0085,Hazardous,Hazardous waste reported near Moghalrajpuram,"169, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.506749,80.642991,Medium,Completed,,2026-07-29T12:00:00Z
+REQ00370,USR0150,Paper,Paper waste reported near Suryaraopet,"96, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.512474,80.635799,High,Completed,,2026-09-27T07:00:00Z
+REQ00371,USR0111,Hazardous,Hazardous waste reported near Suryaraopet,"55, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.51225,80.635301,High,Pending,,2026-07-14T17:00:00Z
+REQ00372,USR0042,E-waste,E-waste waste reported near Suryaraopet,"186, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.510208,80.633707,Low,In Progress,,2026-08-23T10:00:00Z
+REQ00373,USR0070,Paper,Paper waste reported near Moghalrajpuram,"55, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.510934,80.63713,High,Pending,,2026-10-01T00:00:00Z
+REQ00374,USR0113,Hazardous,Hazardous waste reported near Gunadala,"147, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.532556,80.647928,Low,Pending,,2026-10-07T07:00:00Z
+REQ00375,USR0088,Paper,Paper waste reported near Suryaraopet,"228, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.513493,80.633398,High,Completed,,2026-11-07T20:00:00Z
+REQ00376,USR0069,Hazardous,Hazardous waste reported near Governorpet,"188, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.516763,80.629448,Medium,Pending,,2026-07-23T12:00:00Z
+REQ00377,USR0146,Hazardous,Hazardous waste reported near Poranki,"233, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451572,80.710854,Low,Completed,,2026-06-23T02:00:00Z
+REQ00378,USR0140,Organic,Organic waste reported near Penamaluru,"86, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.484088,80.716903,Medium,Pending,,2026-09-10T22:00:00Z
+REQ00379,USR0150,General,General waste reported near Governorpet,"155, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.521872,80.631303,Medium,In Progress,,2026-10-19T01:00:00Z
+REQ00380,USR0082,Organic,Organic waste reported near Benz Circle,"139, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.506589,80.646961,High,Completed,,2026-09-29T08:00:00Z
+REQ00381,USR0092,General,General waste reported near Moghalrajpuram,"249, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.508474,80.640571,Medium,Pending,,2026-12-04T03:00:00Z
+REQ00382,USR0060,E-waste,E-waste waste reported near Patamata,"34, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.499017,80.666855,High,Completed,,2026-08-28T15:00:00Z
+REQ00383,USR0093,Organic,Organic waste reported near Kanuru,"129, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.473607,80.691187,High,Cancelled,,2026-09-05T16:00:00Z
+REQ00384,USR0092,E-waste,E-waste waste reported near Poranki,"167, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.454428,80.710367,Urgent,Pending,,2026-07-26T18:00:00Z
+REQ00385,USR0076,Organic,Organic waste reported near Kanuru,"199, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.47358,80.691108,Medium,Pending,,2026-10-14T17:00:00Z
+REQ00386,USR0088,E-waste,E-waste waste reported near Governorpet,"90, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.517443,80.629567,High,Cancelled,,2026-06-28T11:00:00Z
+REQ00387,USR0147,Hazardous,Hazardous waste reported near Bhavanipuram,"206, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534653,80.609875,Low,Pending,,2026-11-03T13:00:00Z
+REQ00388,USR0061,Paper,Paper waste reported near Patamata,"194, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501371,80.664515,High,Completed,,2026-10-26T03:00:00Z
+REQ00389,USR0043,Paper,Paper waste reported near Patamata,"88, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501163,80.664668,Medium,Pending,,2026-07-11T20:00:00Z
+REQ00390,USR0110,General,General waste reported near Benz Circle,"55, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.504423,80.64814,Medium,Completed,,2026-09-23T18:00:00Z
+REQ00391,USR0130,Plastic,Plastic waste reported near Poranki,"179, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.45501,80.70926,High,Completed,,2026-07-10T01:00:00Z
+REQ00392,USR0049,Plastic,Plastic waste reported near Kanuru,"73, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.472204,80.691179,Medium,In Progress,,2026-12-05T16:00:00Z
+REQ00393,USR0091,Organic,Organic waste reported near Poranki,"170, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.452628,80.712112,High,Completed,,2026-07-03T00:00:00Z
+REQ00394,USR0091,General,General waste reported near Governorpet,"60, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.522179,80.630551,High,Completed,,2026-12-12T15:00:00Z
+REQ00395,USR0053,Hazardous,Hazardous waste reported near Suryaraopet,"48, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.511193,80.637801,Medium,Completed,,2026-08-14T05:00:00Z
+REQ00396,USR0109,Plastic,Plastic waste reported near Gunadala,"79, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.529001,80.64936,Low,Completed,,2026-12-11T23:00:00Z
+REQ00397,USR0122,Paper,Paper waste reported near Suryaraopet,"78, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.511417,80.637869,Medium,Accepted,,2026-06-24T13:00:00Z
+REQ00398,USR0146,E-waste,E-waste waste reported near Benz Circle,"8, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.508865,80.650695,Medium,Pending,,2026-07-09T16:00:00Z
+REQ00399,USR0053,Plastic,Plastic waste reported near Suryaraopet,"187, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.512293,80.637764,Medium,Pending,,2026-09-07T03:00:00Z
+REQ00400,USR0072,E-waste,E-waste waste reported near Labbipet,"147, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.502916,80.644823,High,Accepted,,2026-06-24T17:00:00Z
+REQ00401,USR0068,Plastic,Plastic waste reported near Suryaraopet,"168, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.510831,80.635248,High,Pending,,2026-08-24T07:00:00Z
+REQ00402,USR0109,General,General waste reported near Moghalrajpuram,"233, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.506612,80.642974,Urgent,Pending,,2026-09-28T02:00:00Z
+REQ00403,USR0082,Plastic,Plastic waste reported near Moghalrajpuram,"18, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.509144,80.642692,Low,Pending,,2026-07-02T06:00:00Z
+REQ00404,USR0139,Organic,Organic waste reported near Suryaraopet,"82, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.515281,80.634484,Medium,Assigned,,2026-11-09T01:00:00Z
+REQ00405,USR0061,Paper,Paper waste reported near Poranki,"200, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.452128,80.707789,Low,Completed,,2026-07-06T01:00:00Z
+REQ00406,USR0114,Hazardous,Hazardous waste reported near Penamaluru,"157, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.483385,80.713393,High,In Progress,,2026-07-12T16:00:00Z
+REQ00407,USR0059,E-waste,E-waste waste reported near Suryaraopet,"129, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.515077,80.634813,Medium,Completed,,2026-11-26T02:00:00Z
+REQ00408,USR0059,E-waste,E-waste waste reported near Moghalrajpuram,"42, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.50696,80.637193,High,Cancelled,,2026-09-08T09:00:00Z
+REQ00409,USR0137,Plastic,Plastic waste reported near Benz Circle,"172, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.509129,80.649547,Low,Completed,,2026-10-08T11:00:00Z
+REQ00410,USR0083,General,General waste reported near Poranki,"222, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453745,80.708481,Medium,Completed,,2026-07-12T09:00:00Z
+REQ00411,USR0134,E-waste,E-waste waste reported near Benz Circle,"81, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505565,80.650635,Medium,Pending,,2026-07-14T01:00:00Z
+REQ00412,USR0142,General,General waste reported near Kanuru,"10, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.474124,80.68971,High,Completed,,2026-08-04T04:00:00Z
+REQ00413,USR0092,Hazardous,Hazardous waste reported near Benz Circle,"189, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.503436,80.647324,High,In Progress,,2026-10-15T08:00:00Z
+REQ00414,USR0092,E-waste,E-waste waste reported near Benz Circle,"227, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.505027,80.649966,Medium,Completed,,2026-10-29T15:00:00Z
+REQ00415,USR0130,Organic,Organic waste reported near Auto Nagar,"133, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.480422,80.689781,Medium,Assigned,,2026-10-02T05:00:00Z
+REQ00416,USR0141,Plastic,Plastic waste reported near Governorpet,"150, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.521927,80.631677,Low,Completed,,2026-08-10T21:00:00Z
+REQ00417,USR0064,Organic,Organic waste reported near Auto Nagar,"117, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.478542,80.691276,Medium,In Progress,,2026-09-25T10:00:00Z
+REQ00418,USR0130,Paper,Paper waste reported near Poranki,"167, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.456443,80.711779,High,Completed,,2026-11-23T16:00:00Z
+REQ00419,USR0099,General,General waste reported near Governorpet,"163, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518478,80.630643,Medium,In Progress,,2026-11-23T21:00:00Z
+REQ00420,USR0112,E-waste,E-waste waste reported near Kanuru,"98, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.471263,80.688025,Medium,Completed,,2026-07-13T19:00:00Z
+REQ00421,USR0064,Plastic,Plastic waste reported near Labbipet,"197, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.506272,80.641517,Medium,Pending,,2026-11-08T19:00:00Z
+REQ00422,USR0057,Plastic,Plastic waste reported near Poranki,"231, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451789,80.708217,Medium,Completed,,2026-10-04T04:00:00Z
+REQ00423,USR0105,E-waste,E-waste waste reported near Bhavanipuram,"140, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536845,80.612648,Medium,Pending,,2026-12-13T10:00:00Z
+REQ00424,USR0100,E-waste,E-waste waste reported near Patamata,"105, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.499651,80.667607,Low,Pending,,2026-07-19T03:00:00Z
+REQ00425,USR0113,General,General waste reported near Kanuru,"210, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.475952,80.687294,Low,Completed,,2026-10-06T05:00:00Z
+REQ00426,USR0046,Plastic,Plastic waste reported near Labbipet,"171, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505469,80.64262,Medium,Accepted,,2026-09-18T23:00:00Z
+REQ00427,USR0064,E-waste,E-waste waste reported near Governorpet,"42, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520333,80.631167,High,Pending,,2026-12-04T21:00:00Z
+REQ00428,USR0100,Plastic,Plastic waste reported near Penamaluru,"192, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.485474,80.717589,Low,In Progress,,2026-07-23T07:00:00Z
+REQ00429,USR0146,E-waste,E-waste waste reported near Bhavanipuram,"18, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536551,80.61406,Low,Completed,,2026-09-25T13:00:00Z
+REQ00430,USR0077,General,General waste reported near Poranki,"85, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.454162,80.710148,High,Completed,,2026-11-12T21:00:00Z
+REQ00431,USR0135,Hazardous,Hazardous waste reported near Penamaluru,"162, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.485174,80.712526,High,Pending,,2026-12-02T21:00:00Z
+REQ00432,USR0119,E-waste,E-waste waste reported near Penamaluru,"218, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.483899,80.715152,Urgent,Completed,,2026-06-19T15:00:00Z
+REQ00433,USR0105,Hazardous,Hazardous waste reported near Suryaraopet,"134, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.514375,80.634986,High,Completed,,2026-11-13T05:00:00Z
+REQ00434,USR0066,Paper,Paper waste reported near Penamaluru,"1, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.482709,80.714789,High,Completed,,2026-10-18T02:00:00Z
+REQ00435,USR0094,E-waste,E-waste waste reported near Gunadala,"12, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.529003,80.650362,Medium,Completed,,2026-10-24T05:00:00Z
+REQ00436,USR0078,General,General waste reported near Benz Circle,"66, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.507941,80.646847,Medium,Completed,,2026-07-06T18:00:00Z
+REQ00437,USR0084,General,General waste reported near Suryaraopet,"88, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.512376,80.635414,Urgent,Completed,,2026-12-15T21:00:00Z
+REQ00438,USR0128,Paper,Paper waste reported near Moghalrajpuram,"123, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.511297,80.641784,Medium,Completed,,2026-10-28T14:00:00Z
+REQ00439,USR0110,E-waste,E-waste waste reported near Poranki,"230, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453011,80.711704,Medium,Pending,,2026-11-07T04:00:00Z
+REQ00440,USR0114,Paper,Paper waste reported near Gunadala,"186, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.531069,80.650331,Low,Pending,,2026-12-02T08:00:00Z
+REQ00441,USR0050,Paper,Paper waste reported near Penamaluru,"249, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.482896,80.717044,Medium,In Progress,,2026-06-24T14:00:00Z
+REQ00442,USR0115,Plastic,Plastic waste reported near Auto Nagar,"156, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.477337,80.690571,High,Completed,,2026-07-09T07:00:00Z
+REQ00443,USR0046,General,General waste reported near Bhavanipuram,"70, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534483,80.611982,Medium,Completed,,2026-06-19T14:00:00Z
+REQ00444,USR0080,Hazardous,Hazardous waste reported near Poranki,"45, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.451673,80.71171,High,Assigned,,2026-09-30T18:00:00Z
+REQ00445,USR0144,Organic,Organic waste reported near Governorpet,"124, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.52173,80.628424,Medium,Pending,,2026-08-25T08:00:00Z
+REQ00446,USR0060,Paper,Paper waste reported near Poranki,"197, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.456231,80.711933,Urgent,Completed,,2026-08-04T15:00:00Z
+REQ00447,USR0046,General,General waste reported near Labbipet,"118, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.504326,80.644189,Low,Completed,,2026-11-13T18:00:00Z
+REQ00448,USR0053,Hazardous,Hazardous waste reported near Bhavanipuram,"86, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534801,80.609277,Medium,Pending,,2026-12-05T03:00:00Z
+REQ00449,USR0139,Hazardous,Hazardous waste reported near Labbipet,"80, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505833,80.640259,Medium,Pending,,2026-09-29T00:00:00Z
+REQ00450,USR0140,Paper,Paper waste reported near Bhavanipuram,"113, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536027,80.610636,Low,Accepted,,2026-10-07T07:00:00Z
+REQ00451,USR0107,Hazardous,Hazardous waste reported near Governorpet,"27, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.517539,80.629602,Medium,Pending,,2026-12-13T05:00:00Z
+REQ00452,USR0073,Hazardous,Hazardous waste reported near Moghalrajpuram,"44, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.506227,80.64068,Medium,Pending,,2026-06-19T15:00:00Z
+REQ00453,USR0102,Organic,Organic waste reported near Poranki,"232, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.455053,80.707636,Low,In Progress,,2026-12-04T20:00:00Z
+REQ00454,USR0118,General,General waste reported near Auto Nagar,"229, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.478557,80.692017,High,Completed,,2026-09-07T19:00:00Z
+REQ00455,USR0146,Paper,Paper waste reported near Penamaluru,"51, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.486277,80.716025,Medium,Completed,,2026-09-16T15:00:00Z
+REQ00456,USR0146,Organic,Organic waste reported near Poranki,"206, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.456518,80.70981,Medium,Pending,,2026-07-24T20:00:00Z
+REQ00457,USR0102,E-waste,E-waste waste reported near Labbipet,"60, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.507685,80.639862,High,Completed,,2026-07-05T02:00:00Z
+REQ00458,USR0131,Plastic,Plastic waste reported near Bhavanipuram,"235, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.535991,80.613733,High,Pending,,2026-09-14T12:00:00Z
+REQ00459,USR0102,Organic,Organic waste reported near Poranki,"29, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.453109,80.709767,Low,Completed,,2026-08-15T00:00:00Z
+REQ00460,USR0107,Plastic,Plastic waste reported near Suryaraopet,"27, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.512434,80.636286,Low,In Progress,,2026-07-15T06:00:00Z
+REQ00461,USR0110,Paper,Paper waste reported near Kanuru,"119, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.473405,80.689481,Medium,In Progress,,2026-07-03T22:00:00Z
+REQ00462,USR0050,E-waste,E-waste waste reported near Kanuru,"88, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.472249,80.691164,Medium,Pending,,2026-11-06T09:00:00Z
+REQ00463,USR0130,Hazardous,Hazardous waste reported near Auto Nagar,"61, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.476039,80.691018,High,Pending,,2026-07-24T14:00:00Z
+REQ00464,USR0117,Organic,Organic waste reported near Gunadala,"153, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.529777,80.650331,High,Assigned,,2026-07-23T09:00:00Z
+REQ00465,USR0118,Organic,Organic waste reported near Moghalrajpuram,"28, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.509913,80.640578,High,Completed,,2026-09-29T12:00:00Z
+REQ00466,USR0049,General,General waste reported near Suryaraopet,"24, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.511306,80.632834,Medium,Completed,,2026-08-12T04:00:00Z
+REQ00467,USR0061,General,General waste reported near Labbipet,"116, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.505188,80.64134,Medium,Accepted,,2026-12-16T20:00:00Z
+REQ00468,USR0080,Paper,Paper waste reported near Patamata,"146, Patamata, Vijayawada, Andhra Pradesh",Patamata,16.501766,80.668077,High,Completed,,2026-10-25T03:00:00Z
+REQ00469,USR0043,Hazardous,Hazardous waste reported near Auto Nagar,"157, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.480919,80.689425,Low,Accepted,,2026-09-19T22:00:00Z
+REQ00470,USR0048,Hazardous,Hazardous waste reported near Bhavanipuram,"1, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.53622,80.613925,Medium,Pending,,2026-12-01T13:00:00Z
+REQ00471,USR0131,E-waste,E-waste waste reported near Bhavanipuram,"152, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.534366,80.610909,Medium,Pending,,2026-12-09T17:00:00Z
+REQ00472,USR0126,Plastic,Plastic waste reported near Auto Nagar,"45, Auto Nagar, Vijayawada, Andhra Pradesh",Auto Nagar,16.477849,80.688129,Medium,Pending,,2026-08-27T07:00:00Z
+REQ00473,USR0127,Paper,Paper waste reported near Suryaraopet,"33, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.510806,80.63243,Low,Pending,,2026-09-01T20:00:00Z
+REQ00474,USR0059,E-waste,E-waste waste reported near Gunadala,"22, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.527823,80.651836,High,Pending,,2026-08-14T03:00:00Z
+REQ00475,USR0065,Hazardous,Hazardous waste reported near Gunadala,"117, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.530056,80.650312,Medium,Completed,,2026-07-15T11:00:00Z
+REQ00476,USR0119,E-waste,E-waste waste reported near Suryaraopet,"2, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.513468,80.637081,Medium,In Progress,,2026-10-20T19:00:00Z
+REQ00477,USR0115,Hazardous,Hazardous waste reported near Kanuru,"94, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.471201,80.687227,Medium,Completed,,2026-10-09T11:00:00Z
+REQ00478,USR0130,E-waste,E-waste waste reported near Suryaraopet,"21, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.510853,80.636388,Urgent,Completed,,2026-11-18T06:00:00Z
+REQ00479,USR0108,Organic,Organic waste reported near Bhavanipuram,"228, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.53566,80.610471,Medium,Assigned,,2026-08-19T08:00:00Z
+REQ00480,USR0123,General,General waste reported near Labbipet,"139, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.506789,80.640875,Low,Completed,,2026-06-28T22:00:00Z
+REQ00481,USR0100,E-waste,E-waste waste reported near Suryaraopet,"132, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.515436,80.635444,Medium,Completed,,2026-08-03T00:00:00Z
+REQ00482,USR0046,Plastic,Plastic waste reported near Suryaraopet,"178, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.515537,80.636497,High,Completed,,2026-10-02T15:00:00Z
+REQ00483,USR0102,General,General waste reported near Penamaluru,"149, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.483014,80.71231,Urgent,Pending,,2026-10-11T23:00:00Z
+REQ00484,USR0104,Paper,Paper waste reported near Gunadala,"22, Gunadala, Vijayawada, Andhra Pradesh",Gunadala,16.527761,80.647461,High,Completed,,2026-07-11T00:00:00Z
+REQ00485,USR0077,Paper,Paper waste reported near Bhavanipuram,"220, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.533542,80.613449,Medium,Cancelled,,2026-11-13T05:00:00Z
+REQ00486,USR0089,E-waste,E-waste waste reported near Penamaluru,"207, Penamaluru, Vijayawada, Andhra Pradesh",Penamaluru,16.483052,80.716695,Medium,In Progress,,2026-11-08T03:00:00Z
+REQ00487,USR0052,Paper,Paper waste reported near Moghalrajpuram,"248, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.50667,80.642604,Low,Pending,,2026-08-03T23:00:00Z
+REQ00488,USR0126,Plastic,Plastic waste reported near Poranki,"113, Poranki, Vijayawada, Andhra Pradesh",Poranki,16.455356,80.708004,Medium,In Progress,,2026-09-02T12:00:00Z
+REQ00489,USR0138,Paper,Paper waste reported near Suryaraopet,"210, Suryaraopet, Vijayawada, Andhra Pradesh",Suryaraopet,16.510696,80.633006,Medium,In Progress,,2026-12-03T04:00:00Z
+REQ00490,USR0071,Hazardous,Hazardous waste reported near Bhavanipuram,"98, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.536101,80.61134,Medium,In Progress,,2026-08-17T01:00:00Z
+REQ00491,USR0144,Paper,Paper waste reported near Kanuru,"115, Kanuru, Vijayawada, Andhra Pradesh",Kanuru,16.473292,80.688894,Medium,Pending,,2026-08-28T00:00:00Z
+REQ00492,USR0087,General,General waste reported near Benz Circle,"245, Benz Circle, Vijayawada, Andhra Pradesh",Benz Circle,16.508265,80.648663,High,In Progress,,2026-11-22T07:00:00Z
+REQ00493,USR0144,Paper,Paper waste reported near Bhavanipuram,"26, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.533532,80.612505,Medium,Completed,,2026-09-22T16:00:00Z
+REQ00494,USR0117,General,General waste reported near Labbipet,"198, Labbipet, Vijayawada, Andhra Pradesh",Labbipet,16.50317,80.641024,High,Accepted,,2026-10-16T01:00:00Z
+REQ00495,USR0128,Organic,Organic waste reported near Moghalrajpuram,"3, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.51079,80.637072,Low,Completed,,2026-09-27T07:00:00Z
+REQ00496,USR0070,Paper,Paper waste reported near Governorpet,"186, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.518,80.628658,Low,Pending,,2026-06-24T10:00:00Z
+REQ00497,USR0148,General,General waste reported near Governorpet,"56, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.522003,80.631328,High,Pending,,2026-12-02T05:00:00Z
+REQ00498,USR0090,Plastic,Plastic waste reported near Governorpet,"169, Governorpet, Vijayawada, Andhra Pradesh",Governorpet,16.520883,80.631387,High,Accepted,,2026-11-24T05:00:00Z
+REQ00499,USR0074,Plastic,Plastic waste reported near Moghalrajpuram,"76, Moghalrajpuram, Vijayawada, Andhra Pradesh",Moghalrajpuram,16.508602,80.642617,Medium,Completed,,2026-11-18T02:00:00Z
+REQ00500,USR0140,General,General waste reported near Bhavanipuram,"198, Bhavanipuram, Vijayawada, Andhra Pradesh",Bhavanipuram,16.53394,80.609972,Low,Completed,,2026-08-29T02:00:00Z

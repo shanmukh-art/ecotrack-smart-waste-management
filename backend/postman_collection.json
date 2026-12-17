@@ -1,0 +1,108 @@
+{
+  "info": {
+    "name": "EcoTrack Smart Waste Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "REST API collection for EcoTrack (Auth, Users, Workers, Waste Requests, Assignments, Collections, Smart Bins, Analytics, Notifications)."
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5000/api" },
+    { "key": "token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": { "method": "GET", "url": "{{baseUrl}}/health" }
+    },
+    {
+      "name": "Auth - Register Citizen",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Demo Citizen\",\n  \"email\": \"demo.citizen@example.com\",\n  \"password\": \"EcoTrack@Demo2026\",\n  \"phone\": \"+91-9876543210\",\n  \"address\": \"58, Labbipet, Vijayawada\",\n  \"area\": \"Labbipet\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@ecotrack.example.com\",\n  \"password\": \"EcoTrack@Demo2026\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Auth - Get Me",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/auth/me"
+      }
+    },
+    {
+      "name": "Requests - List",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/requests?page=1&limit=20"
+      }
+    },
+    {
+      "name": "Requests - Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/requests",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"wasteCategory\": \"Plastic\",\n  \"description\": \"Recyclable plastic bottles near park\",\n  \"address\": \"44, Poranki, Vijayawada\",\n  \"area\": \"Poranki\",\n  \"latitude\": 16.4553,\n  \"longitude\": 80.7091,\n  \"priority\": \"High\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Smart Bins - List",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/bins?page=1&limit=20"
+      }
+    },
+    {
+      "name": "Smart Bins - Simulate Tick",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/bins/simulate",
+        "body": { "mode": "raw", "raw": "{ \"maxDelta\": 10 }" }
+      }
+    },
+    {
+      "name": "Analytics - Overview",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/analytics/overview"
+      }
+    },
+    {
+      "name": "Notifications - List",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/notifications?page=1&limit=20"
+      }
+    }
+  ]
+}

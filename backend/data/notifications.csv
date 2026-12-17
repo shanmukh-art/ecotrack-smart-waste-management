@@ -1,0 +1,501 @@
+notification_id,user_id,request_id,title,message,notification_type,is_read,created_at
+NTF00001,USR0018,REQ00436,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,false,2026-12-14T05:00:00Z
+NTF00002,USR0098,REQ00467,Waste management alert,Please check the waste collection status for Labbipet.,Alert,true,2026-10-13T06:00:00Z
+NTF00003,USR0047,REQ00361,Waste request update,Your waste request REQ00361 is currently Pending.,Request,true,2026-12-14T05:00:00Z
+NTF00004,USR0043,REQ00389,Waste request update,Your waste request REQ00389 is currently Pending.,Request,false,2026-11-16T01:00:00Z
+NTF00005,USR0021,REQ00220,Collection assignment,Request REQ00220 has an updated collection assignment.,Assignment,true,2026-11-29T13:00:00Z
+NTF00006,USR0065,REQ00256,Collection completed,Collection details for request REQ00256 are available.,Collection,true,2026-11-27T12:00:00Z
+NTF00007,USR0114,REQ00105,Waste request update,Your waste request REQ00105 is currently Pending.,Request,true,2026-10-01T10:00:00Z
+NTF00008,USR0150,REQ00379,Collection completed,Collection details for request REQ00379 are available.,Collection,true,2026-11-11T14:00:00Z
+NTF00009,USR0140,REQ00330,Waste request update,Your waste request REQ00330 is currently Completed.,Request,false,2026-09-25T15:00:00Z
+NTF00010,USR0076,REQ00385,Waste request update,Your waste request REQ00385 is currently Pending.,Request,true,2026-11-04T14:00:00Z
+NTF00011,USR0139,REQ00125,Collection assignment,Request REQ00125 has an updated collection assignment.,Assignment,true,2026-09-22T17:00:00Z
+NTF00012,USR0098,REQ00411,Collection assignment,Request REQ00411 has an updated collection assignment.,Assignment,false,2026-11-23T10:00:00Z
+NTF00013,USR0115,REQ00323,Waste request update,Your waste request REQ00323 is currently Completed.,Request,true,2026-10-15T22:00:00Z
+NTF00014,USR0014,REQ00489,Collection assignment,Request REQ00489 has an updated collection assignment.,Assignment,true,2026-11-20T20:00:00Z
+NTF00015,USR0141,REQ00047,Collection assignment,Request REQ00047 has an updated collection assignment.,Assignment,true,2026-11-16T08:00:00Z
+NTF00016,USR0120,REQ00041,Waste management alert,Please check the waste collection status for Auto Nagar.,Alert,false,2026-11-25T01:00:00Z
+NTF00017,USR0109,REQ00102,Collection assignment,Request REQ00102 has an updated collection assignment.,Assignment,true,2026-09-30T17:00:00Z
+NTF00018,USR0129,REQ00156,Collection completed,Collection details for request REQ00156 are available.,Collection,false,2026-09-26T18:00:00Z
+NTF00019,USR0021,REQ00140,Waste management alert,Please check the waste collection status for Auto Nagar.,Alert,false,2026-10-27T12:00:00Z
+NTF00020,USR0113,REQ00086,Waste management alert,Please check the waste collection status for Labbipet.,Alert,false,2026-10-13T05:00:00Z
+NTF00021,USR0040,REQ00377,Waste management alert,Please check the waste collection status for Poranki.,Alert,false,2026-12-14T12:00:00Z
+NTF00022,USR0126,REQ00219,Waste request update,Your waste request REQ00219 is currently Pending.,Request,false,2026-10-01T07:00:00Z
+NTF00023,USR0066,REQ00079,Collection assignment,Request REQ00079 has an updated collection assignment.,Assignment,false,2026-10-18T15:00:00Z
+NTF00024,USR0067,REQ00233,Collection completed,Collection details for request REQ00233 are available.,Collection,false,2026-10-06T05:00:00Z
+NTF00025,USR0061,REQ00247,Waste request update,Your waste request REQ00247 is currently Completed.,Request,false,2026-11-29T02:00:00Z
+NTF00026,USR0040,REQ00241,Collection assignment,Request REQ00241 has an updated collection assignment.,Assignment,true,2026-12-17T00:00:00Z
+NTF00027,USR0115,REQ00442,Collection completed,Collection details for request REQ00442 are available.,Collection,false,2026-10-26T11:00:00Z
+NTF00028,USR0096,REQ00482,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,false,2026-10-15T15:00:00Z
+NTF00029,USR0068,REQ00329,Waste request update,Your waste request REQ00329 is currently Cancelled.,Request,false,2026-12-12T21:00:00Z
+NTF00030,USR0050,REQ00198,Collection assignment,Request REQ00198 has an updated collection assignment.,Assignment,false,2026-11-14T01:00:00Z
+NTF00031,USR0095,REQ00179,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,true,2026-09-24T12:00:00Z
+NTF00032,USR0064,REQ00475,Waste management alert,Please check the waste collection status for Gunadala.,Alert,true,2026-10-16T23:00:00Z
+NTF00033,USR0126,REQ00472,Collection completed,Collection details for request REQ00472 are available.,Collection,true,2026-09-18T03:00:00Z
+NTF00034,USR0067,REQ00331,Collection assignment,Request REQ00331 has an updated collection assignment.,Assignment,false,2026-09-20T20:00:00Z
+NTF00035,USR0149,REQ00131,Collection assignment,Request REQ00131 has an updated collection assignment.,Assignment,true,2026-12-15T21:00:00Z
+NTF00036,USR0053,REQ00395,Waste request update,Your waste request REQ00395 is currently Completed.,Request,false,2026-10-27T02:00:00Z
+NTF00037,USR0086,REQ00301,Waste request update,Your waste request REQ00301 is currently Pending.,Request,true,2026-10-23T19:00:00Z
+NTF00038,USR0065,REQ00425,Waste management alert,Please check the waste collection status for Kanuru.,Alert,false,2026-10-13T07:00:00Z
+NTF00039,USR0079,REQ00338,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,false,2026-12-05T21:00:00Z
+NTF00040,USR0062,REQ00326,Collection completed,Collection details for request REQ00326 are available.,Collection,true,2026-11-12T01:00:00Z
+NTF00041,USR0079,REQ00108,Waste management alert,Please check the waste collection status for Kanuru.,Alert,true,2026-11-25T09:00:00Z
+NTF00042,USR0081,REQ00001,Waste request update,Your waste request REQ00001 is currently Completed.,Request,true,2026-09-18T11:00:00Z
+NTF00043,USR0074,REQ00269,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,false,2026-11-25T19:00:00Z
+NTF00044,USR0035,REQ00192,Collection assignment,Request REQ00192 has an updated collection assignment.,Assignment,true,2026-10-15T19:00:00Z
+NTF00045,USR0104,REQ00258,Waste request update,Your waste request REQ00258 is currently Pending.,Request,false,2026-10-05T18:00:00Z
+NTF00046,USR0016,REQ00096,Collection assignment,Request REQ00096 has an updated collection assignment.,Assignment,true,2026-11-22T16:00:00Z
+NTF00047,USR0113,REQ00462,Waste management alert,Please check the waste collection status for Kanuru.,Alert,true,2026-09-26T19:00:00Z
+NTF00048,USR0130,REQ00041,Collection completed,Collection details for request REQ00041 are available.,Collection,true,2026-10-29T21:00:00Z
+NTF00049,USR0042,REQ00142,Waste request update,Your waste request REQ00142 is currently In Progress.,Request,false,2026-12-13T06:00:00Z
+NTF00050,USR0125,REQ00121,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,true,2026-12-15T23:00:00Z
+NTF00051,USR0099,REQ00137,Waste request update,Your waste request REQ00137 is currently Pending.,Request,true,2026-12-04T18:00:00Z
+NTF00052,USR0059,REQ00268,Waste request update,Your waste request REQ00268 is currently Completed.,Request,false,2026-09-30T08:00:00Z
+NTF00053,USR0144,REQ00493,Collection completed,Collection details for request REQ00493 are available.,Collection,false,2026-10-17T14:00:00Z
+NTF00054,USR0087,REQ00310,Waste management alert,Please check the waste collection status for Patamata.,Alert,false,2026-09-20T14:00:00Z
+NTF00055,USR0093,REQ00162,Collection assignment,Request REQ00162 has an updated collection assignment.,Assignment,false,2026-10-29T05:00:00Z
+NTF00056,USR0090,REQ00030,Collection completed,Collection details for request REQ00030 are available.,Collection,false,2026-12-05T00:00:00Z
+NTF00057,USR0036,REQ00234,Waste management alert,Please check the waste collection status for Patamata.,Alert,true,2026-09-30T21:00:00Z
+NTF00058,USR0144,REQ00445,Collection completed,Collection details for request REQ00445 are available.,Collection,true,2026-10-30T10:00:00Z
+NTF00059,USR0132,REQ00317,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,false,2026-09-23T18:00:00Z
+NTF00060,USR0089,REQ00002,Collection completed,Collection details for request REQ00002 are available.,Collection,true,2026-09-26T13:00:00Z
+NTF00061,USR0053,REQ00448,Waste request update,Your waste request REQ00448 is currently Pending.,Request,false,2026-09-21T10:00:00Z
+NTF00062,USR0103,REQ00120,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,true,2026-11-02T11:00:00Z
+NTF00063,USR0026,REQ00481,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,false,2026-11-09T05:00:00Z
+NTF00064,USR0134,REQ00100,Collection assignment,Request REQ00100 has an updated collection assignment.,Assignment,true,2026-11-30T09:00:00Z
+NTF00065,USR0059,REQ00408,Waste request update,Your waste request REQ00408 is currently Cancelled.,Request,false,2026-09-21T07:00:00Z
+NTF00066,USR0044,REQ00448,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,false,2026-12-02T09:00:00Z
+NTF00067,USR0063,REQ00340,Collection assignment,Request REQ00340 has an updated collection assignment.,Assignment,true,2026-11-25T03:00:00Z
+NTF00068,USR0134,REQ00359,Waste request update,Your waste request REQ00359 is currently Pending.,Request,true,2026-10-22T02:00:00Z
+NTF00069,USR0084,REQ00015,Collection assignment,Request REQ00015 has an updated collection assignment.,Assignment,false,2026-11-11T17:00:00Z
+NTF00070,USR0085,REQ00369,Collection completed,Collection details for request REQ00369 are available.,Collection,false,2026-09-22T21:00:00Z
+NTF00071,USR0137,REQ00341,Collection assignment,Request REQ00341 has an updated collection assignment.,Assignment,false,2026-12-05T02:00:00Z
+NTF00072,USR0148,REQ00171,Collection assignment,Request REQ00171 has an updated collection assignment.,Assignment,true,2026-09-25T14:00:00Z
+NTF00073,USR0144,REQ00194,Waste management alert,Please check the waste collection status for Gunadala.,Alert,false,2026-11-17T17:00:00Z
+NTF00074,USR0137,REQ00133,Waste request update,Your waste request REQ00133 is currently Completed.,Request,false,2026-12-05T21:00:00Z
+NTF00075,USR0123,REQ00046,Collection completed,Collection details for request REQ00046 are available.,Collection,true,2026-12-02T06:00:00Z
+NTF00076,USR0081,REQ00189,Collection assignment,Request REQ00189 has an updated collection assignment.,Assignment,false,2026-10-04T01:00:00Z
+NTF00077,USR0081,REQ00001,Collection completed,Collection details for request REQ00001 are available.,Collection,true,2026-10-02T07:00:00Z
+NTF00078,USR0109,REQ00098,Waste management alert,Please check the waste collection status for Kanuru.,Alert,false,2026-10-31T03:00:00Z
+NTF00079,USR0134,REQ00479,Collection assignment,Request REQ00479 has an updated collection assignment.,Assignment,true,2026-12-03T12:00:00Z
+NTF00080,USR0081,REQ00005,Waste management alert,Please check the waste collection status for Poranki.,Alert,true,2026-11-09T17:00:00Z
+NTF00081,USR0038,REQ00256,Waste management alert,Please check the waste collection status for Labbipet.,Alert,false,2026-11-28T01:00:00Z
+NTF00082,USR0065,REQ00341,Waste request update,Your waste request REQ00341 is currently Completed.,Request,false,2026-11-07T08:00:00Z
+NTF00083,USR0124,REQ00353,Waste request update,Your waste request REQ00353 is currently Completed.,Request,false,2026-09-17T06:00:00Z
+NTF00084,USR0127,REQ00245,Collection assignment,Request REQ00245 has an updated collection assignment.,Assignment,false,2026-09-17T12:00:00Z
+NTF00085,USR0083,REQ00031,Collection completed,Collection details for request REQ00031 are available.,Collection,true,2026-11-20T01:00:00Z
+NTF00086,USR0014,REQ00479,Collection assignment,Request REQ00479 has an updated collection assignment.,Assignment,true,2026-10-15T01:00:00Z
+NTF00087,USR0065,REQ00201,Collection completed,Collection details for request REQ00201 are available.,Collection,true,2026-12-14T07:00:00Z
+NTF00088,USR0065,REQ00201,Collection completed,Collection details for request REQ00201 are available.,Collection,false,2026-09-21T09:00:00Z
+NTF00089,USR0101,REQ00179,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,true,2026-10-10T01:00:00Z
+NTF00090,USR0065,REQ00145,Collection completed,Collection details for request REQ00145 are available.,Collection,true,2026-09-18T07:00:00Z
+NTF00091,USR0125,REQ00202,Waste request update,Your waste request REQ00202 is currently Pending.,Request,true,2026-11-05T06:00:00Z
+NTF00092,USR0080,REQ00444,Waste request update,Your waste request REQ00444 is currently Assigned.,Request,false,2026-10-19T04:00:00Z
+NTF00093,USR0114,REQ00084,Collection assignment,Request REQ00084 has an updated collection assignment.,Assignment,false,2026-11-09T20:00:00Z
+NTF00094,USR0051,REQ00108,Collection assignment,Request REQ00108 has an updated collection assignment.,Assignment,true,2026-10-31T01:00:00Z
+NTF00095,USR0110,REQ00439,Waste request update,Your waste request REQ00439 is currently Pending.,Request,true,2026-10-29T11:00:00Z
+NTF00096,USR0015,REQ00348,Collection assignment,Request REQ00348 has an updated collection assignment.,Assignment,true,2026-11-01T09:00:00Z
+NTF00097,USR0109,REQ00092,Waste request update,Your waste request REQ00092 is currently Completed.,Request,true,2026-10-12T04:00:00Z
+NTF00098,USR0039,REQ00174,Waste management alert,Please check the waste collection status for Auto Nagar.,Alert,false,2026-11-15T23:00:00Z
+NTF00099,USR0102,REQ00061,Collection assignment,Request REQ00061 has an updated collection assignment.,Assignment,false,2026-11-08T02:00:00Z
+NTF00100,USR0097,REQ00306,Collection assignment,Request REQ00306 has an updated collection assignment.,Assignment,true,2026-10-18T04:00:00Z
+NTF00101,USR0072,REQ00196,Collection completed,Collection details for request REQ00196 are available.,Collection,false,2026-10-31T00:00:00Z
+NTF00102,USR0132,REQ00062,Waste request update,Your waste request REQ00062 is currently Pending.,Request,true,2026-12-01T09:00:00Z
+NTF00103,USR0006,REQ00329,Collection assignment,Request REQ00329 has an updated collection assignment.,Assignment,false,2026-11-11T02:00:00Z
+NTF00104,USR0060,REQ00382,Waste request update,Your waste request REQ00382 is currently Completed.,Request,true,2026-10-28T09:00:00Z
+NTF00105,USR0077,REQ00331,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,true,2026-12-04T14:00:00Z
+NTF00106,USR0104,REQ00033,Collection assignment,Request REQ00033 has an updated collection assignment.,Assignment,true,2026-10-27T07:00:00Z
+NTF00107,USR0017,REQ00419,Waste management alert,Please check the waste collection status for Governorpet.,Alert,true,2026-11-20T03:00:00Z
+NTF00108,USR0107,REQ00460,Waste request update,Your waste request REQ00460 is currently In Progress.,Request,true,2026-10-01T02:00:00Z
+NTF00109,USR0049,REQ00093,Waste request update,Your waste request REQ00093 is currently Completed.,Request,false,2026-11-06T21:00:00Z
+NTF00110,USR0148,REQ00021,Collection assignment,Request REQ00021 has an updated collection assignment.,Assignment,true,2026-09-24T19:00:00Z
+NTF00111,USR0112,REQ00045,Collection completed,Collection details for request REQ00045 are available.,Collection,true,2026-12-06T21:00:00Z
+NTF00112,USR0114,REQ00260,Collection completed,Collection details for request REQ00260 are available.,Collection,false,2026-10-08T19:00:00Z
+NTF00113,USR0120,REQ00217,Waste request update,Your waste request REQ00217 is currently Completed.,Request,true,2026-11-08T23:00:00Z
+NTF00114,USR0077,REQ00485,Collection completed,Collection details for request REQ00485 are available.,Collection,false,2026-11-29T06:00:00Z
+NTF00115,USR0110,REQ00252,Collection completed,Collection details for request REQ00252 are available.,Collection,false,2026-09-30T07:00:00Z
+NTF00116,USR0026,REQ00262,Collection assignment,Request REQ00262 has an updated collection assignment.,Assignment,true,2026-11-16T23:00:00Z
+NTF00117,USR0077,REQ00097,Collection assignment,Request REQ00097 has an updated collection assignment.,Assignment,true,2026-11-29T05:00:00Z
+NTF00118,USR0092,REQ00283,Collection assignment,Request REQ00283 has an updated collection assignment.,Assignment,false,2026-11-30T01:00:00Z
+NTF00119,USR0020,REQ00319,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,false,2026-11-13T12:00:00Z
+NTF00120,USR0103,REQ00333,Collection assignment,Request REQ00333 has an updated collection assignment.,Assignment,false,2026-12-06T16:00:00Z
+NTF00121,USR0037,REQ00347,Waste management alert,Please check the waste collection status for Governorpet.,Alert,true,2026-12-07T04:00:00Z
+NTF00122,USR0069,REQ00376,Collection completed,Collection details for request REQ00376 are available.,Collection,true,2026-10-30T06:00:00Z
+NTF00123,USR0108,REQ00337,Collection assignment,Request REQ00337 has an updated collection assignment.,Assignment,true,2026-11-06T11:00:00Z
+NTF00124,USR0132,REQ00195,Waste request update,Your waste request REQ00195 is currently Pending.,Request,true,2026-12-07T16:00:00Z
+NTF00125,USR0148,REQ00064,Waste request update,Your waste request REQ00064 is currently Completed.,Request,false,2026-12-08T14:00:00Z
+NTF00126,USR0063,REQ00328,Waste request update,Your waste request REQ00328 is currently Pending.,Request,false,2026-11-04T16:00:00Z
+NTF00127,USR0071,REQ00075,Collection assignment,Request REQ00075 has an updated collection assignment.,Assignment,true,2026-12-04T12:00:00Z
+NTF00128,USR0097,REQ00497,Collection assignment,Request REQ00497 has an updated collection assignment.,Assignment,true,2026-12-01T19:00:00Z
+NTF00129,USR0143,REQ00270,Collection completed,Collection details for request REQ00270 are available.,Collection,false,2026-12-04T08:00:00Z
+NTF00130,USR0102,REQ00179,Collection completed,Collection details for request REQ00179 are available.,Collection,false,2026-09-30T21:00:00Z
+NTF00131,USR0107,REQ00460,Waste request update,Your waste request REQ00460 is currently In Progress.,Request,true,2026-11-06T12:00:00Z
+NTF00132,USR0049,REQ00093,Collection completed,Collection details for request REQ00093 are available.,Collection,false,2026-10-16T06:00:00Z
+NTF00133,USR0077,REQ00066,Collection completed,Collection details for request REQ00066 are available.,Collection,true,2026-09-20T08:00:00Z
+NTF00134,USR0033,REQ00366,Collection assignment,Request REQ00366 has an updated collection assignment.,Assignment,true,2026-10-29T06:00:00Z
+NTF00135,USR0146,REQ00377,Collection completed,Collection details for request REQ00377 are available.,Collection,true,2026-09-26T13:00:00Z
+NTF00136,USR0108,REQ00363,Collection assignment,Request REQ00363 has an updated collection assignment.,Assignment,false,2026-11-23T10:00:00Z
+NTF00137,USR0129,REQ00182,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,false,2026-11-11T11:00:00Z
+NTF00138,USR0079,REQ00267,Collection assignment,Request REQ00267 has an updated collection assignment.,Assignment,true,2026-11-07T11:00:00Z
+NTF00139,USR0053,REQ00395,Collection completed,Collection details for request REQ00395 are available.,Collection,true,2026-09-26T22:00:00Z
+NTF00140,USR0024,REQ00040,Collection assignment,Request REQ00040 has an updated collection assignment.,Assignment,true,2026-10-04T23:00:00Z
+NTF00141,USR0044,REQ00044,Collection completed,Collection details for request REQ00044 are available.,Collection,false,2026-12-15T11:00:00Z
+NTF00142,USR0123,REQ00347,Collection assignment,Request REQ00347 has an updated collection assignment.,Assignment,false,2026-10-12T03:00:00Z
+NTF00143,USR0073,REQ00347,Waste request update,Your waste request REQ00347 is currently Pending.,Request,false,2026-12-15T05:00:00Z
+NTF00144,USR0101,REQ00098,Waste request update,Your waste request REQ00098 is currently Pending.,Request,false,2026-09-18T07:00:00Z
+NTF00145,USR0092,REQ00384,Collection completed,Collection details for request REQ00384 are available.,Collection,true,2026-09-23T08:00:00Z
+NTF00146,USR0043,REQ00351,Waste request update,Your waste request REQ00351 is currently Completed.,Request,false,2026-11-25T03:00:00Z
+NTF00147,USR0045,REQ00477,Collection assignment,Request REQ00477 has an updated collection assignment.,Assignment,true,2026-10-31T20:00:00Z
+NTF00148,USR0044,REQ00264,Collection completed,Collection details for request REQ00264 are available.,Collection,true,2026-10-23T09:00:00Z
+NTF00149,USR0096,REQ00195,Collection assignment,Request REQ00195 has an updated collection assignment.,Assignment,true,2026-11-03T03:00:00Z
+NTF00150,USR0132,REQ00128,Waste request update,Your waste request REQ00128 is currently Completed.,Request,false,2026-11-08T09:00:00Z
+NTF00151,USR0148,REQ00151,Collection completed,Collection details for request REQ00151 are available.,Collection,true,2026-12-16T01:00:00Z
+NTF00152,USR0056,REQ00324,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,false,2026-09-25T08:00:00Z
+NTF00153,USR0105,REQ00423,Waste request update,Your waste request REQ00423 is currently Pending.,Request,false,2026-09-28T09:00:00Z
+NTF00154,USR0090,REQ00030,Collection completed,Collection details for request REQ00030 are available.,Collection,true,2026-09-29T10:00:00Z
+NTF00155,USR0116,REQ00169,Collection completed,Collection details for request REQ00169 are available.,Collection,false,2026-12-04T00:00:00Z
+NTF00156,USR0103,REQ00180,Collection assignment,Request REQ00180 has an updated collection assignment.,Assignment,false,2026-12-15T21:00:00Z
+NTF00157,USR0051,REQ00221,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,true,2026-10-10T08:00:00Z
+NTF00158,USR0106,REQ00461,Collection assignment,Request REQ00461 has an updated collection assignment.,Assignment,true,2026-10-16T00:00:00Z
+NTF00159,USR0052,REQ00080,Collection completed,Collection details for request REQ00080 are available.,Collection,true,2026-10-17T12:00:00Z
+NTF00160,USR0130,REQ00192,Collection completed,Collection details for request REQ00192 are available.,Collection,false,2026-10-23T19:00:00Z
+NTF00161,USR0088,REQ00275,Collection completed,Collection details for request REQ00275 are available.,Collection,true,2026-10-21T03:00:00Z
+NTF00162,USR0042,REQ00430,Waste management alert,Please check the waste collection status for Poranki.,Alert,true,2026-11-01T01:00:00Z
+NTF00163,USR0059,REQ00223,Waste request update,Your waste request REQ00223 is currently Completed.,Request,false,2026-09-17T18:00:00Z
+NTF00164,USR0073,REQ00057,Collection assignment,Request REQ00057 has an updated collection assignment.,Assignment,true,2026-11-29T12:00:00Z
+NTF00165,USR0108,REQ00216,Collection completed,Collection details for request REQ00216 are available.,Collection,true,2026-11-26T03:00:00Z
+NTF00166,USR0069,REQ00102,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,true,2026-10-24T09:00:00Z
+NTF00167,USR0033,REQ00282,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,false,2026-10-26T08:00:00Z
+NTF00168,USR0034,REQ00372,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,true,2026-12-04T00:00:00Z
+NTF00169,USR0089,REQ00065,Collection assignment,Request REQ00065 has an updated collection assignment.,Assignment,true,2026-09-20T17:00:00Z
+NTF00170,USR0063,REQ00027,Collection completed,Collection details for request REQ00027 are available.,Collection,false,2026-10-01T01:00:00Z
+NTF00171,USR0123,REQ00005,Waste management alert,Please check the waste collection status for Poranki.,Alert,false,2026-11-10T09:00:00Z
+NTF00172,USR0064,REQ00043,Waste management alert,Please check the waste collection status for Patamata.,Alert,true,2026-10-12T19:00:00Z
+NTF00173,USR0132,REQ00128,Collection completed,Collection details for request REQ00128 are available.,Collection,true,2026-11-13T02:00:00Z
+NTF00174,USR0051,REQ00127,Waste management alert,Please check the waste collection status for Gunadala.,Alert,false,2026-09-17T21:00:00Z
+NTF00175,USR0049,REQ00359,Collection assignment,Request REQ00359 has an updated collection assignment.,Assignment,true,2026-11-17T21:00:00Z
+NTF00176,USR0010,REQ00068,Waste management alert,Please check the waste collection status for Governorpet.,Alert,false,2026-11-22T20:00:00Z
+NTF00177,USR0126,REQ00219,Waste request update,Your waste request REQ00219 is currently Pending.,Request,true,2026-12-05T23:00:00Z
+NTF00178,USR0135,REQ00195,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,false,2026-09-18T04:00:00Z
+NTF00179,USR0087,REQ00119,Collection assignment,Request REQ00119 has an updated collection assignment.,Assignment,false,2026-10-16T23:00:00Z
+NTF00180,USR0014,REQ00262,Waste management alert,Please check the waste collection status for Gunadala.,Alert,false,2026-12-02T16:00:00Z
+NTF00181,USR0118,REQ00187,Collection completed,Collection details for request REQ00187 are available.,Collection,false,2026-10-24T17:00:00Z
+NTF00182,USR0086,REQ00164,Waste request update,Your waste request REQ00164 is currently Completed.,Request,true,2026-12-12T00:00:00Z
+NTF00183,USR0063,REQ00027,Collection completed,Collection details for request REQ00027 are available.,Collection,true,2026-11-10T09:00:00Z
+NTF00184,USR0104,REQ00144,Waste request update,Your waste request REQ00144 is currently Completed.,Request,false,2026-11-23T16:00:00Z
+NTF00185,USR0094,REQ00486,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,false,2026-11-08T21:00:00Z
+NTF00186,USR0132,REQ00050,Waste request update,Your waste request REQ00050 is currently Completed.,Request,true,2026-11-04T13:00:00Z
+NTF00187,USR0082,REQ00380,Collection completed,Collection details for request REQ00380 are available.,Collection,false,2026-11-16T04:00:00Z
+NTF00188,USR0150,REQ00142,Collection assignment,Request REQ00142 has an updated collection assignment.,Assignment,false,2026-12-05T21:00:00Z
+NTF00189,USR0053,REQ00067,Waste request update,Your waste request REQ00067 is currently Pending.,Request,true,2026-10-02T04:00:00Z
+NTF00190,USR0050,REQ00419,Collection assignment,Request REQ00419 has an updated collection assignment.,Assignment,false,2026-12-04T22:00:00Z
+NTF00191,USR0102,REQ00483,Collection completed,Collection details for request REQ00483 are available.,Collection,false,2026-10-17T18:00:00Z
+NTF00192,USR0012,REQ00274,Collection assignment,Request REQ00274 has an updated collection assignment.,Assignment,true,2026-11-22T11:00:00Z
+NTF00193,USR0091,REQ00282,Collection completed,Collection details for request REQ00282 are available.,Collection,false,2026-10-31T10:00:00Z
+NTF00194,USR0115,REQ00323,Waste request update,Your waste request REQ00323 is currently Completed.,Request,false,2026-12-08T09:00:00Z
+NTF00195,USR0099,REQ00215,Waste request update,Your waste request REQ00215 is currently Completed.,Request,true,2026-10-01T16:00:00Z
+NTF00196,USR0075,REQ00357,Collection assignment,Request REQ00357 has an updated collection assignment.,Assignment,true,2026-10-05T23:00:00Z
+NTF00197,USR0102,REQ00407,Collection assignment,Request REQ00407 has an updated collection assignment.,Assignment,false,2026-09-20T07:00:00Z
+NTF00198,USR0060,REQ00446,Waste request update,Your waste request REQ00446 is currently Completed.,Request,true,2026-10-21T08:00:00Z
+NTF00199,USR0103,REQ00197,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,false,2026-11-20T19:00:00Z
+NTF00200,USR0147,REQ00002,Collection assignment,Request REQ00002 has an updated collection assignment.,Assignment,true,2026-10-02T02:00:00Z
+NTF00201,USR0129,REQ00005,Waste management alert,Please check the waste collection status for Poranki.,Alert,false,2026-11-08T17:00:00Z
+NTF00202,USR0092,REQ00152,Collection completed,Collection details for request REQ00152 are available.,Collection,true,2026-11-25T17:00:00Z
+NTF00203,USR0075,REQ00024,Collection assignment,Request REQ00024 has an updated collection assignment.,Assignment,true,2026-09-26T20:00:00Z
+NTF00204,USR0102,REQ00483,Collection completed,Collection details for request REQ00483 are available.,Collection,true,2026-11-12T23:00:00Z
+NTF00205,USR0054,REQ00329,Collection assignment,Request REQ00329 has an updated collection assignment.,Assignment,true,2026-12-16T04:00:00Z
+NTF00206,USR0079,REQ00178,Collection completed,Collection details for request REQ00178 are available.,Collection,false,2026-12-06T02:00:00Z
+NTF00207,USR0102,REQ00453,Collection completed,Collection details for request REQ00453 are available.,Collection,true,2026-10-25T05:00:00Z
+NTF00208,USR0148,REQ00151,Collection completed,Collection details for request REQ00151 are available.,Collection,true,2026-09-28T00:00:00Z
+NTF00209,USR0057,REQ00422,Collection completed,Collection details for request REQ00422 are available.,Collection,true,2026-11-11T19:00:00Z
+NTF00210,USR0082,REQ00132,Waste request update,Your waste request REQ00132 is currently Completed.,Request,true,2026-09-19T12:00:00Z
+NTF00211,USR0077,REQ00485,Collection completed,Collection details for request REQ00485 are available.,Collection,true,2026-10-21T17:00:00Z
+NTF00212,USR0124,REQ00167,Collection completed,Collection details for request REQ00167 are available.,Collection,true,2026-10-03T04:00:00Z
+NTF00213,USR0040,REQ00414,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,false,2026-11-17T01:00:00Z
+NTF00214,USR0095,REQ00372,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,true,2026-10-16T22:00:00Z
+NTF00215,USR0118,REQ00254,Collection assignment,Request REQ00254 has an updated collection assignment.,Assignment,true,2026-11-24T18:00:00Z
+NTF00216,USR0047,REQ00292,Waste management alert,Please check the waste collection status for Poranki.,Alert,false,2026-12-14T15:00:00Z
+NTF00217,USR0101,REQ00084,Collection assignment,Request REQ00084 has an updated collection assignment.,Assignment,true,2026-12-08T20:00:00Z
+NTF00218,USR0063,REQ00037,Waste management alert,Please check the waste collection status for Gunadala.,Alert,false,2026-09-25T12:00:00Z
+NTF00219,USR0004,REQ00052,Collection assignment,Request REQ00052 has an updated collection assignment.,Assignment,true,2026-10-29T12:00:00Z
+NTF00220,USR0072,REQ00011,Waste request update,Your waste request REQ00011 is currently Assigned.,Request,true,2026-09-25T23:00:00Z
+NTF00221,USR0022,REQ00068,Collection assignment,Request REQ00068 has an updated collection assignment.,Assignment,false,2026-11-28T04:00:00Z
+NTF00222,USR0069,REQ00308,Waste request update,Your waste request REQ00308 is currently Completed.,Request,true,2026-12-03T07:00:00Z
+NTF00223,USR0146,REQ00377,Collection completed,Collection details for request REQ00377 are available.,Collection,true,2026-11-21T20:00:00Z
+NTF00224,USR0042,REQ00246,Waste management alert,Please check the waste collection status for Labbipet.,Alert,false,2026-11-04T09:00:00Z
+NTF00225,USR0015,REQ00080,Collection assignment,Request REQ00080 has an updated collection assignment.,Assignment,false,2026-09-27T07:00:00Z
+NTF00226,USR0148,REQ00064,Waste request update,Your waste request REQ00064 is currently Completed.,Request,true,2026-12-03T07:00:00Z
+NTF00227,USR0092,REQ00152,Waste request update,Your waste request REQ00152 is currently Completed.,Request,false,2026-11-29T00:00:00Z
+NTF00228,USR0007,REQ00468,Collection assignment,Request REQ00468 has an updated collection assignment.,Assignment,true,2026-10-23T12:00:00Z
+NTF00229,USR0080,REQ00076,Collection completed,Collection details for request REQ00076 are available.,Collection,false,2026-11-18T03:00:00Z
+NTF00230,USR0053,REQ00197,Waste request update,Your waste request REQ00197 is currently Completed.,Request,false,2026-11-25T21:00:00Z
+NTF00231,USR0063,REQ00115,Waste request update,Your waste request REQ00115 is currently Pending.,Request,false,2026-11-01T22:00:00Z
+NTF00232,USR0085,REQ00316,Collection completed,Collection details for request REQ00316 are available.,Collection,true,2026-10-31T22:00:00Z
+NTF00233,USR0102,REQ00459,Waste request update,Your waste request REQ00459 is currently Completed.,Request,true,2026-11-24T11:00:00Z
+NTF00234,USR0064,REQ00272,Collection completed,Collection details for request REQ00272 are available.,Collection,true,2026-09-21T11:00:00Z
+NTF00235,USR0109,REQ00077,Collection completed,Collection details for request REQ00077 are available.,Collection,false,2026-11-02T21:00:00Z
+NTF00236,USR0095,REQ00139,Waste management alert,Please check the waste collection status for Governorpet.,Alert,false,2026-12-08T00:00:00Z
+NTF00237,USR0038,REQ00442,Collection assignment,Request REQ00442 has an updated collection assignment.,Assignment,false,2026-11-28T12:00:00Z
+NTF00238,USR0018,REQ00229,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,true,2026-10-04T11:00:00Z
+NTF00239,USR0087,REQ00492,Collection completed,Collection details for request REQ00492 are available.,Collection,true,2026-12-05T14:00:00Z
+NTF00240,USR0099,REQ00066,Collection assignment,Request REQ00066 has an updated collection assignment.,Assignment,false,2026-11-06T09:00:00Z
+NTF00241,USR0106,REQ00218,Waste management alert,Please check the waste collection status for Poranki.,Alert,false,2026-11-29T04:00:00Z
+NTF00242,USR0099,REQ00472,Collection assignment,Request REQ00472 has an updated collection assignment.,Assignment,false,2026-10-07T09:00:00Z
+NTF00243,USR0137,REQ00276,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,true,2026-10-28T22:00:00Z
+NTF00244,USR0135,REQ00298,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,true,2026-09-18T22:00:00Z
+NTF00245,USR0087,REQ00121,Collection completed,Collection details for request REQ00121 are available.,Collection,true,2026-11-21T00:00:00Z
+NTF00246,USR0035,REQ00186,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,true,2026-12-09T13:00:00Z
+NTF00247,USR0076,REQ00185,Collection assignment,Request REQ00185 has an updated collection assignment.,Assignment,false,2026-11-28T07:00:00Z
+NTF00248,USR0063,REQ00498,Waste management alert,Please check the waste collection status for Governorpet.,Alert,true,2026-11-18T23:00:00Z
+NTF00249,USR0031,REQ00383,Collection assignment,Request REQ00383 has an updated collection assignment.,Assignment,true,2026-10-29T01:00:00Z
+NTF00250,USR0096,REQ00014,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,true,2026-09-18T21:00:00Z
+NTF00251,USR0145,REQ00340,Waste request update,Your waste request REQ00340 is currently Pending.,Request,false,2026-10-01T19:00:00Z
+NTF00252,USR0094,REQ00016,Collection assignment,Request REQ00016 has an updated collection assignment.,Assignment,true,2026-12-06T17:00:00Z
+NTF00253,USR0108,REQ00040,Waste request update,Your waste request REQ00040 is currently Pending.,Request,false,2026-11-27T19:00:00Z
+NTF00254,USR0136,REQ00241,Collection assignment,Request REQ00241 has an updated collection assignment.,Assignment,false,2026-10-17T11:00:00Z
+NTF00255,USR0150,REQ00370,Collection completed,Collection details for request REQ00370 are available.,Collection,false,2026-09-25T02:00:00Z
+NTF00256,USR0059,REQ00007,Collection completed,Collection details for request REQ00007 are available.,Collection,true,2026-11-27T23:00:00Z
+NTF00257,USR0073,REQ00452,Waste request update,Your waste request REQ00452 is currently Pending.,Request,true,2026-10-13T19:00:00Z
+NTF00258,USR0109,REQ00006,Waste management alert,Please check the waste collection status for Kanuru.,Alert,false,2026-10-07T02:00:00Z
+NTF00259,USR0113,REQ00425,Collection completed,Collection details for request REQ00425 are available.,Collection,false,2026-09-17T17:00:00Z
+NTF00260,USR0070,REQ00217,Collection assignment,Request REQ00217 has an updated collection assignment.,Assignment,true,2026-10-11T12:00:00Z
+NTF00261,USR0055,REQ00487,Collection assignment,Request REQ00487 has an updated collection assignment.,Assignment,false,2026-09-28T23:00:00Z
+NTF00262,USR0048,REQ00113,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,true,2026-09-19T10:00:00Z
+NTF00263,USR0042,REQ00245,Collection completed,Collection details for request REQ00245 are available.,Collection,false,2026-10-29T19:00:00Z
+NTF00264,USR0097,REQ00028,Collection completed,Collection details for request REQ00028 are available.,Collection,false,2026-11-22T16:00:00Z
+NTF00265,USR0077,REQ00056,Waste request update,Your waste request REQ00056 is currently Pending.,Request,true,2026-10-31T05:00:00Z
+NTF00266,USR0053,REQ00399,Collection completed,Collection details for request REQ00399 are available.,Collection,true,2026-11-16T15:00:00Z
+NTF00267,USR0117,REQ00084,Waste request update,Your waste request REQ00084 is currently Accepted.,Request,true,2026-11-19T05:00:00Z
+NTF00268,USR0124,REQ00006,Collection completed,Collection details for request REQ00006 are available.,Collection,true,2026-10-07T18:00:00Z
+NTF00269,USR0076,REQ00327,Waste request update,Your waste request REQ00327 is currently Completed.,Request,true,2026-11-12T22:00:00Z
+NTF00270,USR0086,REQ00292,Waste request update,Your waste request REQ00292 is currently Assigned.,Request,false,2026-12-11T23:00:00Z
+NTF00271,USR0048,REQ00162,Waste request update,Your waste request REQ00162 is currently Pending.,Request,false,2026-12-15T13:00:00Z
+NTF00272,USR0076,REQ00385,Collection completed,Collection details for request REQ00385 are available.,Collection,false,2026-10-13T18:00:00Z
+NTF00273,USR0092,REQ00162,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,true,2026-09-18T03:00:00Z
+NTF00274,USR0132,REQ00050,Collection completed,Collection details for request REQ00050 are available.,Collection,false,2026-10-13T21:00:00Z
+NTF00275,USR0007,REQ00258,Collection assignment,Request REQ00258 has an updated collection assignment.,Assignment,false,2026-10-16T06:00:00Z
+NTF00276,USR0144,REQ00445,Waste request update,Your waste request REQ00445 is currently Pending.,Request,false,2026-11-26T20:00:00Z
+NTF00277,USR0021,REQ00350,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,true,2026-11-17T18:00:00Z
+NTF00278,USR0042,REQ00414,Collection assignment,Request REQ00414 has an updated collection assignment.,Assignment,false,2026-10-20T20:00:00Z
+NTF00279,USR0115,REQ00174,Collection completed,Collection details for request REQ00174 are available.,Collection,false,2026-09-28T11:00:00Z
+NTF00280,USR0062,REQ00021,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,true,2026-09-29T05:00:00Z
+NTF00281,USR0146,REQ00039,Collection assignment,Request REQ00039 has an updated collection assignment.,Assignment,false,2026-12-05T00:00:00Z
+NTF00282,USR0058,REQ00074,Collection completed,Collection details for request REQ00074 are available.,Collection,true,2026-10-14T21:00:00Z
+NTF00283,USR0067,REQ00233,Collection completed,Collection details for request REQ00233 are available.,Collection,true,2026-11-09T19:00:00Z
+NTF00284,USR0105,REQ00035,Collection completed,Collection details for request REQ00035 are available.,Collection,false,2026-11-01T22:00:00Z
+NTF00285,USR0118,REQ00037,Collection assignment,Request REQ00037 has an updated collection assignment.,Assignment,false,2026-10-17T16:00:00Z
+NTF00286,USR0036,REQ00391,Waste management alert,Please check the waste collection status for Poranki.,Alert,true,2026-10-05T09:00:00Z
+NTF00287,USR0104,REQ00021,Collection completed,Collection details for request REQ00021 are available.,Collection,false,2026-10-26T11:00:00Z
+NTF00288,USR0113,REQ00439,Collection assignment,Request REQ00439 has an updated collection assignment.,Assignment,false,2026-10-12T05:00:00Z
+NTF00289,USR0126,REQ00488,Collection completed,Collection details for request REQ00488 are available.,Collection,false,2026-12-06T03:00:00Z
+NTF00290,USR0068,REQ00212,Waste management alert,Please check the waste collection status for Governorpet.,Alert,true,2026-09-28T04:00:00Z
+NTF00291,USR0144,REQ00030,Collection assignment,Request REQ00030 has an updated collection assignment.,Assignment,true,2026-11-27T21:00:00Z
+NTF00292,USR0041,REQ00149,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,false,2026-12-07T17:00:00Z
+NTF00293,USR0024,REQ00199,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,false,2026-10-18T10:00:00Z
+NTF00294,USR0028,REQ00329,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,true,2026-11-23T01:00:00Z
+NTF00295,USR0111,REQ00056,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,true,2026-10-26T14:00:00Z
+NTF00296,USR0101,REQ00034,Collection completed,Collection details for request REQ00034 are available.,Collection,false,2026-09-30T09:00:00Z
+NTF00297,USR0030,REQ00109,Waste management alert,Please check the waste collection status for Labbipet.,Alert,false,2026-10-19T23:00:00Z
+NTF00298,USR0121,REQ00280,Collection assignment,Request REQ00280 has an updated collection assignment.,Assignment,true,2026-09-26T18:00:00Z
+NTF00299,USR0086,REQ00164,Waste request update,Your waste request REQ00164 is currently Completed.,Request,false,2026-12-09T13:00:00Z
+NTF00300,USR0122,REQ00405,Waste management alert,Please check the waste collection status for Poranki.,Alert,true,2026-12-10T18:00:00Z
+NTF00301,USR0144,REQ00445,Waste request update,Your waste request REQ00445 is currently Pending.,Request,false,2026-11-12T16:00:00Z
+NTF00302,USR0022,REQ00326,Collection assignment,Request REQ00326 has an updated collection assignment.,Assignment,true,2026-12-08T16:00:00Z
+NTF00303,USR0061,REQ00208,Waste request update,Your waste request REQ00208 is currently Completed.,Request,false,2026-10-20T11:00:00Z
+NTF00304,USR0067,REQ00269,Collection assignment,Request REQ00269 has an updated collection assignment.,Assignment,true,2026-12-10T22:00:00Z
+NTF00305,USR0088,REQ00459,Waste management alert,Please check the waste collection status for Poranki.,Alert,false,2026-11-25T18:00:00Z
+NTF00306,USR0124,REQ00179,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,false,2026-10-09T02:00:00Z
+NTF00307,USR0112,REQ00402,Collection assignment,Request REQ00402 has an updated collection assignment.,Assignment,false,2026-09-19T06:00:00Z
+NTF00308,USR0124,REQ00200,Waste request update,Your waste request REQ00200 is currently Assigned.,Request,true,2026-12-07T01:00:00Z
+NTF00309,USR0083,REQ00342,Collection assignment,Request REQ00342 has an updated collection assignment.,Assignment,false,2026-12-15T20:00:00Z
+NTF00310,USR0038,REQ00460,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,false,2026-11-06T21:00:00Z
+NTF00311,USR0068,REQ00406,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,true,2026-10-20T20:00:00Z
+NTF00312,USR0149,REQ00325,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,true,2026-12-12T18:00:00Z
+NTF00313,USR0108,REQ00382,Collection assignment,Request REQ00382 has an updated collection assignment.,Assignment,true,2026-10-01T12:00:00Z
+NTF00314,USR0137,REQ00111,Collection completed,Collection details for request REQ00111 are available.,Collection,true,2026-11-22T03:00:00Z
+NTF00315,USR0093,REQ00296,Waste request update,Your waste request REQ00296 is currently Completed.,Request,false,2026-11-01T00:00:00Z
+NTF00316,USR0125,REQ00155,Collection completed,Collection details for request REQ00155 are available.,Collection,true,2026-09-18T09:00:00Z
+NTF00317,USR0106,REQ00333,Waste management alert,Please check the waste collection status for Poranki.,Alert,false,2026-11-01T13:00:00Z
+NTF00318,USR0134,REQ00425,Waste management alert,Please check the waste collection status for Kanuru.,Alert,false,2026-12-02T19:00:00Z
+NTF00319,USR0096,REQ00235,Waste management alert,Please check the waste collection status for Gunadala.,Alert,true,2026-10-07T05:00:00Z
+NTF00320,USR0098,REQ00084,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,false,2026-09-23T02:00:00Z
+NTF00321,USR0073,REQ00349,Waste management alert,Please check the waste collection status for Labbipet.,Alert,true,2026-12-05T21:00:00Z
+NTF00322,USR0123,REQ00046,Waste request update,Your waste request REQ00046 is currently Assigned.,Request,false,2026-12-03T09:00:00Z
+NTF00323,USR0092,REQ00384,Waste request update,Your waste request REQ00384 is currently Pending.,Request,false,2026-10-13T06:00:00Z
+NTF00324,USR0092,REQ00413,Waste request update,Your waste request REQ00413 is currently In Progress.,Request,false,2026-10-24T18:00:00Z
+NTF00325,USR0142,REQ00115,Waste management alert,Please check the waste collection status for Governorpet.,Alert,false,2026-12-02T18:00:00Z
+NTF00326,USR0032,REQ00439,Waste management alert,Please check the waste collection status for Poranki.,Alert,false,2026-10-18T11:00:00Z
+NTF00327,USR0002,REQ00465,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,false,2026-11-18T08:00:00Z
+NTF00328,USR0138,REQ00146,Collection completed,Collection details for request REQ00146 are available.,Collection,false,2026-11-07T11:00:00Z
+NTF00329,USR0002,REQ00345,Collection assignment,Request REQ00345 has an updated collection assignment.,Assignment,false,2026-12-13T00:00:00Z
+NTF00330,USR0096,REQ00014,Collection assignment,Request REQ00014 has an updated collection assignment.,Assignment,false,2026-11-04T19:00:00Z
+NTF00331,USR0062,REQ00492,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,false,2026-11-22T05:00:00Z
+NTF00332,USR0014,REQ00330,Waste management alert,Please check the waste collection status for Poranki.,Alert,false,2026-11-30T04:00:00Z
+NTF00333,USR0104,REQ00200,Collection assignment,Request REQ00200 has an updated collection assignment.,Assignment,false,2026-10-11T19:00:00Z
+NTF00334,USR0026,REQ00224,Collection assignment,Request REQ00224 has an updated collection assignment.,Assignment,true,2026-10-13T21:00:00Z
+NTF00335,USR0067,REQ00324,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,true,2026-11-05T18:00:00Z
+NTF00336,USR0065,REQ00048,Waste request update,Your waste request REQ00048 is currently Completed.,Request,true,2026-10-23T00:00:00Z
+NTF00337,USR0008,REQ00322,Collection assignment,Request REQ00322 has an updated collection assignment.,Assignment,true,2026-10-04T12:00:00Z
+NTF00338,USR0117,REQ00013,Collection assignment,Request REQ00013 has an updated collection assignment.,Assignment,false,2026-11-23T17:00:00Z
+NTF00339,USR0077,REQ00335,Collection assignment,Request REQ00335 has an updated collection assignment.,Assignment,true,2026-10-09T17:00:00Z
+NTF00340,USR0067,REQ00372,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,true,2026-11-11T22:00:00Z
+NTF00341,USR0006,REQ00479,Collection assignment,Request REQ00479 has an updated collection assignment.,Assignment,true,2026-12-02T10:00:00Z
+NTF00342,USR0065,REQ00475,Waste request update,Your waste request REQ00475 is currently Completed.,Request,true,2026-11-28T15:00:00Z
+NTF00343,USR0024,REQ00135,Collection assignment,Request REQ00135 has an updated collection assignment.,Assignment,true,2026-10-14T13:00:00Z
+NTF00344,USR0101,REQ00468,Collection assignment,Request REQ00468 has an updated collection assignment.,Assignment,true,2026-10-16T00:00:00Z
+NTF00345,USR0044,REQ00212,Waste request update,Your waste request REQ00212 is currently Completed.,Request,false,2026-09-27T22:00:00Z
+NTF00346,USR0097,REQ00108,Waste management alert,Please check the waste collection status for Kanuru.,Alert,false,2026-09-26T10:00:00Z
+NTF00347,USR0047,REQ00414,Collection assignment,Request REQ00414 has an updated collection assignment.,Assignment,false,2026-12-15T19:00:00Z
+NTF00348,USR0112,REQ00338,Waste request update,Your waste request REQ00338 is currently Cancelled.,Request,true,2026-11-03T13:00:00Z
+NTF00349,USR0051,REQ00248,Waste request update,Your waste request REQ00248 is currently Completed.,Request,true,2026-10-11T01:00:00Z
+NTF00350,USR0064,REQ00131,Waste request update,Your waste request REQ00131 is currently Completed.,Request,true,2026-10-01T00:00:00Z
+NTF00351,USR0088,REQ00275,Waste request update,Your waste request REQ00275 is currently Completed.,Request,true,2026-11-19T13:00:00Z
+NTF00352,USR0008,REQ00059,Collection assignment,Request REQ00059 has an updated collection assignment.,Assignment,false,2026-11-29T17:00:00Z
+NTF00353,USR0069,REQ00043,Collection assignment,Request REQ00043 has an updated collection assignment.,Assignment,false,2026-10-16T18:00:00Z
+NTF00354,USR0138,REQ00489,Waste request update,Your waste request REQ00489 is currently In Progress.,Request,false,2026-09-17T07:00:00Z
+NTF00355,USR0137,REQ00334,Collection completed,Collection details for request REQ00334 are available.,Collection,false,2026-10-14T11:00:00Z
+NTF00356,USR0050,REQ00263,Waste management alert,Please check the waste collection status for Labbipet.,Alert,false,2026-11-24T18:00:00Z
+NTF00357,USR0073,REQ00352,Collection completed,Collection details for request REQ00352 are available.,Collection,false,2026-12-03T06:00:00Z
+NTF00358,USR0059,REQ00407,Collection completed,Collection details for request REQ00407 are available.,Collection,true,2026-11-20T01:00:00Z
+NTF00359,USR0115,REQ00250,Waste management alert,Please check the waste collection status for Gunadala.,Alert,false,2026-10-01T01:00:00Z
+NTF00360,USR0084,REQ00140,Collection completed,Collection details for request REQ00140 are available.,Collection,true,2026-09-30T12:00:00Z
+NTF00361,USR0146,REQ00220,Collection assignment,Request REQ00220 has an updated collection assignment.,Assignment,false,2026-10-30T04:00:00Z
+NTF00362,USR0112,REQ00420,Waste request update,Your waste request REQ00420 is currently Completed.,Request,false,2026-11-25T23:00:00Z
+NTF00363,USR0144,REQ00491,Collection completed,Collection details for request REQ00491 are available.,Collection,false,2026-11-09T05:00:00Z
+NTF00364,USR0100,REQ00424,Collection completed,Collection details for request REQ00424 are available.,Collection,false,2026-12-13T21:00:00Z
+NTF00365,USR0049,REQ00093,Collection completed,Collection details for request REQ00093 are available.,Collection,false,2026-11-23T13:00:00Z
+NTF00366,USR0042,REQ00126,Waste request update,Your waste request REQ00126 is currently In Progress.,Request,true,2026-09-23T13:00:00Z
+NTF00367,USR0081,REQ00191,Collection assignment,Request REQ00191 has an updated collection assignment.,Assignment,true,2026-12-15T14:00:00Z
+NTF00368,USR0124,REQ00353,Waste request update,Your waste request REQ00353 is currently Completed.,Request,false,2026-11-19T10:00:00Z
+NTF00369,USR0112,REQ00291,Collection completed,Collection details for request REQ00291 are available.,Collection,true,2026-10-06T22:00:00Z
+NTF00370,USR0079,REQ00198,Collection completed,Collection details for request REQ00198 are available.,Collection,true,2026-10-10T18:00:00Z
+NTF00371,USR0104,REQ00053,Collection completed,Collection details for request REQ00053 are available.,Collection,true,2026-10-04T04:00:00Z
+NTF00372,USR0082,REQ00216,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,false,2026-11-21T18:00:00Z
+NTF00373,USR0128,REQ00026,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,true,2026-11-11T11:00:00Z
+NTF00374,USR0132,REQ00062,Waste request update,Your waste request REQ00062 is currently Pending.,Request,false,2026-11-25T05:00:00Z
+NTF00375,USR0061,REQ00168,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,true,2026-11-11T00:00:00Z
+NTF00376,USR0140,REQ00330,Waste request update,Your waste request REQ00330 is currently Completed.,Request,false,2026-11-10T20:00:00Z
+NTF00377,USR0010,REQ00431,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,true,2026-11-03T04:00:00Z
+NTF00378,USR0110,REQ00009,Waste request update,Your waste request REQ00009 is currently Completed.,Request,false,2026-12-04T11:00:00Z
+NTF00379,USR0111,REQ00371,Collection completed,Collection details for request REQ00371 are available.,Collection,false,2026-11-06T13:00:00Z
+NTF00380,USR0047,REQ00205,Waste request update,Your waste request REQ00205 is currently Completed.,Request,false,2026-10-14T05:00:00Z
+NTF00381,USR0077,REQ00025,Waste management alert,Please check the waste collection status for Auto Nagar.,Alert,false,2026-10-14T04:00:00Z
+NTF00382,USR0070,REQ00496,Waste request update,Your waste request REQ00496 is currently Pending.,Request,false,2026-09-28T21:00:00Z
+NTF00383,USR0013,REQ00015,Collection assignment,Request REQ00015 has an updated collection assignment.,Assignment,true,2026-11-29T21:00:00Z
+NTF00384,USR0058,REQ00166,Waste management alert,Please check the waste collection status for Patamata.,Alert,true,2026-12-05T18:00:00Z
+NTF00385,USR0111,REQ00371,Collection completed,Collection details for request REQ00371 are available.,Collection,true,2026-09-19T23:00:00Z
+NTF00386,USR0137,REQ00133,Waste request update,Your waste request REQ00133 is currently Completed.,Request,true,2026-12-10T15:00:00Z
+NTF00387,USR0138,REQ00039,Collection completed,Collection details for request REQ00039 are available.,Collection,false,2026-09-19T05:00:00Z
+NTF00388,USR0070,REQ00406,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,true,2026-11-29T06:00:00Z
+NTF00389,USR0077,REQ00236,Waste request update,Your waste request REQ00236 is currently Completed.,Request,true,2026-11-06T20:00:00Z
+NTF00390,USR0115,REQ00386,Waste management alert,Please check the waste collection status for Governorpet.,Alert,true,2026-10-11T08:00:00Z
+NTF00391,USR0126,REQ00124,Waste management alert,Please check the waste collection status for Gunadala.,Alert,false,2026-11-05T01:00:00Z
+NTF00392,USR0024,REQ00248,Collection assignment,Request REQ00248 has an updated collection assignment.,Assignment,false,2026-11-09T02:00:00Z
+NTF00393,USR0102,REQ00043,Collection completed,Collection details for request REQ00043 are available.,Collection,true,2026-09-23T04:00:00Z
+NTF00394,USR0020,REQ00377,Collection assignment,Request REQ00377 has an updated collection assignment.,Assignment,true,2026-10-14T23:00:00Z
+NTF00395,USR0119,REQ00109,Waste request update,Your waste request REQ00109 is currently Completed.,Request,true,2026-10-18T12:00:00Z
+NTF00396,USR0027,REQ00097,Waste management alert,Please check the waste collection status for Suryaraopet.,Alert,false,2026-11-20T06:00:00Z
+NTF00397,USR0110,REQ00390,Collection completed,Collection details for request REQ00390 are available.,Collection,false,2026-09-17T10:00:00Z
+NTF00398,USR0130,REQ00336,Collection assignment,Request REQ00336 has an updated collection assignment.,Assignment,true,2026-11-30T17:00:00Z
+NTF00399,USR0048,REQ00470,Collection completed,Collection details for request REQ00470 are available.,Collection,false,2026-10-20T05:00:00Z
+NTF00400,USR0103,REQ00263,Collection assignment,Request REQ00263 has an updated collection assignment.,Assignment,true,2026-12-08T16:00:00Z
+NTF00401,USR0079,REQ00217,Collection assignment,Request REQ00217 has an updated collection assignment.,Assignment,true,2026-11-28T10:00:00Z
+NTF00402,USR0139,REQ00449,Waste request update,Your waste request REQ00449 is currently Pending.,Request,true,2026-11-17T00:00:00Z
+NTF00403,USR0048,REQ00458,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,false,2026-12-13T09:00:00Z
+NTF00404,USR0091,REQ00339,Waste management alert,Please check the waste collection status for Patamata.,Alert,false,2026-12-01T07:00:00Z
+NTF00405,USR0044,REQ00044,Collection completed,Collection details for request REQ00044 are available.,Collection,false,2026-11-19T20:00:00Z
+NTF00406,USR0131,REQ00204,Waste management alert,Please check the waste collection status for Auto Nagar.,Alert,false,2026-12-10T10:00:00Z
+NTF00407,USR0084,REQ00140,Collection completed,Collection details for request REQ00140 are available.,Collection,true,2026-12-10T04:00:00Z
+NTF00408,USR0050,REQ00196,Waste management alert,Please check the waste collection status for Patamata.,Alert,false,2026-11-22T12:00:00Z
+NTF00409,USR0058,REQ00091,Collection completed,Collection details for request REQ00091 are available.,Collection,false,2026-10-11T11:00:00Z
+NTF00410,USR0077,REQ00056,Waste request update,Your waste request REQ00056 is currently Pending.,Request,true,2026-12-02T17:00:00Z
+NTF00411,USR0099,REQ00059,Waste request update,Your waste request REQ00059 is currently Pending.,Request,true,2026-10-04T16:00:00Z
+NTF00412,USR0149,REQ00123,Waste request update,Your waste request REQ00123 is currently Completed.,Request,true,2026-11-11T17:00:00Z
+NTF00413,USR0101,REQ00452,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,false,2026-12-04T17:00:00Z
+NTF00414,USR0069,REQ00376,Collection completed,Collection details for request REQ00376 are available.,Collection,false,2026-11-20T19:00:00Z
+NTF00415,USR0089,REQ00403,Collection assignment,Request REQ00403 has an updated collection assignment.,Assignment,false,2026-09-17T05:00:00Z
+NTF00416,USR0072,REQ00148,Waste request update,Your waste request REQ00148 is currently Cancelled.,Request,true,2026-11-23T08:00:00Z
+NTF00417,USR0079,REQ00465,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,true,2026-11-25T14:00:00Z
+NTF00418,USR0108,REQ00349,Waste request update,Your waste request REQ00349 is currently Accepted.,Request,true,2026-11-23T14:00:00Z
+NTF00419,USR0037,REQ00461,Waste management alert,Please check the waste collection status for Kanuru.,Alert,true,2026-09-22T09:00:00Z
+NTF00420,USR0149,REQ00220,Collection completed,Collection details for request REQ00220 are available.,Collection,true,2026-11-24T16:00:00Z
+NTF00421,USR0073,REQ00452,Waste request update,Your waste request REQ00452 is currently Pending.,Request,true,2026-09-22T00:00:00Z
+NTF00422,USR0056,REQ00305,Collection completed,Collection details for request REQ00305 are available.,Collection,false,2026-10-04T00:00:00Z
+NTF00423,USR0121,REQ00251,Collection assignment,Request REQ00251 has an updated collection assignment.,Assignment,true,2026-12-12T00:00:00Z
+NTF00424,USR0112,REQ00291,Collection completed,Collection details for request REQ00291 are available.,Collection,true,2026-10-10T08:00:00Z
+NTF00425,USR0025,REQ00086,Collection assignment,Request REQ00086 has an updated collection assignment.,Assignment,true,2026-11-08T01:00:00Z
+NTF00426,USR0126,REQ00172,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,false,2026-10-08T16:00:00Z
+NTF00427,USR0065,REQ00340,Waste management alert,Please check the waste collection status for Labbipet.,Alert,false,2026-10-20T00:00:00Z
+NTF00428,USR0100,REQ00424,Collection completed,Collection details for request REQ00424 are available.,Collection,false,2026-09-17T14:00:00Z
+NTF00429,USR0029,REQ00457,Waste management alert,Please check the waste collection status for Labbipet.,Alert,false,2026-09-20T08:00:00Z
+NTF00430,USR0070,REQ00373,Waste request update,Your waste request REQ00373 is currently Pending.,Request,true,2026-10-25T17:00:00Z
+NTF00431,USR0092,REQ00338,Collection assignment,Request REQ00338 has an updated collection assignment.,Assignment,false,2026-12-13T17:00:00Z
+NTF00432,USR0093,REQ00296,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,true,2026-12-05T18:00:00Z
+NTF00433,USR0028,REQ00472,Waste management alert,Please check the waste collection status for Auto Nagar.,Alert,false,2026-09-27T03:00:00Z
+NTF00434,USR0135,REQ00279,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,true,2026-11-13T03:00:00Z
+NTF00435,USR0102,REQ00179,Collection completed,Collection details for request REQ00179 are available.,Collection,false,2026-10-02T11:00:00Z
+NTF00436,USR0104,REQ00484,Collection completed,Collection details for request REQ00484 are available.,Collection,false,2026-11-22T23:00:00Z
+NTF00437,USR0098,REQ00297,Collection completed,Collection details for request REQ00297 are available.,Collection,true,2026-10-22T10:00:00Z
+NTF00438,USR0112,REQ00291,Collection completed,Collection details for request REQ00291 are available.,Collection,false,2026-12-03T00:00:00Z
+NTF00439,USR0120,REQ00256,Collection assignment,Request REQ00256 has an updated collection assignment.,Assignment,true,2026-10-11T15:00:00Z
+NTF00440,USR0078,REQ00320,Collection assignment,Request REQ00320 has an updated collection assignment.,Assignment,false,2026-11-10T22:00:00Z
+NTF00441,USR0083,REQ00410,Collection completed,Collection details for request REQ00410 are available.,Collection,true,2026-10-19T23:00:00Z
+NTF00442,USR0148,REQ00112,Collection completed,Collection details for request REQ00112 are available.,Collection,true,2026-12-10T09:00:00Z
+NTF00443,USR0102,REQ00157,Waste request update,Your waste request REQ00157 is currently Completed.,Request,false,2026-11-01T03:00:00Z
+NTF00444,USR0100,REQ00428,Waste request update,Your waste request REQ00428 is currently In Progress.,Request,true,2026-11-14T20:00:00Z
+NTF00445,USR0061,REQ00180,Collection completed,Collection details for request REQ00180 are available.,Collection,true,2026-12-05T02:00:00Z
+NTF00446,USR0051,REQ00139,Collection assignment,Request REQ00139 has an updated collection assignment.,Assignment,false,2026-10-03T22:00:00Z
+NTF00447,USR0009,REQ00149,Collection assignment,Request REQ00149 has an updated collection assignment.,Assignment,false,2026-11-01T17:00:00Z
+NTF00448,USR0109,REQ00416,Waste management alert,Please check the waste collection status for Governorpet.,Alert,false,2026-12-04T16:00:00Z
+NTF00449,USR0126,REQ00472,Collection completed,Collection details for request REQ00472 are available.,Collection,false,2026-11-24T06:00:00Z
+NTF00450,USR0136,REQ00224,Collection completed,Collection details for request REQ00224 are available.,Collection,true,2026-09-20T18:00:00Z
+NTF00451,USR0107,REQ00129,Collection assignment,Request REQ00129 has an updated collection assignment.,Assignment,true,2026-11-08T15:00:00Z
+NTF00452,USR0044,REQ00044,Collection completed,Collection details for request REQ00044 are available.,Collection,false,2026-10-08T19:00:00Z
+NTF00453,USR0025,REQ00193,Waste management alert,Please check the waste collection status for Labbipet.,Alert,true,2026-10-10T10:00:00Z
+NTF00454,USR0066,REQ00356,Collection completed,Collection details for request REQ00356 are available.,Collection,false,2026-10-18T13:00:00Z
+NTF00455,USR0108,REQ00219,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,false,2026-10-19T00:00:00Z
+NTF00456,USR0080,REQ00468,Waste request update,Your waste request REQ00468 is currently Completed.,Request,false,2026-12-05T20:00:00Z
+NTF00457,USR0083,REQ00315,Collection completed,Collection details for request REQ00315 are available.,Collection,true,2026-10-03T08:00:00Z
+NTF00458,USR0140,REQ00192,Collection assignment,Request REQ00192 has an updated collection assignment.,Assignment,false,2026-12-10T12:00:00Z
+NTF00459,USR0002,REQ00065,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,false,2026-10-11T10:00:00Z
+NTF00460,USR0077,REQ00430,Waste request update,Your waste request REQ00430 is currently Completed.,Request,true,2026-12-09T16:00:00Z
+NTF00461,USR0113,REQ00425,Waste request update,Your waste request REQ00425 is currently Completed.,Request,false,2026-10-01T21:00:00Z
+NTF00462,USR0064,REQ00421,Collection completed,Collection details for request REQ00421 are available.,Collection,false,2026-09-19T14:00:00Z
+NTF00463,USR0046,REQ00443,Waste request update,Your waste request REQ00443 is currently Completed.,Request,true,2026-10-03T03:00:00Z
+NTF00464,USR0099,REQ00262,Waste request update,Your waste request REQ00262 is currently Completed.,Request,true,2026-10-11T20:00:00Z
+NTF00465,USR0035,REQ00288,Waste management alert,Please check the waste collection status for Kanuru.,Alert,true,2026-09-21T04:00:00Z
+NTF00466,USR0078,REQ00437,Collection assignment,Request REQ00437 has an updated collection assignment.,Assignment,false,2026-12-16T09:00:00Z
+NTF00467,USR0030,REQ00320,Collection assignment,Request REQ00320 has an updated collection assignment.,Assignment,true,2026-12-16T20:00:00Z
+NTF00468,USR0141,REQ00310,Waste request update,Your waste request REQ00310 is currently Pending.,Request,true,2026-11-15T18:00:00Z
+NTF00469,USR0007,REQ00054,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,false,2026-10-27T23:00:00Z
+NTF00470,USR0065,REQ00475,Waste request update,Your waste request REQ00475 is currently Completed.,Request,false,2026-10-26T09:00:00Z
+NTF00471,USR0140,REQ00095,Collection assignment,Request REQ00095 has an updated collection assignment.,Assignment,false,2026-09-29T03:00:00Z
+NTF00472,USR0128,REQ00225,Waste request update,Your waste request REQ00225 is currently Pending.,Request,false,2026-11-28T04:00:00Z
+NTF00473,USR0037,REQ00012,Collection assignment,Request REQ00012 has an updated collection assignment.,Assignment,true,2026-11-25T08:00:00Z
+NTF00474,USR0122,REQ00380,Collection assignment,Request REQ00380 has an updated collection assignment.,Assignment,false,2026-11-09T15:00:00Z
+NTF00475,USR0066,REQ00342,Waste request update,Your waste request REQ00342 is currently Accepted.,Request,false,2026-10-30T03:00:00Z
+NTF00476,USR0099,REQ00141,Waste management alert,Please check the waste collection status for Gunadala.,Alert,true,2026-10-18T11:00:00Z
+NTF00477,USR0038,REQ00417,Waste management alert,Please check the waste collection status for Auto Nagar.,Alert,true,2026-11-10T10:00:00Z
+NTF00478,USR0003,REQ00062,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,false,2026-12-12T04:00:00Z
+NTF00479,USR0011,REQ00334,Waste management alert,Please check the waste collection status for Penamaluru.,Alert,false,2026-11-29T10:00:00Z
+NTF00480,USR0071,REQ00452,Waste management alert,Please check the waste collection status for Moghalrajpuram.,Alert,true,2026-11-26T13:00:00Z
+NTF00481,USR0090,REQ00257,Collection assignment,Request REQ00257 has an updated collection assignment.,Assignment,false,2026-10-12T22:00:00Z
+NTF00482,USR0091,REQ00090,Collection assignment,Request REQ00090 has an updated collection assignment.,Assignment,false,2026-10-19T02:00:00Z
+NTF00483,USR0072,REQ00440,Collection assignment,Request REQ00440 has an updated collection assignment.,Assignment,false,2026-10-27T22:00:00Z
+NTF00484,USR0097,REQ00470,Waste management alert,Please check the waste collection status for Bhavanipuram.,Alert,false,2026-09-30T03:00:00Z
+NTF00485,USR0049,REQ00093,Collection completed,Collection details for request REQ00093 are available.,Collection,true,2026-09-18T14:00:00Z
+NTF00486,USR0075,REQ00302,Collection completed,Collection details for request REQ00302 are available.,Collection,false,2026-12-08T23:00:00Z
+NTF00487,USR0060,REQ00016,Collection assignment,Request REQ00016 has an updated collection assignment.,Assignment,true,2026-09-22T21:00:00Z
+NTF00488,USR0083,REQ00256,Waste management alert,Please check the waste collection status for Labbipet.,Alert,true,2026-11-16T21:00:00Z
+NTF00489,USR0099,REQ00461,Collection assignment,Request REQ00461 has an updated collection assignment.,Assignment,false,2026-12-08T23:00:00Z
+NTF00490,USR0131,REQ00314,Collection completed,Collection details for request REQ00314 are available.,Collection,true,2026-12-12T01:00:00Z
+NTF00491,USR0096,REQ00038,Waste management alert,Please check the waste collection status for Labbipet.,Alert,true,2026-11-24T14:00:00Z
+NTF00492,USR0097,REQ00056,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,true,2026-09-26T06:00:00Z
+NTF00493,USR0051,REQ00285,Collection assignment,Request REQ00285 has an updated collection assignment.,Assignment,false,2026-10-15T10:00:00Z
+NTF00494,USR0102,REQ00348,Collection completed,Collection details for request REQ00348 are available.,Collection,true,2026-11-21T01:00:00Z
+NTF00495,USR0136,REQ00083,Waste management alert,Please check the waste collection status for Benz Circle.,Alert,true,2026-12-05T06:00:00Z
+NTF00496,USR0053,REQ00013,Waste request update,Your waste request REQ00013 is currently Completed.,Request,true,2026-12-12T20:00:00Z
+NTF00497,USR0131,REQ00458,Waste request update,Your waste request REQ00458 is currently Pending.,Request,false,2026-10-25T06:00:00Z
+NTF00498,USR0070,REQ00280,Waste request update,Your waste request REQ00280 is currently In Progress.,Request,false,2026-11-23T03:00:00Z
+NTF00499,USR0049,REQ00374,Waste management alert,Please check the waste collection status for Gunadala.,Alert,true,2026-10-04T09:00:00Z
+NTF00500,USR0101,REQ00257,Collection completed,Collection details for request REQ00257 are available.,Collection,false,2026-09-28T07:00:00Z

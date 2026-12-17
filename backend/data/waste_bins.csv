@@ -1,0 +1,151 @@
+bin_id,bin_code,bin_type,area,address,latitude,longitude,capacity_kg,current_fill_percentage,status,last_updated
+BIN0001,VJA-BIN-0001,Paper,Bhavanipuram,"113, Bhavanipuram, Vijayawada, Andhra Pradesh",16.531644,80.608319,250,67,Normal,2026-12-15T06:00:00Z
+BIN0002,VJA-BIN-0002,General,Penamaluru,"24, Penamaluru, Vijayawada, Andhra Pradesh",16.482831,80.716394,300,35,Normal,2026-12-16T21:00:00Z
+BIN0003,VJA-BIN-0003,General,Labbipet,"196, Labbipet, Vijayawada, Andhra Pradesh",16.50705,80.641764,250,37,Normal,2026-12-15T12:00:00Z
+BIN0004,VJA-BIN-0004,Paper,Moghalrajpuram,"163, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.511314,80.643752,250,77,Almost Full,2026-12-15T03:00:00Z
+BIN0005,VJA-BIN-0005,Organic,Auto Nagar,"172, Auto Nagar, Vijayawada, Andhra Pradesh",16.474837,80.687287,250,45,Normal,2026-12-14T08:00:00Z
+BIN0006,VJA-BIN-0006,Paper,Bhavanipuram,"209, Bhavanipuram, Vijayawada, Andhra Pradesh",16.537084,80.608294,100,87,Full,2026-12-15T07:00:00Z
+BIN0007,VJA-BIN-0007,General,Bhavanipuram,"249, Bhavanipuram, Vijayawada, Andhra Pradesh",16.53718,80.614919,100,44,Normal,2026-12-14T02:00:00Z
+BIN0008,VJA-BIN-0008,General,Poranki,"49, Poranki, Vijayawada, Andhra Pradesh",16.454148,80.710981,250,55,Normal,2026-12-14T15:00:00Z
+BIN0009,VJA-BIN-0009,Organic,Benz Circle,"141, Benz Circle, Vijayawada, Andhra Pradesh",16.503248,80.646304,250,29,Normal,2026-12-16T08:00:00Z
+BIN0010,VJA-BIN-0010,Plastic,Benz Circle,"182, Benz Circle, Vijayawada, Andhra Pradesh",16.503467,80.648407,300,83,Almost Full,2026-12-14T19:00:00Z
+BIN0011,VJA-BIN-0011,General,Governorpet,"119, Governorpet, Vijayawada, Andhra Pradesh",16.522876,80.631682,150,31,Normal,2026-12-14T08:00:00Z
+BIN0012,VJA-BIN-0012,Organic,Gunadala,"107, Gunadala, Vijayawada, Andhra Pradesh",16.532678,80.653842,150,40,Normal,2026-12-14T13:00:00Z
+BIN0013,VJA-BIN-0013,Paper,Kanuru,"49, Kanuru, Vijayawada, Andhra Pradesh",16.477375,80.690066,150,21,Normal,2026-12-16T15:00:00Z
+BIN0014,VJA-BIN-0014,Organic,Bhavanipuram,"240, Bhavanipuram, Vijayawada, Andhra Pradesh",16.537302,80.610137,100,56,Normal,2026-12-15T11:00:00Z
+BIN0015,VJA-BIN-0015,Paper,Gunadala,"222, Gunadala, Vijayawada, Andhra Pradesh",16.527189,80.650309,200,41,Normal,2026-12-15T05:00:00Z
+BIN0016,VJA-BIN-0016,Paper,Kanuru,"117, Kanuru, Vijayawada, Andhra Pradesh",16.477463,80.692957,150,100,Overflowing,2026-12-14T22:00:00Z
+BIN0017,VJA-BIN-0017,General,Patamata,"82, Patamata, Vijayawada, Andhra Pradesh",16.501958,80.668642,250,55,Normal,2026-12-14T22:00:00Z
+BIN0018,VJA-BIN-0018,Plastic,Labbipet,"127, Labbipet, Vijayawada, Andhra Pradesh",16.508719,80.63901,300,86,Full,2026-12-15T05:00:00Z
+BIN0019,VJA-BIN-0019,General,Governorpet,"135, Governorpet, Vijayawada, Andhra Pradesh",16.522584,80.626623,150,59,Normal,2026-12-14T19:00:00Z
+BIN0020,VJA-BIN-0020,General,Labbipet,"121, Labbipet, Vijayawada, Andhra Pradesh",16.507252,80.64012,300,22,Normal,2026-12-14T21:00:00Z
+BIN0021,VJA-BIN-0021,Organic,Labbipet,"219, Labbipet, Vijayawada, Andhra Pradesh",16.506395,80.642269,200,13,Normal,2026-12-14T09:00:00Z
+BIN0022,VJA-BIN-0022,General,Kanuru,"61, Kanuru, Vijayawada, Andhra Pradesh",16.475049,80.693367,150,7,Normal,2026-12-16T12:00:00Z
+BIN0023,VJA-BIN-0023,General,Auto Nagar,"114, Auto Nagar, Vijayawada, Andhra Pradesh",16.475331,80.688396,100,15,Normal,2026-12-16T18:00:00Z
+BIN0024,VJA-BIN-0024,Organic,Suryaraopet,"92, Suryaraopet, Vijayawada, Andhra Pradesh",16.511999,80.632165,300,10,Normal,2026-12-14T19:00:00Z
+BIN0025,VJA-BIN-0025,Plastic,Penamaluru,"44, Penamaluru, Vijayawada, Andhra Pradesh",16.482401,80.715876,250,90,Full,2026-12-15T17:00:00Z
+BIN0026,VJA-BIN-0026,Plastic,Poranki,"60, Poranki, Vijayawada, Andhra Pradesh",16.453689,80.708032,200,77,Almost Full,2026-12-16T22:00:00Z
+BIN0027,VJA-BIN-0027,Plastic,Poranki,"19, Poranki, Vijayawada, Andhra Pradesh",16.453534,80.708765,300,39,Normal,2026-12-15T09:00:00Z
+BIN0028,VJA-BIN-0028,Organic,Labbipet,"117, Labbipet, Vijayawada, Andhra Pradesh",16.507762,80.639594,250,57,Normal,2026-12-14T10:00:00Z
+BIN0029,VJA-BIN-0029,Paper,Governorpet,"147, Governorpet, Vijayawada, Andhra Pradesh",16.518172,80.628867,200,33,Normal,2026-12-16T21:00:00Z
+BIN0030,VJA-BIN-0030,Organic,Labbipet,"3, Labbipet, Vijayawada, Andhra Pradesh",16.505527,80.643486,100,53,Normal,2026-12-14T08:00:00Z
+BIN0031,VJA-BIN-0031,Organic,Bhavanipuram,"57, Bhavanipuram, Vijayawada, Andhra Pradesh",16.536093,80.612967,150,32,Normal,2026-12-16T11:00:00Z
+BIN0032,VJA-BIN-0032,General,Labbipet,"80, Labbipet, Vijayawada, Andhra Pradesh",16.507309,80.638267,200,85,Full,2026-12-16T07:00:00Z
+BIN0033,VJA-BIN-0033,Organic,Governorpet,"192, Governorpet, Vijayawada, Andhra Pradesh",16.518624,80.628106,300,40,Normal,2026-12-15T01:00:00Z
+BIN0034,VJA-BIN-0034,Organic,Kanuru,"213, Kanuru, Vijayawada, Andhra Pradesh",16.471316,80.693312,250,67,Normal,2026-12-15T10:00:00Z
+BIN0035,VJA-BIN-0035,General,Gunadala,"120, Gunadala, Vijayawada, Andhra Pradesh",16.533703,80.647126,150,46,Normal,2026-12-14T21:00:00Z
+BIN0036,VJA-BIN-0036,General,Kanuru,"203, Kanuru, Vijayawada, Andhra Pradesh",16.473157,80.688116,100,49,Normal,2026-12-14T13:00:00Z
+BIN0037,VJA-BIN-0037,Organic,Suryaraopet,"150, Suryaraopet, Vijayawada, Andhra Pradesh",16.512048,80.636108,200,89,Full,2026-12-16T10:00:00Z
+BIN0038,VJA-BIN-0038,Paper,Labbipet,"7, Labbipet, Vijayawada, Andhra Pradesh",16.505956,80.645545,200,32,Normal,2026-12-15T19:00:00Z
+BIN0039,VJA-BIN-0039,Paper,Labbipet,"233, Labbipet, Vijayawada, Andhra Pradesh",16.506609,80.643194,100,11,Normal,2026-12-16T06:00:00Z
+BIN0040,VJA-BIN-0040,Organic,Benz Circle,"127, Benz Circle, Vijayawada, Andhra Pradesh",16.503129,80.645878,300,7,Normal,2026-12-16T06:00:00Z
+BIN0041,VJA-BIN-0041,Organic,Auto Nagar,"172, Auto Nagar, Vijayawada, Andhra Pradesh",16.481595,80.691572,300,61,Normal,2026-12-14T18:00:00Z
+BIN0042,VJA-BIN-0042,Plastic,Penamaluru,"227, Penamaluru, Vijayawada, Andhra Pradesh",16.484319,80.711792,250,98,Overflowing,2026-12-14T19:00:00Z
+BIN0043,VJA-BIN-0043,Organic,Bhavanipuram,"56, Bhavanipuram, Vijayawada, Andhra Pradesh",16.534547,80.615604,200,7,Normal,2026-12-16T11:00:00Z
+BIN0044,VJA-BIN-0044,Organic,Labbipet,"16, Labbipet, Vijayawada, Andhra Pradesh",16.504185,80.639518,100,50,Normal,2026-12-14T13:00:00Z
+BIN0045,VJA-BIN-0045,Plastic,Governorpet,"165, Governorpet, Vijayawada, Andhra Pradesh",16.520416,80.634269,100,87,Full,2026-12-15T05:00:00Z
+BIN0046,VJA-BIN-0046,Plastic,Patamata,"18, Patamata, Vijayawada, Andhra Pradesh",16.502639,80.667434,300,19,Normal,2026-12-15T20:00:00Z
+BIN0047,VJA-BIN-0047,Plastic,Patamata,"202, Patamata, Vijayawada, Andhra Pradesh",16.503204,80.663023,150,45,Normal,2026-12-16T07:00:00Z
+BIN0048,VJA-BIN-0048,Plastic,Kanuru,"29, Kanuru, Vijayawada, Andhra Pradesh",16.475288,80.686206,100,35,Normal,2026-12-15T02:00:00Z
+BIN0049,VJA-BIN-0049,Organic,Patamata,"5, Patamata, Vijayawada, Andhra Pradesh",16.497394,80.663419,250,78,Almost Full,2026-12-14T04:00:00Z
+BIN0050,VJA-BIN-0050,General,Governorpet,"122, Governorpet, Vijayawada, Andhra Pradesh",16.518886,80.629396,300,98,Overflowing,2026-12-16T10:00:00Z
+BIN0051,VJA-BIN-0051,Plastic,Poranki,"243, Poranki, Vijayawada, Andhra Pradesh",16.454921,80.711818,300,67,Normal,2026-12-15T09:00:00Z
+BIN0052,VJA-BIN-0052,General,Poranki,"16, Poranki, Vijayawada, Andhra Pradesh",16.457989,80.712778,250,85,Full,2026-12-16T10:00:00Z
+BIN0053,VJA-BIN-0053,Paper,Poranki,"19, Poranki, Vijayawada, Andhra Pradesh",16.457194,80.708577,150,94,Full,2026-12-16T15:00:00Z
+BIN0054,VJA-BIN-0054,Organic,Moghalrajpuram,"98, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.512757,80.640244,250,38,Normal,2026-12-14T07:00:00Z
+BIN0055,VJA-BIN-0055,General,Penamaluru,"204, Penamaluru, Vijayawada, Andhra Pradesh",16.486614,80.717822,300,58,Normal,2026-12-15T20:00:00Z
+BIN0056,VJA-BIN-0056,Plastic,Auto Nagar,"106, Auto Nagar, Vijayawada, Andhra Pradesh",16.476711,80.689628,250,60,Normal,2026-12-16T11:00:00Z
+BIN0057,VJA-BIN-0057,Organic,Suryaraopet,"171, Suryaraopet, Vijayawada, Andhra Pradesh",16.511039,80.638629,250,57,Normal,2026-12-16T15:00:00Z
+BIN0058,VJA-BIN-0058,General,Governorpet,"111, Governorpet, Vijayawada, Andhra Pradesh",16.516073,80.63241,150,13,Normal,2026-12-14T00:00:00Z
+BIN0059,VJA-BIN-0059,Organic,Benz Circle,"172, Benz Circle, Vijayawada, Andhra Pradesh",16.503178,80.646829,250,78,Almost Full,2026-12-16T17:00:00Z
+BIN0060,VJA-BIN-0060,Organic,Bhavanipuram,"91, Bhavanipuram, Vijayawada, Andhra Pradesh",16.531829,80.612059,150,79,Almost Full,2026-12-14T10:00:00Z
+BIN0061,VJA-BIN-0061,Organic,Patamata,"217, Patamata, Vijayawada, Andhra Pradesh",16.50045,80.663919,200,16,Normal,2026-12-15T19:00:00Z
+BIN0062,VJA-BIN-0062,General,Auto Nagar,"156, Auto Nagar, Vijayawada, Andhra Pradesh",16.481433,80.692636,200,74,Almost Full,2026-12-16T20:00:00Z
+BIN0063,VJA-BIN-0063,Organic,Moghalrajpuram,"236, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.507519,80.636049,150,37,Normal,2026-12-14T20:00:00Z
+BIN0064,VJA-BIN-0064,General,Governorpet,"24, Governorpet, Vijayawada, Andhra Pradesh",16.521269,80.628221,250,21,Normal,2026-12-14T13:00:00Z
+BIN0065,VJA-BIN-0065,Organic,Suryaraopet,"80, Suryaraopet, Vijayawada, Andhra Pradesh",16.514773,80.637215,300,23,Normal,2026-12-16T13:00:00Z
+BIN0066,VJA-BIN-0066,Plastic,Benz Circle,"194, Benz Circle, Vijayawada, Andhra Pradesh",16.507143,80.649392,200,22,Normal,2026-12-14T15:00:00Z
+BIN0067,VJA-BIN-0067,Paper,Labbipet,"156, Labbipet, Vijayawada, Andhra Pradesh",16.504536,80.640185,300,57,Normal,2026-12-16T09:00:00Z
+BIN0068,VJA-BIN-0068,General,Suryaraopet,"73, Suryaraopet, Vijayawada, Andhra Pradesh",16.514426,80.635745,300,58,Normal,2026-12-15T08:00:00Z
+BIN0069,VJA-BIN-0069,Paper,Benz Circle,"154, Benz Circle, Vijayawada, Andhra Pradesh",16.502638,80.645635,150,31,Normal,2026-12-16T06:00:00Z
+BIN0070,VJA-BIN-0070,Organic,Bhavanipuram,"31, Bhavanipuram, Vijayawada, Andhra Pradesh",16.531062,80.613976,150,40,Normal,2026-12-16T07:00:00Z
+BIN0071,VJA-BIN-0071,Plastic,Auto Nagar,"129, Auto Nagar, Vijayawada, Andhra Pradesh",16.47847,80.691344,200,71,Almost Full,2026-12-16T14:00:00Z
+BIN0072,VJA-BIN-0072,General,Auto Nagar,"112, Auto Nagar, Vijayawada, Andhra Pradesh",16.47415,80.693369,200,97,Overflowing,2026-12-14T17:00:00Z
+BIN0073,VJA-BIN-0073,Paper,Penamaluru,"75, Penamaluru, Vijayawada, Andhra Pradesh",16.481921,80.711167,200,54,Normal,2026-12-16T02:00:00Z
+BIN0074,VJA-BIN-0074,Organic,Penamaluru,"23, Penamaluru, Vijayawada, Andhra Pradesh",16.484494,80.711847,250,61,Normal,2026-12-14T20:00:00Z
+BIN0075,VJA-BIN-0075,Paper,Kanuru,"223, Kanuru, Vijayawada, Andhra Pradesh",16.472482,80.688716,200,13,Normal,2026-12-16T02:00:00Z
+BIN0076,VJA-BIN-0076,General,Governorpet,"136, Governorpet, Vijayawada, Andhra Pradesh",16.51938,80.633747,200,68,Normal,2026-12-15T03:00:00Z
+BIN0077,VJA-BIN-0077,Plastic,Gunadala,"61, Gunadala, Vijayawada, Andhra Pradesh",16.526822,80.648048,150,85,Full,2026-12-16T04:00:00Z
+BIN0078,VJA-BIN-0078,Plastic,Labbipet,"244, Labbipet, Vijayawada, Andhra Pradesh",16.507183,80.641953,300,12,Normal,2026-12-14T14:00:00Z
+BIN0079,VJA-BIN-0079,Organic,Labbipet,"222, Labbipet, Vijayawada, Andhra Pradesh",16.508768,80.640529,250,75,Almost Full,2026-12-16T15:00:00Z
+BIN0080,VJA-BIN-0080,Organic,Poranki,"204, Poranki, Vijayawada, Andhra Pradesh",16.452197,80.706449,300,59,Normal,2026-12-16T14:00:00Z
+BIN0081,VJA-BIN-0081,Paper,Bhavanipuram,"10, Bhavanipuram, Vijayawada, Andhra Pradesh",16.531455,80.614654,100,62,Normal,2026-12-16T12:00:00Z
+BIN0082,VJA-BIN-0082,Paper,Penamaluru,"119, Penamaluru, Vijayawada, Andhra Pradesh",16.485643,80.718634,100,79,Almost Full,2026-12-14T14:00:00Z
+BIN0083,VJA-BIN-0083,Plastic,Penamaluru,"83, Penamaluru, Vijayawada, Andhra Pradesh",16.48584,80.715011,100,86,Full,2026-12-14T14:00:00Z
+BIN0084,VJA-BIN-0084,General,Governorpet,"130, Governorpet, Vijayawada, Andhra Pradesh",16.520469,80.626813,250,46,Normal,2026-12-14T15:00:00Z
+BIN0085,VJA-BIN-0085,Plastic,Kanuru,"94, Kanuru, Vijayawada, Andhra Pradesh",16.472983,80.688263,250,69,Normal,2026-12-15T04:00:00Z
+BIN0086,VJA-BIN-0086,General,Labbipet,"203, Labbipet, Vijayawada, Andhra Pradesh",16.506047,80.640677,200,79,Almost Full,2026-12-16T11:00:00Z
+BIN0087,VJA-BIN-0087,Paper,Kanuru,"73, Kanuru, Vijayawada, Andhra Pradesh",16.472016,80.692813,300,89,Full,2026-12-16T04:00:00Z
+BIN0088,VJA-BIN-0088,Plastic,Suryaraopet,"235, Suryaraopet, Vijayawada, Andhra Pradesh",16.511799,80.638742,250,13,Normal,2026-12-16T07:00:00Z
+BIN0089,VJA-BIN-0089,General,Penamaluru,"80, Penamaluru, Vijayawada, Andhra Pradesh",16.485471,80.716148,200,93,Full,2026-12-16T07:00:00Z
+BIN0090,VJA-BIN-0090,General,Labbipet,"166, Labbipet, Vijayawada, Andhra Pradesh",16.506364,80.642068,100,92,Full,2026-12-15T01:00:00Z
+BIN0091,VJA-BIN-0091,Plastic,Bhavanipuram,"88, Bhavanipuram, Vijayawada, Andhra Pradesh",16.538581,80.61189,150,26,Normal,2026-12-16T06:00:00Z
+BIN0092,VJA-BIN-0092,Organic,Moghalrajpuram,"217, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.511105,80.640062,300,12,Normal,2026-12-14T04:00:00Z
+BIN0093,VJA-BIN-0093,Organic,Benz Circle,"225, Benz Circle, Vijayawada, Andhra Pradesh",16.50833,80.645048,250,87,Full,2026-12-16T04:00:00Z
+BIN0094,VJA-BIN-0094,Plastic,Moghalrajpuram,"185, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.508301,80.639287,150,26,Normal,2026-12-14T15:00:00Z
+BIN0095,VJA-BIN-0095,Paper,Penamaluru,"60, Penamaluru, Vijayawada, Andhra Pradesh",16.485272,80.713476,250,39,Normal,2026-12-15T23:00:00Z
+BIN0096,VJA-BIN-0096,Paper,Suryaraopet,"119, Suryaraopet, Vijayawada, Andhra Pradesh",16.515156,80.637225,300,89,Full,2026-12-14T04:00:00Z
+BIN0097,VJA-BIN-0097,Plastic,Auto Nagar,"206, Auto Nagar, Vijayawada, Andhra Pradesh",16.478837,80.692984,100,23,Normal,2026-12-14T10:00:00Z
+BIN0098,VJA-BIN-0098,General,Suryaraopet,"183, Suryaraopet, Vijayawada, Andhra Pradesh",16.515767,80.637809,200,73,Almost Full,2026-12-16T13:00:00Z
+BIN0099,VJA-BIN-0099,Paper,Moghalrajpuram,"232, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.508907,80.642648,100,37,Normal,2026-12-15T19:00:00Z
+BIN0100,VJA-BIN-0100,General,Poranki,"107, Poranki, Vijayawada, Andhra Pradesh",16.450426,80.710016,150,47,Normal,2026-12-14T22:00:00Z
+BIN0101,VJA-BIN-0101,Plastic,Governorpet,"8, Governorpet, Vijayawada, Andhra Pradesh",16.517849,80.627293,200,50,Normal,2026-12-16T05:00:00Z
+BIN0102,VJA-BIN-0102,Organic,Moghalrajpuram,"235, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.511438,80.641569,150,7,Normal,2026-12-14T11:00:00Z
+BIN0103,VJA-BIN-0103,General,Poranki,"232, Poranki, Vijayawada, Andhra Pradesh",16.450634,80.708047,150,81,Almost Full,2026-12-14T01:00:00Z
+BIN0104,VJA-BIN-0104,Paper,Gunadala,"29, Gunadala, Vijayawada, Andhra Pradesh",16.532209,80.647901,100,80,Almost Full,2026-12-16T17:00:00Z
+BIN0105,VJA-BIN-0105,Paper,Patamata,"17, Patamata, Vijayawada, Andhra Pradesh",16.496887,80.670241,300,56,Normal,2026-12-14T03:00:00Z
+BIN0106,VJA-BIN-0106,Plastic,Benz Circle,"184, Benz Circle, Vijayawada, Andhra Pradesh",16.503349,80.647434,300,83,Almost Full,2026-12-15T02:00:00Z
+BIN0107,VJA-BIN-0107,Paper,Patamata,"48, Patamata, Vijayawada, Andhra Pradesh",16.501315,80.663685,200,76,Almost Full,2026-12-16T15:00:00Z
+BIN0108,VJA-BIN-0108,General,Kanuru,"100, Kanuru, Vijayawada, Andhra Pradesh",16.476987,80.686348,250,72,Almost Full,2026-12-15T00:00:00Z
+BIN0109,VJA-BIN-0109,General,Bhavanipuram,"92, Bhavanipuram, Vijayawada, Andhra Pradesh",16.537308,80.610758,100,98,Overflowing,2026-12-15T05:00:00Z
+BIN0110,VJA-BIN-0110,Organic,Moghalrajpuram,"140, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.507508,80.641142,250,8,Normal,2026-12-14T10:00:00Z
+BIN0111,VJA-BIN-0111,Plastic,Labbipet,"17, Labbipet, Vijayawada, Andhra Pradesh",16.506728,80.645549,100,26,Normal,2026-12-15T10:00:00Z
+BIN0112,VJA-BIN-0112,Plastic,Patamata,"227, Patamata, Vijayawada, Andhra Pradesh",16.496335,80.670467,300,8,Normal,2026-12-14T21:00:00Z
+BIN0113,VJA-BIN-0113,Organic,Kanuru,"10, Kanuru, Vijayawada, Andhra Pradesh",16.476026,80.687529,200,63,Normal,2026-12-16T17:00:00Z
+BIN0114,VJA-BIN-0114,Organic,Labbipet,"32, Labbipet, Vijayawada, Andhra Pradesh",16.507395,80.641496,250,45,Normal,2026-12-14T15:00:00Z
+BIN0115,VJA-BIN-0115,Plastic,Auto Nagar,"128, Auto Nagar, Vijayawada, Andhra Pradesh",16.479537,80.688939,300,46,Normal,2026-12-15T13:00:00Z
+BIN0116,VJA-BIN-0116,Paper,Governorpet,"21, Governorpet, Vijayawada, Andhra Pradesh",16.518745,80.634461,150,96,Overflowing,2026-12-14T02:00:00Z
+BIN0117,VJA-BIN-0117,General,Bhavanipuram,"21, Bhavanipuram, Vijayawada, Andhra Pradesh",16.533623,80.610365,250,44,Normal,2026-12-14T17:00:00Z
+BIN0118,VJA-BIN-0118,Paper,Moghalrajpuram,"90, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.508377,80.641815,200,91,Full,2026-12-14T16:00:00Z
+BIN0119,VJA-BIN-0119,General,Bhavanipuram,"20, Bhavanipuram, Vijayawada, Andhra Pradesh",16.536369,80.61125,300,84,Almost Full,2026-12-16T03:00:00Z
+BIN0120,VJA-BIN-0120,Paper,Benz Circle,"9, Benz Circle, Vijayawada, Andhra Pradesh",16.50321,80.645888,200,21,Normal,2026-12-15T01:00:00Z
+BIN0121,VJA-BIN-0121,General,Auto Nagar,"155, Auto Nagar, Vijayawada, Andhra Pradesh",16.475228,80.689599,200,75,Almost Full,2026-12-15T00:00:00Z
+BIN0122,VJA-BIN-0122,General,Poranki,"147, Poranki, Vijayawada, Andhra Pradesh",16.451102,80.708936,200,100,Overflowing,2026-12-15T12:00:00Z
+BIN0123,VJA-BIN-0123,General,Patamata,"189, Patamata, Vijayawada, Andhra Pradesh",16.497488,80.667142,300,17,Normal,2026-12-16T08:00:00Z
+BIN0124,VJA-BIN-0124,Paper,Bhavanipuram,"55, Bhavanipuram, Vijayawada, Andhra Pradesh",16.538971,80.610285,250,36,Normal,2026-12-15T22:00:00Z
+BIN0125,VJA-BIN-0125,General,Governorpet,"116, Governorpet, Vijayawada, Andhra Pradesh",16.516681,80.632207,100,20,Normal,2026-12-15T07:00:00Z
+BIN0126,VJA-BIN-0126,General,Labbipet,"141, Labbipet, Vijayawada, Andhra Pradesh",16.505337,80.645131,150,47,Normal,2026-12-16T01:00:00Z
+BIN0127,VJA-BIN-0127,Plastic,Suryaraopet,"32, Suryaraopet, Vijayawada, Andhra Pradesh",16.516881,80.637337,150,68,Normal,2026-12-14T08:00:00Z
+BIN0128,VJA-BIN-0128,Organic,Benz Circle,"120, Benz Circle, Vijayawada, Andhra Pradesh",16.508629,80.648413,300,49,Normal,2026-12-16T12:00:00Z
+BIN0129,VJA-BIN-0129,Paper,Governorpet,"184, Governorpet, Vijayawada, Andhra Pradesh",16.521051,80.630706,250,42,Normal,2026-12-16T14:00:00Z
+BIN0130,VJA-BIN-0130,General,Moghalrajpuram,"116, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.508527,80.640139,150,43,Normal,2026-12-14T01:00:00Z
+BIN0131,VJA-BIN-0131,Plastic,Labbipet,"197, Labbipet, Vijayawada, Andhra Pradesh",16.50873,80.641461,100,78,Almost Full,2026-12-16T08:00:00Z
+BIN0132,VJA-BIN-0132,Organic,Kanuru,"43, Kanuru, Vijayawada, Andhra Pradesh",16.471296,80.693478,150,22,Normal,2026-12-15T03:00:00Z
+BIN0133,VJA-BIN-0133,General,Kanuru,"65, Kanuru, Vijayawada, Andhra Pradesh",16.47157,80.693651,200,39,Normal,2026-12-16T07:00:00Z
+BIN0134,VJA-BIN-0134,General,Labbipet,"129, Labbipet, Vijayawada, Andhra Pradesh",16.506128,80.642734,300,41,Normal,2026-12-16T04:00:00Z
+BIN0135,VJA-BIN-0135,Organic,Moghalrajpuram,"216, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.512191,80.63633,100,87,Full,2026-12-16T13:00:00Z
+BIN0136,VJA-BIN-0136,Organic,Benz Circle,"167, Benz Circle, Vijayawada, Andhra Pradesh",16.503886,80.648577,300,85,Full,2026-12-16T20:00:00Z
+BIN0137,VJA-BIN-0137,Organic,Poranki,"165, Poranki, Vijayawada, Andhra Pradesh",16.457653,80.709864,250,83,Almost Full,2026-12-15T09:00:00Z
+BIN0138,VJA-BIN-0138,General,Poranki,"41, Poranki, Vijayawada, Andhra Pradesh",16.453517,80.709874,150,12,Normal,2026-12-15T04:00:00Z
+BIN0139,VJA-BIN-0139,Organic,Penamaluru,"221, Penamaluru, Vijayawada, Andhra Pradesh",16.486747,80.716874,200,21,Normal,2026-12-14T20:00:00Z
+BIN0140,VJA-BIN-0140,Organic,Moghalrajpuram,"132, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.509293,80.638553,250,100,Overflowing,2026-12-16T08:00:00Z
+BIN0141,VJA-BIN-0141,Plastic,Bhavanipuram,"37, Bhavanipuram, Vijayawada, Andhra Pradesh",16.531774,80.610322,250,60,Normal,2026-12-14T18:00:00Z
+BIN0142,VJA-BIN-0142,Organic,Patamata,"240, Patamata, Vijayawada, Andhra Pradesh",16.500621,80.665502,150,23,Normal,2026-12-14T08:00:00Z
+BIN0143,VJA-BIN-0143,Paper,Kanuru,"226, Kanuru, Vijayawada, Andhra Pradesh",16.472468,80.686185,250,62,Normal,2026-12-14T07:00:00Z
+BIN0144,VJA-BIN-0144,Plastic,Poranki,"150, Poranki, Vijayawada, Andhra Pradesh",16.452823,80.706404,250,33,Normal,2026-12-14T11:00:00Z
+BIN0145,VJA-BIN-0145,General,Bhavanipuram,"217, Bhavanipuram, Vijayawada, Andhra Pradesh",16.53186,80.609071,200,71,Almost Full,2026-12-15T01:00:00Z
+BIN0146,VJA-BIN-0146,General,Auto Nagar,"103, Auto Nagar, Vijayawada, Andhra Pradesh",16.474409,80.690495,200,49,Normal,2026-12-14T01:00:00Z
+BIN0147,VJA-BIN-0147,Paper,Bhavanipuram,"130, Bhavanipuram, Vijayawada, Andhra Pradesh",16.534603,80.612399,300,12,Normal,2026-12-16T08:00:00Z
+BIN0148,VJA-BIN-0148,Paper,Moghalrajpuram,"96, Moghalrajpuram, Vijayawada, Andhra Pradesh",16.511159,80.638713,200,15,Normal,2026-12-16T05:00:00Z
+BIN0149,VJA-BIN-0149,Paper,Patamata,"129, Patamata, Vijayawada, Andhra Pradesh",16.496322,80.663311,200,80,Almost Full,2026-12-14T11:00:00Z
+BIN0150,VJA-BIN-0150,Plastic,Kanuru,"156, Kanuru, Vijayawada, Andhra Pradesh",16.477145,80.687118,300,61,Normal,2026-12-15T07:00:00Z
