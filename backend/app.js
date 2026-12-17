@@ -22,6 +22,9 @@ const chatRoutes = require('./routes/chatRoutes');
 
 const app = express();
 
+// Trust reverse-proxy headers (Render/Vercel/Nginx) for express-rate-limit
+app.set('trust proxy', 1);
+
 app.use(
   helmet({
     crossOriginResourcePolicy: { policy: 'cross-origin' },
