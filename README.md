@@ -2,7 +2,11 @@
 
 > **Smarter Waste Collection. Cleaner Cities. Greener Future.**
 
-EcoTrack is a full-stack **MERN** (MongoDB, Express.js, React.js, Node.js) Smart Waste Management platform built for the **Frigga Cloud Software Developer Internship Assessment**. It connects **Citizens**, **Municipal Administrators**, and **Field Collection Workers** with validated workflows, simulated smart-bin monitoring, interactive OpenStreetMap geospatial tracking, MongoDB-backed notifications, and live operational analytics.
+EcoTrack is a full-stack **MERN** (MongoDB, Express.js, React.js, Node.js) Smart Waste Management platform built by **Gollavilli Shanmukh Vardhan Sai** for the **Frigga Cloud Software Developer Internship Assessment**. It connects **Citizens**, **Municipal Administrators**, and **Field Collection Workers** with validated workflows, Live GPS pickup pinning, live vehicle route tracking, simulated smart-bin monitoring, role-based Gemini AI assistants, and real-time operational analytics.
+
+- **Live Web App (Vercel)**: https://ecotrack-smart-waste-management-fro.vercel.app/
+- **GitHub Repository**: https://github.com/shanmukh-art/ecotrack-smart-waste-management
+- **Full Project Document**: [PROJECT_SUBMISSION.md](./PROJECT_SUBMISSION.md)
 
 ---
 
@@ -274,13 +278,23 @@ Available after running `npm run seed:demo` (or `npm run dev:memory`):
 
 ## Screenshots
 
-The `screenshots/` directory is prepared for the 8 core application views (`landing-page.png`, `login-page.png`, `citizen-dashboard.png`, `admin-dashboard.png`, `worker-dashboard.png`, `waste-request-form.png`, `smart-bin-map.png`, `analytics-dashboard.png`). Capture them locally while running `npm run dev:memory` + `npm run dev` on `http://localhost:5173`.
+Live captures from the deployed production app (`https://ecotrack-smart-waste-management-fro.vercel.app/`):
+
+- [Landing Page](./screenshots/01-landing-page.jpg)
+- [Admin Command Overview & Live Route Map](./screenshots/02-admin-overview.jpg)
+- [Admin Analytics Dashboard](./screenshots/03-admin-analytics.png)
+- [Citizen Overview & EcoAssistant](./screenshots/04-citizen-overview.jpg)
+- [Citizen Track Live Collection](./screenshots/05-citizen-track-collection.jpg)
+- [Citizen Submit Request (Live GPS & Custom Area)](./screenshots/06-citizen-submit-request.jpg)
+- [Worker Dispatch Portal](./screenshots/07-worker-overview.jpg)
+- [Worker Assigned Tasks](./screenshots/08-worker-assigned-tasks.png)
+- [Worker Live Pickup Locations](./screenshots/09-worker-pickup-locations.jpg)
 
 ---
 
 ## AI Development Experience (Code0)
 
-The Code0 extension was not installed or loaded in this VS Code environment, so no prompt was falsely attributed to a Code0 session. The equivalent VS Code-assisted engineering reviews and prompts are recorded in [DEVELOPMENT_LOG.md](./DEVELOPMENT_LOG.md), with independent Jest/build verification and source-level findings.
+See [PROJECT_SUBMISSION.md](./PROJECT_SUBMISSION.md#3-how-code0--ai-assisted-reviews-were-used) and [DEVELOPMENT_LOG.md](./DEVELOPMENT_LOG.md) for the documented Code0 / VS Code-assisted engineering reviews, independent Jest/build verifications, and source-level findings.
 
 ---
 
